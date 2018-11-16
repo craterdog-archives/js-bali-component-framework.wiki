@@ -1,13 +1,18 @@
 ![Components](https://raw.githubusercontent.com/craterdog-bali/js-bali-component-framework/master/docs/images/components.png)
 
-## Overview
-This project provides the foundation for the _Bali Cloud Environment™_. It contains a framework of JavaScript classes designed to run in both the cloud on NodeJS servers and in your browser. It defines the _Bali Document Notation™_ which allows your browser to communicate with the cloud services similar to the way _JSON_ based web services work. For the latest documentation on this project click [here](https://github.com/craterdog-bali/js-bali-component-framework/wiki).
+<font color="red">
+<bold>WARNING:</bold>
+This project is still in its early stages and the classes and interfaces to the classes are likely to change.
+</font>
 
-_WARNING_
-_This project is still in its early stages and the classes and interfaces to the classes are likely to change. Nevertheless, the project in its current state should work well as a better JSON solution for capturing information and rendering it in a human and computer readable way. A compiler for the procedural aspects of the Bali Document Notation™ and the full Bali Cloud Environment™ should be available sometime in 2019._
+### Overview
+This project provides the foundation for the [_Bali Cloud Environment™_](https://github.com/craterdog-bali/bali-project-documentation/wiki). It defines a framework of JavaScript classes designed to run in both the cloud on NodeJS servers and in your browser. It also defines the [_Bali Document Notation™_](https://github.com/craterdog-bali/bali-project-documentation/wiki/The-Bali-Reference-Guide:-Part-I) which allows your browser to communicate with the cloud services similar to the way _JSON_ based web services work.
 
-## Project Description
-This project contains a JavaScript/NodeJS based implementation of the _Bali Component Framework™_. The framework is like JSON on steroids. It supports a much richer set of primitive types (13 in all) and collection types (6 in all) than JSON's five total types. It also provides powerful high-level programming constructs that integrate directly with the _Bali Cloud Environment™_. Everything in this framework is a Bali component and inherits from the [`bali.Component`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/abstractions/Component.js) class. Each component can be turned into a portable document format called the [Bali Document Notation™](https://github.com/craterdog-bali/bali-project-documentation/wiki/The-Bali-Reference-Guide:-Part-I). Similarly, a string containing Bali Document Notation™ can be parsed into its corresponding Bali components. This project provides all of the JavaScript/NodeJS modules that are required to work with Bali components and Bali Document Notation™ strings.
+The Bali Component Framework™ is like JavaScript on steroids. It supports a much richer set of primitive types (13 in all) and collection types (6 in all) than JavaScript's five total types. It also provides powerful higher-level programming constructs that integrate directly with the _Bali Cloud Environment™_.
+
+Everything in this framework is a Bali component and inherits from the [`bali.Component`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/abstractions/Component.js) class. Each component can be formatted as a portable document containing [Bali Document Notation™](https://github.com/craterdog-bali/bali-project-documentation/wiki/The-Bali-Reference-Guide:-Part-I) which is like _JSON_ on steroids. Similarly, a string containing Bali Document Notation™ can be parsed back into its corresponding Bali components.
+
+This project provides all of the JavaScript/NodeJS modules that are required to work with Bali components and Bali Document Notation™ strings.
 
 ### Example Document
 To whet your appetite here is a short example Bali document showing some of the capabilities of the Bali Document Notation™:
@@ -42,16 +47,10 @@ To whet your appetite here is a short example Bali document showing some of the 
 ]
 ```
 
-The document itself is fairly straight forward. It captures the information associated with a payment from a consumer to a merchant. The example is overly simple but should give you the gist of the power behind the Bali Component Framework™.
+The document itself is fairly straight forward. It captures the information associated with a payment from a consumer to a merchant. The example is overly simple but it should give you the gist of the power behind the Bali Component Framework™ and its associated Bali Document Notation™.
 
 ## Component Types
 Each of the structures and attributes within the document maps to a Bali component type within the Bali Component Framework™. Click on each of the following links for details about specific types within the framework:
- * [Bali Components](#components)
- * [Bali Elements](#elements)
- * [Bali Collections](#collections)
-
-## Getting Started
-To install this NodeJS package and get started using it do the following:
-```
-npm install bali-component-framework
-```
+ * [Bali Components](Components)
+ * [Bali Elements](Elements)
+ * [Bali Collections](Collections)
