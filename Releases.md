@@ -1,3 +1,6 @@
+### [Version 1.0.2](https://www.npmjs.com/package/bali-component-framework/v/1.0.2)
+ * Minor documentation changes only.
+
 ### [Version 1.0.1](https://www.npmjs.com/package/bali-component-framework/v/1.0.1)
  * Simplified the README file.
  * Most of the documentation was moved to the wiki at the [GitHub](https://github.com/craterdog-bali/js-bali-component-framework/wiki) project.
