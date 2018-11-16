@@ -1,4 +1,4 @@
-## Bali Components
+### Abstract Components
 The [`bali.Component`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/abstractions/Component.js) class provides the foundation for all other classes in the Bali Component Framework™. It defines canonical implementations for common methods that all classes should implement like:
  * **`toString()`** - Returns a consistently formatted string containing the Bali Document Notation™ form of this component.
  * **`isEqualTo(that)`** - Returns whether or not the canonical string format of this component is equal to the canonical string format of that component.
