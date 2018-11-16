@@ -1,3 +1,8 @@
+### [Version 1.1.0](https://www.npmjs.com/package/bali-component-framework/v/1.1.0)
+ * Moved the `bali.Comparator`, `bali.Iterator`, `bali.Sorter` and the `bali.Visitor` classes into the `utilities` directory and removed them from the `bali.Component` inheritance tree.
+ * Renamed `bali.ComponentFormatter` to `bali.Formatter` and converted it to a class.
+ * Renamed `bali.ComponentParser` to `bali.Parser` and converted it to a class.
+
 ### [Version 1.0.2](https://www.npmjs.com/package/bali-component-framework/v/1.0.2)
  * Minor documentation changes only.
 
