@@ -1,9 +1,7 @@
 ![Components](https://raw.githubusercontent.com/craterdog-bali/js-bali-component-framework/master/docs/images/components.png)
 
-<font color="red">
-<bold>WARNING:</bold>
-This project is still in its early stages and the classes and interfaces to the classes are likely to change.
-</font>
+**WARNING:**
+_This project is still in its early stages and the classes and interfaces to the classes are likely to change._
 
 ### Overview
 This project provides the foundation for the [_Bali Cloud Environment™_](https://github.com/craterdog-bali/bali-project-documentation/wiki). It defines a framework of JavaScript classes designed to run in both the cloud on NodeJS servers and in your browser. It also defines the [_Bali Document Notation™_](https://github.com/craterdog-bali/bali-project-documentation/wiki/The-Bali-Reference-Guide:-Part-I) which allows your browser to communicate with the cloud services similar to the way _JSON_ based web services work.
