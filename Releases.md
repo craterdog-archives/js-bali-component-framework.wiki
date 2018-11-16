@@ -1,3 +1,6 @@
+### [Version 1.2.0](https://www.npmjs.com/package/bali-component-framework/v/1.2.0)
+ * Changed `bali.Component.toSource(indentation)` to `bali.Component.toDocument(indentation)` to avoid a naming conflict with the old JavaScript method of the same name.
+
 ### [Version 1.1.1](https://www.npmjs.com/package/bali-component-framework/v/1.1.1)
  * Removed a circular dependency from the `bali.Parser` class.
 
