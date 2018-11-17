@@ -3,5 +3,5 @@ The [`bali.Composite`](https://github.com/craterdog-bali/js-bali-component-frame
 
 ### Composite Details
 The following UML class diagram shows the details for the main composite classes.
-![Bali Composite Details](https://raw.githubusercontent.com/craterdog-bali/js-bali-component-framework/master/docs/images/Bali%20Composite%20Details.png)
+![Bali Composite Details](https://raw.githubusercontent.com/craterdog-bali/js-bali-component-framework/master/docs/images/CompositeDetails.png)
 

@@ -7,7 +7,7 @@ The [`bali.Component`](https://github.com/craterdog-bali/js-bali-component-frame
 
 ### Component Framework
 The following UML class diagram shows a high-level view of the base component classes.
-![Bali Component Framework](https://raw.githubusercontent.com/craterdog-bali/js-bali-component-framework/master/docs/images/Bali%20Component%20Framework.png)
+![Bali Component Framework](https://raw.githubusercontent.com/craterdog-bali/js-bali-component-framework/master/docs/images/ComponentFramework.png)
 
 This framework implements several of the [Gang of Four Design Patterns](https://www.amazon.com/Design-Patterns-Object-Oriented-Addison-Wesley-Professional-ebook/dp/B000SEIBB8) including the [Composite](https://en.wikipedia.org/wiki/Composite_pattern), [Iterator](https://en.wikipedia.org/wiki/Iterator_pattern), and [Visitor](https://en.wikipedia.org/wiki/Visitor_pattern) patterns.
 
@@ -19,7 +19,7 @@ Complex nested component structures can be constructed out of composite componen
 
 ### Component Details
 The following UML class diagram shows the details for the base component classes.
-![Bali Component Details](https://raw.githubusercontent.com/craterdog-bali/js-bali-component-framework/master/docs/images/Bali%20Component%20Details.png)
+![Bali Component Details](https://raw.githubusercontent.com/craterdog-bali/js-bali-component-framework/master/docs/images/ComponentDetails.png)
 
 Notice that in addition to the canonical methods defined by the [`bali.Component`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/abstractions/Component.js) class a component may be parameterized to further constrain its type and behavior. In the [example transaction document](Home#example-document) the numbers representing currency amounts where parameterized with the currency type (`$USD` or `$EUR`). Also the timestamp was parameterized with the location information `($city: "Madrid", $country: "Spain")` that can be used to determine the timezone for the timestamp.
 

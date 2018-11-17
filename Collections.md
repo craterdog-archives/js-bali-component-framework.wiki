@@ -3,7 +3,7 @@ The [`bali.Collection`](https://github.com/craterdog-bali/js-bali-component-fram
 
 ### Collection Framework
 The following UML class diagram shows a high-level view of both the abstract and concrete collection classes.
-![Bali Collection Framework](https://raw.githubusercontent.com/craterdog-bali/js-bali-component-framework/master/docs/images/Bali%20Collection%20Framework.png)
+![Bali Collection Framework](https://raw.githubusercontent.com/craterdog-bali/js-bali-component-framework/master/docs/images/CollectionFramework.png)
 
 Each concrete collection class enforces different rules for managing its items:
  * [**`bali.Tree`**](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/collections/Tree.js) - A tree maintains a collection of children components that are maintained in the order in which they were added. Each node in the tree has a specified type which defines the semantics of each of its children nodes.
@@ -22,17 +22,17 @@ A sorter may be passed a specific comparator which it will then use to compare i
  
 ### Collection Details
 The following UML class diagram shows the details for the abstract collection classes.
-![Bali Collection Details](https://raw.githubusercontent.com/craterdog-bali/js-bali-component-framework/master/docs/images/Bali%20Collection%20Details.png)
+![Bali Collection Details](https://raw.githubusercontent.com/craterdog-bali/js-bali-component-framework/master/docs/images/CollectionDetails.png)
 
-### Sequential Collection Details
-And the next UML class diagram shows the details for the fixed collection classes.
-![Bali Sequential Collection Details](https://raw.githubusercontent.com/craterdog-bali/js-bali-component-framework/master/docs/images/Bali%20Fixed%20Collection%20Details.png)
+### Composite Collection Details
+And the next UML class diagram shows the details for the composite collection classes.
+![Bali Sequential Collection Details](https://raw.githubusercontent.com/craterdog-bali/js-bali-component-framework/master/docs/images/CompositeCollectionDetails.png)
 
 ### Ordered Collection Details
 The next UML class diagram shows the details for the ordered collection classes.
-![Bali Ordered Collection Details](https://raw.githubusercontent.com/craterdog-bali/js-bali-component-framework/master/docs/images/Bali%20Ordered%20Collection%20Details.png)
+![Bali Ordered Collection Details](https://raw.githubusercontent.com/craterdog-bali/js-bali-component-framework/master/docs/images/OrderedCollectionDetails.png)
 
 ### Sortable Collection Details
 And the last UML class diagram shows the details for the sortable collection classes.
-![Bali Sortable Collection Details](https://raw.githubusercontent.com/craterdog-bali/js-bali-component-framework/master/docs/images/Bali%20Sortable%20Collection%20Details.png)
+![Bali Sortable Collection Details](https://raw.githubusercontent.com/craterdog-bali/js-bali-component-framework/master/docs/images/SortableCollectionDetails.png)
 
