@@ -1,4 +1,4 @@
-![Components](https://raw.githubusercontent.com/craterdog-bali/js-bali-component-framework/master/docs/images/components.png)
+![Components](https://raw.githubusercontent.com/craterdog-bali/js-bali-component-framework/master/docs/images/Components.png)
 
 _**WARNING:**_
 _This project is still in its early stages and the classes and interfaces to the classes are likely to change._
