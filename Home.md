@@ -51,7 +51,6 @@ The document itself is fairly straight forward. It captures the information asso
 Each of the structures and attributes within the document maps to a Bali component class within the Bali Component Framework™. The classes are grouped by type. The Click on each of the following links for details about specific types of classes within the framework:
  * [Abstractions](Abstractions)
    * [`bali.Component`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/abstractions/Component.js)
-   * [`bali.Visitor`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/abstractions/Visitor.js)
    * [`bali.Element`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/abstractions/Element.js)
    * [`bali.Composite`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/abstractions/Composite.js)
    * [`bali.Collection`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/abstractions/Collection.js)
@@ -88,3 +87,4 @@ Each of the structures and attributes within the document maps to a Bali compone
    * [`bali.Iterator`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/utilities/Iterator.js)
    * [`bali.Parser`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/utilities/Parser.js)
    * [`bali.Sorter`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/utilities/Sorter.js)
+   * [`bali.Visitor`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/utilities/Visitor.js)
