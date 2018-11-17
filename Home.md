@@ -80,7 +80,7 @@ Each of the structures and attributes within the document maps to a Bali compone
    * [`bali.Range`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/collections/Range.js)
    * [`bali.Set`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/collections/Set.js)
    * [`bali.Stack`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/collections/Stack.js)
-   * [`bali.Tree`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/composites/Tree.js)
+   * [`bali.Tree`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/collections/Tree.js)
  * [Utilities](Utilities)
    * [`bali.Comparator`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/utilities/Comparator.js)
    * [`bali.Formatter`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/utilities/Formatter.js)
