@@ -47,7 +47,7 @@ To whet your appetite here is a short example Bali document showing some of the 
 
 The document itself is fairly straight forward. It captures the information associated with a payment from a consumer to a merchant. The example is overly simple but it should give you the gist of the power behind the Bali Component Framework™ and its associated Bali Document Notation™.
 
-## Framework Classes
+### Framework Classes
 Each of the structures and attributes within the example document maps to a Bali component class within the Bali Component Framework™. The classes are grouped by type. Click on each type for details about specific framework classes of that type:
  * [Abstractions](Abstractions) - Abstract classes that define the framework using various tried and true [_software design patterns_](https://en.wikipedia.org/wiki/Software_design_pattern).
  * [Elements](Elements) - Elemental components that are generally considered atomic in nature without subcomponents.
