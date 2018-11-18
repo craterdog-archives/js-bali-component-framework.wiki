@@ -48,9 +48,24 @@ To whet your appetite here is a short example Bali document showing some of the 
 The document itself is fairly straight forward. It captures the information associated with a payment from a consumer to a merchant. The example is overly simple but it should give you the gist of the power behind the Bali Component Framework™ and its associated Bali Document Notation™.
 
 ## Framework Classes
-Each of the structures and attributes within the example document maps to a Bali component class within the Bali Component Framework™. The classes are grouped by type. Click on each type for details about specific framework classes of that type and example code that uses them:
+Each of the structures and attributes within the example document maps to a Bali component class within the Bali Component Framework™. The classes are grouped by type. Click on each type for details about specific framework classes of that type:
  * [Abstractions](Abstractions)
  * [Elements](Elements)
  * [Composites](Composites)
  * [Collections](Collections)
  * [Utilities](Utilities)
+
+### Getting Started
+To install the NodeJS package for this project, execute the following command:
+```
+npm install bali-component-framework
+```
+Then add the following line to your NodeJS modules:
+```
+var bali = require('bali-component-framework);
+```
+
+Check out the example code [here](Examples).
+
+### Contributing
+Project contributors are always welcome. Create a [fork](https://github.com/craterdog-bali/js-bali-component-framework) of the project and add cool new things to the framework. When you are ready to contribute the changes create a subsequent ["pull request"](https://help.github.com/articles/about-pull-requests/). Any questions and comments can be sent to craterdog@gmail.com.
