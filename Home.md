@@ -49,11 +49,11 @@ The document itself is fairly straight forward. It captures the information asso
 
 ## Framework Classes
 Each of the structures and attributes within the example document maps to a Bali component class within the Bali Component Framework™. The classes are grouped by type. Click on each type for details about specific framework classes of that type:
- * [Abstractions](Abstractions)
- * [Elements](Elements)
- * [Composites](Composites)
- * [Collections](Collections)
- * [Utilities](Utilities)
+ * [Abstractions](Abstractions) - Abstract classes that define the framework using various tried and true [_software design patterns_](https://en.wikipedia.org/wiki/Software_design_pattern).
+ * [Elements](Elements) - Elemental components that are generally considered atomic in nature without subcomponents.
+ * [Composites](Composites) - Components that are composed of subcomponents.
+ * [Collections](Collections) - Composite components that contain a group of subcomponents that are added and removed from the collection dynamically.
+ * [Utilities](Utilities) - Utility classes that operate on components as part of the design patterns.
 
 ### Getting Started
 To install the NodeJS package for this project, execute the following command:
