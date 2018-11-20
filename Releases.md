@@ -1,3 +1,8 @@
+### [Version 1.4.0](https://www.npmjs.com/package/bali-component-framework/v/1.4.0)
+ * Simplified the Bali Document Notation™ grammar for a `document` to only allow a `component` and not a `procedure`. This makes the document model much clearer and less error prone.
+ * Removed the `bali.Block` and `bali.Procedure` classes and used the `bali.Tree` class to implement them instead.
+ * Modified the interface to the `bali.Parser` class by changing `parseComponent(source)` to `parseDocument(document)` and removed the other parse methods.
+
 ### [Version 1.3.0](https://www.npmjs.com/package/bali-component-framework/v/1.3.0)
  * Changed the `bali.Stack` class to inherit from the `bali.Collection` class.
  * Added a new `bali.Queue` collection class.
