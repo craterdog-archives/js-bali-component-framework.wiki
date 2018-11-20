@@ -1,4 +1,4 @@
-## Bali Collections
+### Description
 The [`bali.Collection`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/abstractions/Collection.js) class provides the foundation for the collection classes in the Bali Component Framework™. Collections are groups of subcomponents referred to as _items_ that are maintained and ordered following different rules depending on the specific collection type.
 
 ### Collection Framework
@@ -25,10 +25,6 @@ A sorter may be passed a specific comparator which it will then use to compare i
 The following UML class diagram shows the details for the abstract collection classes.
 ![Bali Collection Details](https://raw.githubusercontent.com/craterdog-bali/js-bali-component-framework/master/docs/images/CollectionDetails.png)
 
-### Composite Collection Details
-And the next UML class diagram shows the details for the composite collection classes.
-![Bali Sequential Collection Details](https://raw.githubusercontent.com/craterdog-bali/js-bali-component-framework/master/docs/images/CompositeCollectionDetails.png)
-
 ### Ordered Collection Details
 The next UML class diagram shows the details for the ordered collection classes.
 ![Bali Ordered Collection Details](https://raw.githubusercontent.com/craterdog-bali/js-bali-component-framework/master/docs/images/OrderedCollectionDetails.png)
@@ -37,3 +33,6 @@ The next UML class diagram shows the details for the ordered collection classes.
 And the last UML class diagram shows the details for the sortable collection classes.
 ![Bali Sortable Collection Details](https://raw.githubusercontent.com/craterdog-bali/js-bali-component-framework/master/docs/images/SortableCollectionDetails.png)
 
+### Composite Collection Details
+And the next UML class diagram shows the details for the composite collection classes.
+![Bali Sequential Collection Details](https://raw.githubusercontent.com/craterdog-bali/js-bali-component-framework/master/docs/images/CompositeCollectionDetails.png)
