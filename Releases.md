@@ -1,3 +1,8 @@
+### [Version 1.3.0](https://www.npmjs.com/package/bali-component-framework/v/1.3.0)
+ * Changed the `bali.Stack` class to inherit from the `bali.Collection` class.
+ * Added a new `bali.Queue` collection class.
+ * Modified the interface to the `bali.Comparator` class and improved the robustness of its implementation.
+
 ### [Version 1.2.1](https://www.npmjs.com/package/bali-component-framework/v/1.2.1)
  * Simplified the README file.
 
