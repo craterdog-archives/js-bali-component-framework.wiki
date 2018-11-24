@@ -1,3 +1,7 @@
+### [Version 1.4.1](https://www.npmjs.com/package/bali-component-framework/v/1.4.1)
+ * Removed unneeded constants from `src/abstractions/Types`.
+ * Updated the package dependencies to the latests versions of each package.
+
 ### [Version 1.4.0](https://www.npmjs.com/package/bali-component-framework/v/1.4.0)
  * Simplified the Bali Document Notation™ grammar for a `document` to only allow a `component` and not a `procedure`. This makes the document model much clearer and less error prone.
  * Removed the `bali.Block` and `bali.Procedure` classes and used the `bali.Tree` class to implement them instead.
