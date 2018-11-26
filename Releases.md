@@ -1,3 +1,9 @@
+### [Version 1.4.2](https://www.npmjs.com/package/bali-component-framework/v/1.4.2)
+ * Reorganized the project structure and added a unit test of the index files.
+ * Simplified some module and attribute names.
+ * Moved the `indentation` parameter in the `bali.Formatter.formatComponent(component)` method to the `bali.Formatter(indentation)` constructor.
+ * None of these changes should affect dependent modules.
+
 ### [Version 1.4.1](https://www.npmjs.com/package/bali-component-framework/v/1.4.1)
  * Removed unneeded constants from `src/abstractions/Types`.
  * Updated the package dependencies to the latests versions of each package.
