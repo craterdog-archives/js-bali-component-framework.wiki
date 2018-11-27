@@ -1,3 +1,7 @@
+### [Version 1.4.3](https://www.npmjs.com/package/bali-component-framework/v/1.4.3)
+ * Fixed a bug in the way parameters are parsed and formatted for parameterized `bali.Source` objects.
+ * Added parameters to a source component in the unit tests to prove the problem was fixed.
+
 ### [Version 1.4.2](https://www.npmjs.com/package/bali-component-framework/v/1.4.2)
  * Reorganized the project structure and added a unit test of the index files.
  * Simplified some module and attribute names.
