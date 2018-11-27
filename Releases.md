@@ -1,3 +1,7 @@
+### [Version 1.4.4](https://www.npmjs.com/package/bali-component-framework/v/1.4.4)
+ * Changed how the `bali.Parameters` class is parsed, formatted and accessed.
+ * This makes it easier to access a specific key or value in a parameter list.
+
 ### [Version 1.4.3](https://www.npmjs.com/package/bali-component-framework/v/1.4.3)
  * Fixed a bug in the way parameters are parsed and formatted for parameterized `bali.Source` objects.
  * Added parameters to a source component in the unit tests to prove the problem was fixed.
