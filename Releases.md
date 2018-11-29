@@ -1,3 +1,6 @@
+### [Version 1.4.7](https://www.npmjs.com/package/bali-component-framework/v/1.4.7)
+ * Fixed bug in top level `index.js` file.
+
 ### [Version 1.4.6](https://www.npmjs.com/package/bali-component-framework/v/1.4.6)
  * Cleaned up the language grammar for the _Bali Document Notation™_.
  * Renamed the `bali.Template` entity to `bali.Filter` and added support for regular expressions to that entity.
