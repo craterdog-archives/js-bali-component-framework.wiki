@@ -1,3 +1,7 @@
+### [Version 1.4.8](https://www.npmjs.com/package/bali-component-framework/v/1.4.8)
+ * Changed the `NATURAL` grammar rule to `NUMBER` since there is no longer a distinction needed between natural numbers and integers. This only affects the regenerated parser, no code changes are necessary.
+ * Added a new `bali.Component.getType()` method and the corresponding unit tests for each concrete component type.
+
 ### [Version 1.4.7](https://www.npmjs.com/package/bali-component-framework/v/1.4.7)
  * Fixed bug in top level `index.js` file.
 
