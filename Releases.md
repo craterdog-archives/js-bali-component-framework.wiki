@@ -1,3 +1,8 @@
+### [Version 1.4.9](https://www.npmjs.com/package/bali-component-framework/v/1.4.9)
+ * Added intrinsic functions and unit tests to the `bali.Angle`, `bali.Probability`, and `bali.Complex` classes.
+ * Added a `bali.Precision` module that handles the significant digits resulting from arithmetic and trigonometric operations. It is used to implement the intrinsic functions for the `bali.Angle`, `bali.Probability`, and `bali.Complex` classes.
+ * Fixed bugs in error reporting for several element types.
+
 ### [Version 1.4.8](https://www.npmjs.com/package/bali-component-framework/v/1.4.8)
  * Changed the `NATURAL` grammar rule to `NUMBER` since there is no longer a distinction needed between natural numbers and integers. This only affects the regenerated parser, no code changes are necessary.
  * Added a new `bali.Component.getType()` method and the corresponding unit tests for each concrete component type.
