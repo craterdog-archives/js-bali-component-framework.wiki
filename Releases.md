@@ -1,3 +1,6 @@
+### [Version 1.4.10](https://www.npmjs.com/package/bali-component-framework/v/1.4.10)
+ * Fixed bugs in the `this.comparedTo(that)` methods. They were using `typeof` to determine the object types for `this` and `that` which always returned type `'object'`. Now they use `this.constructor.name` string comparisons.
+
 ### [Version 1.4.9](https://www.npmjs.com/package/bali-component-framework/v/1.4.9)
  * Added intrinsic functions and unit tests to the `bali.Angle`, `bali.Probability`, and `bali.Complex` classes.
  * Added a `bali.Precision` module that handles the significant digits resulting from arithmetic and trigonometric operations. It is used to implement the intrinsic functions for the `bali.Angle`, `bali.Probability`, and `bali.Complex` classes.
