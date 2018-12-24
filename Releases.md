@@ -1,3 +1,6 @@
+### [Version 1.4.12](https://www.npmjs.com/package/bali-component-framework/v/1.4.12)
+ * Changed the list randomizer to generate a random ordinal index using the `bali.codex.randomIndex(length)` function instead of the `Math.random()` function. Simplified the `bali.List.shuffleItems()` method and added unit tests to test it.
+
 ### [Version 1.4.11](https://www.npmjs.com/package/bali-component-framework/v/1.4.11)
  * Changed the `bali.codex.randomIndex(length)` implementation to return an **ordinal** index in the range `[1..length]` to be consistent with the rest of the Bali collection index semantics.
  * Added a `bali.codex.randomProbability()` function that returns a random probability in the range `[0..1]`.
