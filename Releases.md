@@ -1,5 +1,5 @@
 ### [Version 1.4.11](https://www.npmjs.com/package/bali-component-framework/v/1.4.11)
- * Changed the `bali.codex.randomIndex(length)` implementation to return an **ordinal** index in the range [1..length] to be consistent with the rest of the Bali collection index semantics.
+ * Changed the `bali.codex.randomIndex(length)` implementation to return an **ordinal** index in the range `[1..length]` to be consistent with the rest of the Bali collection index semantics.
  * Added a `bali.codex.randomProbability()` function that returns a random probability in the range `[0..1]`.
  * Added a `bali.Probability.randomProbability()` function that returns a random probability in the range `[false..true]`.
  * Added a `bali.Binary.randomBytes(numberOfBytes)` function.
