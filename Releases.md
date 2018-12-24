@@ -1,3 +1,7 @@
+### [Version 1.4.13](https://www.npmjs.com/package/bali-component-framework/v/1.4.13)
+ * Made the `bali.Collection.addItem(item)` method signature consistent for all concrete subtypes.  They all now return a boolean stating whether or not the item as added successfully. Note, the `bali.Stack` and `bali.Queue` classes will throw an exception when this method is called and the collection is at full capacity.
+ * The `bali.Catalog.addItem(association)` method now returns false when attempting to add an association with the same key as an existing association in the catalog rather than overwriting the association value.  This was considered a bug in the original implementation.
+
 ### [Version 1.4.12](https://www.npmjs.com/package/bali-component-framework/v/1.4.12)
  * Changed the list randomizer to generate a random ordinal index using the `bali.codex.randomIndex(length)` function instead of the `Math.random()` function. Simplified the `bali.List.shuffleItems()` method and added unit tests to test it.
 
