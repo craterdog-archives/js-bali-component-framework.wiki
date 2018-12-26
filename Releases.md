@@ -1,3 +1,6 @@
+### [Version 1.4.14](https://www.npmjs.com/package/bali-component-framework/v/1.4.14)
+ * Added a `bali.Exception` class for real runtime exceptions and made it clear that when the code throws an `Error` exception it represents a bug in the calling code. The new `bali.Exception` extends `Error` and adds an `exception` attribute that is a `bali.Catalog` containing the exception attributes.
+
 ### [Version 1.4.13](https://www.npmjs.com/package/bali-component-framework/v/1.4.13)
  * Made the `bali.Collection.addItem(item)` method signature consistent for all concrete subtypes.  They all now return a boolean stating whether or not the item as added successfully. Note, the `bali.Stack` and `bali.Queue` classes will throw an exception when this method is called and the collection is at full capacity.
  * The `bali.Catalog.addItem(association)` method now returns false when attempting to add an association with the same key as an existing association in the catalog rather than overwriting the association value.  This was considered a bug in the original implementation.
