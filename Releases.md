@@ -1,6 +1,7 @@
 ### [Version 1.5.0](https://www.npmjs.com/package/bali-component-framework/v/1.5.0)
  * Added intrinsic interface checking functions to the `bali.types` module.
  * Refactored the methods and functions for many of the element classes to be consistent with the intrinsic interfaces required by the Bali Virtual Machine™.
+ * Changed the packaging build plugin to `webpack` to handle ES6 features especially `const`.
 
 ### [Version 1.4.14](https://www.npmjs.com/package/bali-component-framework/v/1.4.14)
  * Added a `bali.Exception` class for real runtime exceptions and made it clear that when the code throws an `Error` exception it represents a bug in the calling code. The new `bali.Exception` extends `Error` and adds an `exception` attribute that is a `bali.Catalog` containing the exception attributes.
