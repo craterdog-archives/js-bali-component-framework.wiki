@@ -1,3 +1,6 @@
+### [Version 1.5.1](https://www.npmjs.com/package/bali-component-framework/v/1.5.1)
+ * Refactored several collection methods to make them more usable and more efficient.
+
 ### [Version 1.5.0](https://www.npmjs.com/package/bali-component-framework/v/1.5.0)
  * Added intrinsic interface checking functions to the `bali.types` module.
  * Refactored the methods and functions for many of the element classes to be consistent with the intrinsic interfaces required by the Bali Virtual Machine™.
