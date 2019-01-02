@@ -1,3 +1,6 @@
+### [Version 1.5.2](https://www.npmjs.com/package/bali-component-framework/v/1.5.2)
+ * Replace most of the `var` qualifiers with `const` for better testing.
+
 ### [Version 1.5.1](https://www.npmjs.com/package/bali-component-framework/v/1.5.1)
  * Refactored several collection methods to make them more usable and more efficient.
 
