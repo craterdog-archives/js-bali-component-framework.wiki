@@ -1,3 +1,13 @@
+### [Version 1.6.1](https://www.npmjs.com/package/bali-component-framework/v/1.6.1)
+ * Renamed the `from(literal, parameters)` constructors for the element classes to `fromLiteral(literal, parameters)` to make it clearer what the constructor does.
+ * Renamed the `from(collection, parameters)` constructors for the collection classes to `fromSequential(sequential, parameters)` to be consistent with the element constructors where sequential is any type, Bali or native, that can be iterated over.
+
+### [Version 1.6.0](https://www.npmjs.com/package/bali-component-framework/v/1.6.0)
+ * Refactored the way elements process parameters. They now use the parameter values to adjust the raw value into a canonical form which can be accessed using a `toLiteral()` method on the elements.
+ * Added a `from(literal, parameters)` constructor to each element type. This provides a consistent way to create a new element from its Bali literal source string.
+ * Renamed the `bali.Filter` class to `bali.Pattern` and added a `component.matches(pattern)` method that can take a pattern or regular expression text string and use it to determine whether or not the string version of the component matches the pattern.
+ * Refactored the grammar rule for 'number' to depend on 'angle' since that is the true semantics of a polar complex number.
+
 ### [Version 1.5.2](https://www.npmjs.com/package/bali-component-framework/v/1.5.2)
  * Replace most of the `var` qualifiers with `const` for better testing.
 
