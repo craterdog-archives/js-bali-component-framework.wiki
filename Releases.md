@@ -1,3 +1,76 @@
+### [Version 1.6.1](https://www.npmjs.com/package/bali-component-framework/v/1.6.1)
+ * Renamed the `from(literal, parameters)` constructors for the element classes to `fromLiteral(literal, parameters)` to make it clearer what the constructor does.
+ * Renamed the `from(collection, parameters)` constructors for the collection classes to `fromSequential(sequential, parameters)` to be consistent with the element constructors where sequential is any type, Bali or native, that can be iterated over.
+
+### [Version 1.6.0](https://www.npmjs.com/package/bali-component-framework/v/1.6.0)
+ * Refactored the way elements process parameters. They now use the parameter values to adjust the raw value into a canonical form which can be accessed using a `toLiteral()` method on the elements.
+ * Added a `from(literal, parameters)` constructor to each element type. This provides a consistent way to create a new element from its Bali literal source string.
+ * Renamed the `bali.Filter` class to `bali.Pattern` and added a `component.matches(pattern)` method that can take a pattern or regular expression text string and use it to determine whether or not the string version of the component matches the pattern.
+ * Refactored the grammar rule for 'number' to depend on 'angle' since that is the true semantics of a polar complex number.
+
+### [Version 1.5.2](https://www.npmjs.com/package/bali-component-framework/v/1.5.2)
+ * Replace most of the `var` qualifiers with `const` for better testing.
+
+### [Version 1.5.1](https://www.npmjs.com/package/bali-component-framework/v/1.5.1)
+ * Refactored several collection methods to make them more usable and more efficient.
+
+### [Version 1.5.0](https://www.npmjs.com/package/bali-component-framework/v/1.5.0)
+ * Added intrinsic interface checking functions to the `bali.types` module.
+ * Refactored the methods and functions for many of the element classes to be consistent with the intrinsic interfaces required by the Bali Virtual Machine™.
+ * Changed the packaging build plugin to `webpack` to handle ES6 features especially `const`.
+
+### [Version 1.4.14](https://www.npmjs.com/package/bali-component-framework/v/1.4.14)
+ * Added a `bali.Exception` class for real runtime exceptions and made it clear that when the code throws an `Error` exception it represents a bug in the calling code. The new `bali.Exception` extends `Error` and adds an `exception` attribute that is a `bali.Catalog` containing the exception attributes.
+
+### [Version 1.4.13](https://www.npmjs.com/package/bali-component-framework/v/1.4.13)
+ * Made the `bali.Collection.addItem(item)` method signature consistent for all concrete subtypes.  They all now return a boolean stating whether or not the item as added successfully. Note, the `bali.Stack` and `bali.Queue` classes will throw an exception when this method is called and the collection is at full capacity.
+ * The `bali.Catalog.addItem(association)` method now returns false when attempting to add an association with the same key as an existing association in the catalog rather than overwriting the association value.  This was considered a bug in the original implementation.
+
+### [Version 1.4.12](https://www.npmjs.com/package/bali-component-framework/v/1.4.12)
+ * Changed the list randomizer to generate a random ordinal index using the `bali.codex.randomIndex(length)` function instead of the `Math.random()` function. Simplified the `bali.List.shuffleItems()` method and added unit tests to test it.
+
+### [Version 1.4.11](https://www.npmjs.com/package/bali-component-framework/v/1.4.11)
+ * Changed the `bali.codex.randomIndex(length)` implementation to return an **ordinal** index in the range `[1..length]` to be consistent with the rest of the Bali collection index semantics.
+ * Added a `bali.codex.randomProbability()` function that returns a random probability in the range `[0..1]`.
+ * Added a `bali.Probability.randomProbability()` function that returns a random probability in the range `[false..true]`.
+ * Added a `bali.Binary.randomBytes(numberOfBytes)` function.
+
+### [Version 1.4.10](https://www.npmjs.com/package/bali-component-framework/v/1.4.10)
+ * Fixed bugs in the `this.comparedTo(that)` methods. They were using `typeof` to determine the object types for `this` and `that` which always returned type `'object'`. Now they use `this.constructor.name` string comparisons.
+
+### [Version 1.4.9](https://www.npmjs.com/package/bali-component-framework/v/1.4.9)
+ * Added intrinsic functions and unit tests to the `bali.Angle`, `bali.Probability`, and `bali.Complex` classes.
+ * Added a `bali.Precision` module that handles the significant digits resulting from arithmetic and trigonometric operations. It is used to implement the intrinsic functions for the `bali.Angle`, `bali.Probability`, and `bali.Complex` classes.
+ * Fixed bugs in error reporting for several element types.
+
+### [Version 1.4.8](https://www.npmjs.com/package/bali-component-framework/v/1.4.8)
+ * Changed the `NATURAL` grammar rule to `NUMBER` since there is no longer a distinction needed between natural numbers and integers. This only affects the regenerated parser, no code changes are necessary.
+ * Added a new `bali.Component.getType()` method and the corresponding unit tests for each concrete component type.
+
+### [Version 1.4.7](https://www.npmjs.com/package/bali-component-framework/v/1.4.7)
+ * Fixed bug in top level `index.js` file.
+
+### [Version 1.4.6](https://www.npmjs.com/package/bali-component-framework/v/1.4.6)
+ * Cleaned up the language grammar for the _Bali Document Notation™_.
+ * Renamed the `bali.Template` entity to `bali.Filter` and added support for regular expressions to that entity.
+
+### [Version 1.4.5](https://www.npmjs.com/package/bali-component-framework/v/1.4.5)
+ * Added a `bali.Reserved` element type to the Bali Document Notation™ to support temporary variables generated by the assembler.
+
+### [Version 1.4.4](https://www.npmjs.com/package/bali-component-framework/v/1.4.4)
+ * Changed how the `bali.Parameters` class is parsed, formatted and accessed.
+ * This makes it easier to access a specific key or value in a parameter list.
+
+### [Version 1.4.3](https://www.npmjs.com/package/bali-component-framework/v/1.4.3)
+ * Fixed a bug in the way parameters are parsed and formatted for parameterized `bali.Source` objects.
+ * Added parameters to a source component in the unit tests to prove the problem was fixed.
+
+### [Version 1.4.2](https://www.npmjs.com/package/bali-component-framework/v/1.4.2)
+ * Reorganized the project structure and added a unit test of the index files.
+ * Simplified some module and attribute names.
+ * Moved the `indentation` parameter in the `bali.Formatter.formatComponent(component)` method to the `bali.Formatter(indentation)` constructor.
+ * None of these changes should affect dependent modules.
+
 ### [Version 1.4.1](https://www.npmjs.com/package/bali-component-framework/v/1.4.1)
  * Removed unneeded constants from `src/abstractions/Types`.
  * Updated the package dependencies to the latests versions of each package.
