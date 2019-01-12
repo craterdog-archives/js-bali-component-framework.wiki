@@ -1,9 +1,10 @@
 ### Abstract Components
-The [`bali.Component`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/abstractions/Component.js) class provides the foundation for all other classes in the Bali Component Framework™. It defines canonical implementations for common methods that all classes should implement like:
+The [`bali.Component`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/abstractions/Component.js) class provides the foundation for all other classes in the Bali Component Framework™. It defines canonical implementations for common methods that all component classes implement like:
  * **`getType()`** - Returns a reference to the Bali type definition for the component. The reference is a URL that can be used to retrieve the document containing the type definition from the Bali Nebula™.
  * **`toString()`** - Returns a canonically formatted source string containing the Bali Document Notation™ form of this component.
  * **`isEqualTo(that)`** - Returns whether or not the canonical string format of this component is equal to the canonical string format of that component.
  * **`comparedTo(that)`** - Returns a _signum_ value showing how this component compares to that component using their natural ordering: `-1` if this < that; `0` if this = that; and `1` if this > that.
+ * **`matches(pattern)`** - Returns whether or not this component matches the specified pattern. The pattern may be a [regular expression](https://en.wikipedia.org/wiki/Regular_expression) that is used to match the source string for this component, or another component that is used as a template to see if this component matches it.
 
 ### Component Framework
 The following UML class diagram shows a high-level view of the base component classes.
