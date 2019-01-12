@@ -1,3 +1,8 @@
+### [Version 1.7.4](https://www.npmjs.com/package/bali-component-framework/v/1.7.4)
+ * Simplified how parameters are accessed from parameter lists.
+ * Removed `value instanceof bali.Component` check from `bali.Composite.asComponent()` method once and for all since it can't made to behave with the circular dependency between `bali.Composite` and the Bali elements classes.  This circular dependency cannot be avoided and provides a much nicer interface between Bali and JS.
+ * Revisited all `require()` statements in the modules and index.js files to make sure they always require the modules in the same order to help minimize the effects of the circular dependency.
+
 ### [Version 1.6.1](https://www.npmjs.com/package/bali-component-framework/v/1.6.1)
  * Renamed the `from(literal, parameters)` constructors for the element classes to `fromLiteral(literal, parameters)` to make it clearer what the constructor does.
  * Renamed the `from(collection, parameters)` constructors for the collection classes to `fromSequential(sequential, parameters)` to be consistent with the element constructors where sequential is any type, Bali or native, that can be iterated over.
