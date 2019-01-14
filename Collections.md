@@ -1,18 +1,17 @@
-### Description
-The [`bali.Collection`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/abstractions/Collection.js) class provides the foundation for the collection classes in the Bali Component Framework™. Collections are groups of subcomponents referred to as _items_ that are maintained and ordered following different rules depending on the specific collection type.
+### Composite Framework
+The following UML class diagram shows a high-level view of the composite component types.
+![Composite Framework](https://raw.githubusercontent.com/craterdog-bali/js-bali-component-framework/master/docs/images/CompositeFramework.png)
 
-### Collection Framework
-The following UML class diagram shows a high-level view of both the abstract and concrete collection classes.
-![Bali Collection Framework](https://raw.githubusercontent.com/craterdog-bali/js-bali-component-framework/master/docs/images/CollectionFramework.png)
+The abstract types are Italicized with a yellow background, the utility types have a green background, and the concrete composite types have a blue background. Notice that there is an abstract `bali.Collection` composite type which has concrete subtypes shown with a purple background. The collection types and their associated utility types are covered in more detail [here](Collections).
 
-Each concrete collection class enforces different rules for managing its items:
- * [**`bali.List`**](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/collections/List.js) - A list is a collection that maintains its items in the order in which they were added, but also allows its items to be sorted if desired using a [`bali.Comparator`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/components/Comparator.js) component.
- * [**`bali.Range`**](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/composites/Range.js) - A range is a collection that constrains another collection to a specific subset of its items by specifying the first and last item to be included in the range.
- * [**`bali.Set`**](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/collections/Set.js) - A set is an ordered collection that automatically orders its items in their natural order and does not allow duplicate items.
- * [**`bali.Queue`**](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/collections/Queue.js) - A queue is a collection of items that are added and removed sequentially and strictly enforces the "first in, first out" (aka FIFO) ordering.
- * [**`bali.Stack`**](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/collections/Stack.js) - A stack is a collection of items that are added and removed sequentially and strictly enforces the "last in, first out" (aka LIFO) ordering.
- * [**`bali.Catalog`**](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/collections/Catalog.js) - A catalog is like a list collection whose items are [`bali.Association`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/composites/Association.js) components each containing a key that is mapped to a value, both of which are also components. A catalog collection may also be sorted based on its keys if desired.
- * [**`bali.Tree`**](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/composites/Tree.js) - A tree maintains a collection of child components that are kept in the order in which they were added. Each node in the tree has a specified type which defines the semantics of the node and the allowed types of each of its children nodes.
+### Collection Components
+The [`bali.Collection`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/abstractions/Collection.js) type provides the foundation for all types that maintain a dynamic sequence of items where each item is also a component. Since a collection is a subtype of composite it allows its items to be _iterated_ over using the [`bali.Iterator`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/utilities/Iterator.js) utility type. The following enumerates the concrete collection types:
+ * [`bali.Catalog`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/collections/Catalog.js) - The catalog collection type is use to maintain a list of [`bali.Association`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/composites/Association.js)s between _keys_ and _values_. The order of the associations within a catalog can be changed or sorted as needed using the [`bali.Sorter`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/utilities/Sorter.js) utility type.
+ * [`bali.List`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/collections/List.js) - The list collection type is use to maintain a list of items where each item is a component. The order of the items within a list can be changed or sorted as needed using the [`bali.Sorter`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/utilities/Sorter.js) utility type.
+ * [`bali.Queue`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/collections/Queue.js) - The queue collection type is a sequence of items that are added and removed from the queue sequentially and strictly enforces the "**first** in, first out" (aka FIFO) ordering.
+ * [`bali.Set`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/collections/Set.js) - The set collection type is an ordered collection that automatically orders its items using the [`bali.Comparator`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/utilities/Comparator.js) utility type and does not allow duplicate items to be added.
+ * [`bali.Stack`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/collections/Stack.js) - The stack collection type is a sequence of items that are added and removed from the stack sequentially and strictly enforces the "**last** in, first out" (aka LIFO) ordering.
+
 
 There are also several types of helper classes that work with collections to perform specific tasks:
  * [**`bali.Iterator`**](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/components/Iterator.js) - An iterator component moves over a collection allowing a program to look at the items in the collection one at a time in order, either moving forwards through the collection or backwards through the collection.
@@ -24,15 +23,3 @@ A sorter may be passed a specific comparator which it will then use to compare i
 ### Collection Details
 The following UML class diagram shows the details for the abstract collection classes.
 ![Bali Collection Details](https://raw.githubusercontent.com/craterdog-bali/js-bali-component-framework/master/docs/images/CollectionDetails.png)
-
-### Ordered Collection Details
-The next UML class diagram shows the details for the ordered collection classes.
-![Bali Ordered Collection Details](https://raw.githubusercontent.com/craterdog-bali/js-bali-component-framework/master/docs/images/OrderedCollectionDetails.png)
-
-### Sortable Collection Details
-And the last UML class diagram shows the details for the sortable collection classes.
-![Bali Sortable Collection Details](https://raw.githubusercontent.com/craterdog-bali/js-bali-component-framework/master/docs/images/SortableCollectionDetails.png)
-
-### Composite Collection Details
-And the next UML class diagram shows the details for the composite collection classes.
-![Bali Sequential Collection Details](https://raw.githubusercontent.com/craterdog-bali/js-bali-component-framework/master/docs/images/CompositeCollectionDetails.png)
