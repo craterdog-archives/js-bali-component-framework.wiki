@@ -2,7 +2,7 @@
 The following UML class diagram shows a high-level view of the base component classes.
 ![Bali Component Framework](https://raw.githubusercontent.com/craterdog-bali/js-bali-component-framework/master/docs/images/ComponentFramework.png)
 
-This framework implements several of the [Gang of Four Design Patterns](https://www.amazon.com/Design-Patterns-Object-Oriented-Addison-Wesley-Professional-ebook/dp/B000SEIBB8) including the [Composite](https://en.wikipedia.org/wiki/Composite_pattern), [Iterator](https://en.wikipedia.org/wiki/Iterator_pattern), and [Visitor](https://en.wikipedia.org/wiki/Visitor_pattern) patterns.
+This framework implements several of the more common [Gang of Four Design Patterns](https://en.wikipedia.org/wiki/Design_Patterns) including the [Composite](https://en.wikipedia.org/wiki/Composite_pattern), [Iterator](https://en.wikipedia.org/wiki/Iterator_pattern) and [Visitor](https://en.wikipedia.org/wiki/Visitor_pattern) patterns.
 
 ### Abstract Components
 The [`bali.Component`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/abstractions/Component.js) class provides the foundation for all other classes in the Bali Component Framework™. It defines canonical implementations for common methods that all component classes implement including:
