@@ -1,19 +1,19 @@
-![Components](https://raw.githubusercontent.com/craterdog-bali/js-bali-component-framework/master/docs/images/Components.png)
+## The Bali Component Framework™
+
+![Components](https://raw.githubusercontent.com/craterdog-bali/js-bali-component-framework/master/docs/images/BaliPyramid-ComponentFramework.png)
 
 _**WARNING:**_
 _This project is still in its early stages and the classes and interfaces to the classes are likely to change._
 
 ### Overview
-This project provides the foundation for the [_Bali Nebula™_](https://github.com/craterdog-bali/bali-project-documentation/wiki). It defines a framework of JavaScript classes designed to run in both the cloud on NodeJS servers and in your browser. It also implements the [_Bali Document Notation™_](https://github.com/craterdog-bali/bali-project-documentation/wiki/The-Bali-Reference-Guide:-Part-I) which allows your browser to communicate with the cloud services similar to the way _JSON_ based web services work.
+The Bali Component Framework™ provides a foundation for the [_Bali Nebula™_](https://github.com/craterdog-bali/bali-project-documentation/wiki). It provides a rich JavaScript framework of _elements_ and _collections_ that can be used to capture structured information and processes. This information can then be captured in documents using [_Bali Document Notation™_](https://github.com/craterdog-bali/bali-project-documentation/wiki/The-Bali-Reference-Guide). The documents can later be imported back into the corresponding JavaScript components.
 
-The Bali Component Framework™ is like JavaScript on steroids. It supports a much richer set of primitive types (13 in all) and collection types (6 in all) than JavaScript's five total types. It also provides powerful higher-level programming constructs that integrate directly with the _Bali Nebula™_.
-
-Everything in this framework is a Bali component and inherits from the [`bali.Component`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/abstractions/Component.js) class. Each component can be formatted as a portable document containing [Bali Document Notation™](https://github.com/craterdog-bali/bali-project-documentation/wiki/The-Bali-Reference-Guide:-Part-I) which is like _JSON_ on steroids. Similarly, a string containing Bali Document Notation™ can be parsed back into its corresponding Bali components.
+The Bali Component Framework™ is like JSON on steroids. It supports a much richer set of primitive types (13 in all) and collection types (6 in all) than JSON's five total types. It also provides powerful higher-level programming constructs that may integrate directly with the _Bali Nebula™_.
 
 This project provides all of the JavaScript/NodeJS modules that are required to work with Bali components and Bali Document Notation™ strings.
 
 ### Example Document
-To whet your appetite here is a short example Bali document showing some of the capabilities of the Bali Document Notation™:
+To whet your appetite here is a short example Bali document demonstrating some of the component types available from the Bali Document Notation™:
 ```
 [
     $transactionId: #LYZ6PJ9GBABSF18MQMBSJDV7KAPV4MS7
@@ -50,10 +50,9 @@ The document itself is fairly straight forward. It captures the information asso
 ### Framework Classes
 Each of the structures and attributes within the example document maps to a Bali component class within the Bali Component Framework™. The classes are grouped by type. Click on each type for details about specific framework classes of that type:
  * [Abstractions](Abstractions) - Abstract classes that define the framework using various tried and true [_software design patterns_](https://en.wikipedia.org/wiki/Software_design_pattern).
- * [Elements](Elements) - Elemental components that are generally considered atomic in nature without subcomponents.
+ * [Elements](Elements) - Elemental components that are generally considered atomic in nature without any subcomponents.
  * [Composites](Composites) - Components that are composed of subcomponents.
- * [Collections](Collections) - Composite components that contain a group of subcomponents that are added and removed from the collection dynamically.
- * [Utilities](Utilities) - Utility classes that operate on components as part of the design patterns.
+ * [Collections](Collections) - Composite components that contain a group of subcomponents that can be added and removed from the collection dynamically.
 
 ### Getting Started
 To install the NodeJS package for this project, execute the following command:
