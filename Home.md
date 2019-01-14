@@ -6,7 +6,7 @@ _**WARNING:**_
 _This project is still in its early stages and the classes and interfaces to the classes are likely to change._
 
 ### Overview
-The Bali Component Framework™ provides a foundation for the [_Bali Nebula™_](https://github.com/craterdog-bali/bali-project-documentation/wiki). It provides a rich JavaScript framework of _elements_ and _collections_ that can be used to capture structured information and processes. This information can then be captured in documents using [_Bali Document Notation™_](https://github.com/craterdog-bali/bali-project-documentation/wiki/The-Bali-Reference-Guide). The documents can later be imported back into the corresponding JavaScript components.
+The Bali Component Framework™ provides a foundation for the [_Bali Nebula™_](https://github.com/craterdog-bali/bali-project-documentation/wiki). It provides a rich JavaScript framework of _elements_ and _collections_ that can be used to capture structured information and processes. This information can then be captured in documents using [_Bali Document Notation™_](https://github.com/craterdog-bali/bali-project-documentation/wiki/The-Bali-Reference-Guide:-Part-I). The documents can later be imported back into the corresponding JavaScript components.
 
 The Bali Component Framework™ is like JSON on steroids. It supports a much richer set of primitive types (13 in all) and collection types (6 in all) than JSON's five total types. It also provides powerful higher-level programming constructs that may integrate directly with the _Bali Nebula™_.
 
