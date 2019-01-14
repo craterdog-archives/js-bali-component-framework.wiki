@@ -1,3 +1,7 @@
+### [Version 1.8.1](https://www.npmjs.com/package/bali-component-framework/v/1.8.1)
+ * Refactored `index.js` files to make sure all modules are loaded in the same order no matter what.
+ * Changed `Composite.asComponent()` to `utilities.converter.asElement()` to eliminate the circular dependencies that it caused.
+
 ### [Version 1.7.4](https://www.npmjs.com/package/bali-component-framework/v/1.7.4)
  * Simplified how parameters are accessed from parameter lists.
  * Removed `value instanceof bali.Component` check from `bali.Composite.asComponent()` method once and for all since it can't made to behave with the circular dependency between `bali.Composite` and the Bali elements classes.  This circular dependency cannot be avoided and provides a much nicer interface between Bali and JS.
