@@ -2,7 +2,7 @@
 The following UML class diagram shows a high-level view of the composite component types.
 ![Composite Framework](https://raw.githubusercontent.com/craterdog-bali/js-bali-component-framework/master/docs/images/CompositeFramework.png)
 
-The abstract types are Italicized with a yellow background, the utility types have a green background, and the concrete composite types have a blue background. Notice that there is an abstract `bali.Collection` composite type which has concrete subtypes shown with a purple background. The collection types are covered in more detail [here](Collections).
+The abstract types are Italicized with a yellow background, the utility types have a green background, and the concrete composite types have a blue background. Notice that there is an abstract `bali.Collection` composite type which has concrete subtypes shown with a purple background. The collection types and their associated utility types are covered in more detail [here](Collections).
 
 ### Composite Components
 The [`bali.Composite`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/abstractions/Composite.js) type provides the foundation for all types that consist of subcomponents. It allows its subcomponents to be _iterated_ over in a general way using the [`bali.Iterator`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/utilities/Iterator.js) utility type. The following concrete composite types are worth pointing out in more detail:
