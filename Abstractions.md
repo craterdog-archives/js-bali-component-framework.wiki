@@ -1,9 +1,10 @@
 ### Abstract Components
-The [`bali.Component`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/abstractions/Component.js) class provides the foundation for all other classes in the Bali Component Framework™. It defines canonical implementations for common methods that all classes should implement like:
- * **`toString()`** - Returns a consistently formatted string containing the Bali Document Notation™ form of this component.
+The [`bali.Component`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/abstractions/Component.js) class provides the foundation for all other classes in the Bali Component Framework™. It defines canonical implementations for common methods that all component classes implement like:
+ * **`getType()`** - Returns a reference to the Bali type definition for the component. The reference is a URL that can be used to retrieve the document containing the type definition from the Bali Nebula™.
+ * **`toString()`** - Returns a canonically formatted source string containing the Bali Document Notation™ form of this component.
  * **`isEqualTo(that)`** - Returns whether or not the canonical string format of this component is equal to the canonical string format of that component.
  * **`comparedTo(that)`** - Returns a _signum_ value showing how this component compares to that component using their natural ordering: `-1` if this < that; `0` if this = that; and `1` if this > that.
- * **`getHash()`** - Returns a unique canonical integer _hash_ value for this component so that it can be used efficiently in a _hash table_.
+ * **`matches(pattern)`** - Returns whether or not this component matches the specified pattern. The pattern may be a [regular expression](https://en.wikipedia.org/wiki/Regular_expression) that is used to match the source string for this component, or another component that is used as a template to see if this component matches it.
 
 ### Component Framework
 The following UML class diagram shows a high-level view of the base component classes.
@@ -13,7 +14,7 @@ This framework implements several of the [Gang of Four Design Patterns](https://
 
 The component classes are split into two types of components:
  * [**`bali.Element`**](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/abstractions/Element.js) - Elemental components are atomic in nature and not generally broken down into smaller pieces.
- * [**`bali.Composite`**](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/abstractions/Composite.js) - Composite components are made up of smaller subcomponents.
+ * [**`bali.Composite`**](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/abstractions/Composite.js) - Composite components are made up of smaller subcomponents including elements and other composite components.
  
 Complex nested component structures can be constructed out of composite components. A [`bali.Visitor`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/abstractions/Visitor.js) component is designed to visit each subcomponent in a complex component and perform tasks based on the type of visited component. For example, any component can be visited by a [`bali.ComponentFormatter`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/utilities/ComponentFormatter.js) visitor which generates the corresponding Bali Document Notation™ text string for the component.
 
@@ -21,5 +22,5 @@ Complex nested component structures can be constructed out of composite componen
 The following UML class diagram shows the details for the base component classes.
 ![Bali Component Details](https://raw.githubusercontent.com/craterdog-bali/js-bali-component-framework/master/docs/images/ComponentDetails.png)
 
-Notice that in addition to the canonical methods defined by the [`bali.Component`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/abstractions/Component.js) class a component may be parameterized to further constrain its type and behavior. In the [example transaction document](Home#example-document) the numbers representing currency amounts where parameterized with the currency type (`$USD` or `$EUR`). Also the timestamp was parameterized with the location information `($city: "Madrid", $country: "Spain")` that can be used to determine the timezone for the timestamp.
+Notice that in addition to the canonical methods defined by the [`bali.Component`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/abstractions/Component.js) class a component may be parameterized to further constrain its type and behavior. In the [example transaction document](Home#example-document) the numbers representing currency amounts where parameterized with the currency type (`$USD` or `$EUR`). Also the timestamp was parameterized with the location information `($city: "Madrid", $country: "Spain")` which can be used to determine the timezone for the timestamp.
 

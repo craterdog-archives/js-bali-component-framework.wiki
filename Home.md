@@ -31,17 +31,17 @@ To whet your appetite here is a short example Bali document showing some of the 
             $name: "Hover Board"
             $version: v2.65
             $quantity: 1
-            $price: 142.00($USD)
+            $price: 142.00($units: $USD)
         ]
         [
             $name: "Hover Battery Packs"
             $version: v15.3.7
             $quantity: 2
-            $price: 16.00($USD)
+            $price: 16.00($units: $USD)
         ]
     ]
-    $tax: 10.77($EUR)
-    $total: 184.77($EUR)
+    $tax: 10.77($units: $EUR)
+    $total: 184.77($units: $EUR)
 ]
 ```
 

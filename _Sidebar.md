@@ -4,5 +4,4 @@
  * [Elements](Elements)
  * [Composites](Composites)
  * [Collections](Collections)
- * [Utilities](Utilities)
  * [Code Examples](Examples)
