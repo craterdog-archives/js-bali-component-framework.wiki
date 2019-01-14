@@ -12,14 +12,13 @@ The [`bali.Collection`](https://github.com/craterdog-bali/js-bali-component-fram
  * [`bali.Set`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/collections/Set.js) - The set collection type is an ordered collection that automatically orders its items using the [`bali.Comparator`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/utilities/Comparator.js) utility type and does not allow duplicate items to be added.
  * [`bali.Stack`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/collections/Stack.js) - The stack collection type is a sequence of items that are added and removed from the stack sequentially and strictly enforces the "**last** in, first out" (aka LIFO) ordering.
 
+As mentioned above, there are several utility types that work with collections to perform specific tasks:
+ * [`bali.Iterator`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/utilities/Iterator.js) - An iterator moves over a collection allowing a program to look at the items in the collection one at a time in order, either moving forwards through the collection or backwards through the collection.
+ * [`bali.Sorter`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/utilities/Sorter.js) - A sorter implements a specific sorting algorithm and can be used to sort any sortable collection like a [`bali.List`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/collections/List.js) or [`bali.Catalog`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/collections/Catalog.js). The default sorting algorithm is a merge sort.
+ * [`bali.Comparator`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/utilities/Comparator.js) - A comparator can be used to compare two components (usually items in a collection) to determine their ordering. The default comparator determines the "natural" ordering of the two components.
 
-There are also several types of helper classes that work with collections to perform specific tasks:
- * [**`bali.Iterator`**](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/components/Iterator.js) - An iterator component moves over a collection allowing a program to look at the items in the collection one at a time in order, either moving forwards through the collection or backwards through the collection.
- * [**`bali.Sorter`**](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/components/Sorter.js) - A sorter component implements a specific sorting algorithm and can be used to sort any sortable collection like a [`bali.List`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/collections/List.js) or [`bali.Catalog`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/collections/Catalog.js). The default sorting algorithm is a merge sort.
- * [**`bali.Comparator`**](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/components/Comparator.js) - A comparator component can be used to compare two other components (usually items in a collection) for their ordering. The default comparator determines the "natural" ordering of the two components.
-
-A sorter may be passed a specific comparator which it will then use to compare items while sorting them. Similarly, a collection can be passed a specific sorter when asking it to sort its items.
+A set or a sorter may be passed a specific comparator for it to use to compare items when ordering them. Similarly, a collection can be passed a specific sorter when asking it to sort its items.
  
 ### Collection Details
-The following UML class diagram shows the details for the abstract collection classes.
+The following UML class diagram shows the details for the collection types.
 ![Bali Collection Details](https://raw.githubusercontent.com/craterdog-bali/js-bali-component-framework/master/docs/images/CollectionDetails.png)
