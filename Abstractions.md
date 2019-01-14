@@ -1,5 +1,5 @@
 ### Component Framework
-The following UML class diagram shows a high-level view of the base component classes.
+The following UML class diagram shows a high-level view of the abstract component classes.
 ![Bali Component Framework](https://raw.githubusercontent.com/craterdog-bali/js-bali-component-framework/master/docs/images/ComponentFramework.png)
 
 This framework implements several of the more common [Gang of Four Design Patterns](https://en.wikipedia.org/wiki/Design_Patterns) including the [Composite](https://en.wikipedia.org/wiki/Composite_pattern), [Iterator](https://en.wikipedia.org/wiki/Iterator_pattern) and [Visitor](https://en.wikipedia.org/wiki/Visitor_pattern) patterns.
