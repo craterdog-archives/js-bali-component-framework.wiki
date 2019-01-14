@@ -1,8 +1,8 @@
 ### Element Framework
-The following UML class diagram shows a high-level view of the elemental component classes.
+The following UML class diagram shows a high-level view of the elemental component types.
 ![Element Framework](https://raw.githubusercontent.com/craterdog-bali/js-bali-component-framework/master/docs/images/ElementFramework.png)
 
-The abstract classes are Italicized with a yellow background and the concrete element classes have a pink background.
+The abstract types are Italicized with a yellow background and the concrete element types have a pink background.
 
 ### Common Elements
 Just like the elements in the periodic table, some elements are more commonly found than others. The Bali Component Framework™ supports all of the common elemental types supported by most programming languages:
