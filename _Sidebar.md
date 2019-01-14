@@ -1,7 +1,7 @@
  * [Project Overview](Home)
- * [Release History](Releases)
  * [Abstractions](Abstractions)
  * [Elements](Elements)
  * [Composites](Composites)
  * [Collections](Collections)
  * [Code Examples](Examples)
+ * [Release History](Releases)
