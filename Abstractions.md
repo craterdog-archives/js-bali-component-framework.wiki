@@ -2,9 +2,10 @@
 The following UML class diagram shows a high-level view of the abstract component classes.
 ![Bali Component Framework](https://raw.githubusercontent.com/craterdog-bali/js-bali-component-framework/master/docs/images/ComponentFramework.png)
 
-This framework implements several of the more common [Gang of Four Design Patterns](https://en.wikipedia.org/wiki/Design_Patterns) including the [Composite](https://en.wikipedia.org/wiki/Composite_pattern), [Iterator](https://en.wikipedia.org/wiki/Iterator_pattern) and [Visitor](https://en.wikipedia.org/wiki/Visitor_pattern) patterns.
+The abstract classes are _Italicized_ with a yellow background and the supporting utility classes have a green background.
 
 ### Abstract Components
+This framework uses several of the more common [Gang of Four Design Patterns](https://en.wikipedia.org/wiki/Design_Patterns) including the [Composite](https://en.wikipedia.org/wiki/Composite_pattern), [Iterator](https://en.wikipedia.org/wiki/Iterator_pattern) and [Visitor](https://en.wikipedia.org/wiki/Visitor_pattern) patterns to implement the abstract components.
 The [`bali.Component`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/abstractions/Component.js) class provides the foundation for all other classes in the Bali Component Framework™. It defines canonical implementations for common methods that all component classes implement including:
  * **`getType()`** - Returns a reference to the Bali type definition for the component. The reference is a URL that can be used to retrieve the document containing the type definition from the Bali Nebula™.
  * **`toString()`** - Returns a canonically formatted source string containing the Bali Document Notation™ form of this component.
