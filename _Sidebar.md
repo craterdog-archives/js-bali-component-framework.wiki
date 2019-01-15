@@ -1,5 +1,5 @@
  * [Project Overview](Home)
- * [Abstract Types](Abstract-Types)
+ * [Components](Components)
  * [Elements](Elements)
  * [Composites](Composites)
  * [Collections](Collections)
