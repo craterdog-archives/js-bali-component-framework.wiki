@@ -35,7 +35,7 @@ const p2 = new bali.Probability(1);
 const p3 = new bali.Probability(0.75);
 const p4 = bali.Probability.fromLiteral('false');
 const p5 = bali.Probability.fromLiteral('.25');  // no leading zero for probabilities
-const p6 = bali.Probability.not(p3);  // p5 = 1 - 0.75 = 0.25
+const p6 = bali.Probability.not(p3);  // p6 = 1 - 0.75 = 0.25
 
 // conversions
 p1.toNumber();  // returns 1
