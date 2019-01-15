@@ -49,6 +49,9 @@ bali.Probability.and(p3, p5).toNumber();  // returns 0.75 * 0.25 = 0.19
 bali.Probability.sans(p3, p5).toNumber();  // returns 0.75 * (1 - 0.25) = 0.56
 bali.Probability.or(p3, p5).toNumber();  // returns 0.75 + 0.25 - 0.75 * 0.25 = 0.81
 bali.Probability.xor(p3, p5).toNumber();  // returns 0.75 + 0.25 - 2*(0.75 * 0.25) = 0.62
+
+const p6 = bali.Probability.fromLiteral('.25');  // no leading zero for probabilities
+p5.isEqualTo(p6);  // returns true
 ```
 
 #### Numbers
