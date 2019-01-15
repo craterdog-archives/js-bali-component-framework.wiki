@@ -3,5 +3,5 @@
  * [Elements](Elements)
  * [Composites](Composites)
  * [Collections](Collections)
- * [Code Examples](Examples)
- * [Release History](Releases)
+ * [Code Examples](Code-Examples)
+ * [Release History](Release-History)
