@@ -65,6 +65,44 @@ bali.Probability.xor(p3, p6).toNumber();  // returns 0.75 + 0.25 - 2*(0.75 * 0.2
 ```
 
 #### Numbers
+```
+// import the framework module
+const bali = require('bali-component-framework');
+
+// constructors
+const zero = new bali.Number(-0);  // -0 = 0 (on the complex Riemann Sphere)
+const integer = new bali.Number(42);
+const infinity = new bali.Number(-Infinity);  // -infinity = infinity (on the complex Riemann Sphere)
+const indefinite = new bali.Number(NaN);  // not even on the sphere!
+const real = new bali.Number(1.23E-45);
+const imaginary = bali.Number.fromLiteral('137i');
+const rectangular = bali.Number.fromLiteral('(3, 4i)');
+const polar = bali.Number.fromLiteral('(1 e^~1.0471975511965976 i)');
+
+// accessors
+infinity.getReal();  // returns Infinity
+indefinite.getImaginary();  // returns NaN
+imaginary.getReal();  // returns 0
+imaginary.getMagnitude();  // returns 137
+rectangular.getImaginary();  // returns 4
+rectangular.getMagnitude();  // returns sqrt(3^2 + 4^2) = 5
+real.getPhase();  // returns the same as bali.Angle.fromLiteral(0)
+polar.getPhase();  // returns the same as new bali.Angle(bali.precision.PI/3)
+
+// conversions
+zero.toNumber();  // returns 0
+infinity.toLiteral();  // returns 'infinity'
+indefinite.toLiteral();  // returns 'undefined'
+imaginary.toNumber();  // returns 0 (the real part only)
+rectangular.toLiteral();  // returns '(3, 4i)'
+rectangular.toPolar();  // returns '(5 e^~0.9272952180016122i)'
+polar.toLiteral();  // returns '(0.5, 0.8660254037844386i)'  // canonical format is rectangular
+polar.toRectangular();  // returns '(0.5, 0.8660254037844386i)'
+
+// comparisons
+
+// numerical operations
+```
 
 #### Text Strings
 
