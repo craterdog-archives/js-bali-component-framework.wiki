@@ -25,6 +25,31 @@
 ### Common Elements
 
 #### Probabilities
+```
+const bali = require('bali-component-framework');
+const p1 = bali.Probability.fromLiteral('true');
+const p2 = new bali.Probability(1);
+p1.isEqualTo(p2);  // returns true because true is the same as the probability one
+
+bali.Probability.coinToss(p2);  // returns true 100% of the time
+
+const p3 = new bali.Probability(0.75);
+p3.comparedTo(p2);  // returns -1 because 0.75 < 1 (true)
+bali.Probability.coinToss(p3);  // returns true 75% of the time
+
+p3.toLiteral();  // returns '.75' because probabilities don't have a leading zero
+
+const p4 = bali.Probability.fromLiteral('false');
+p4.comparedTo(p1);  // returns -1 because 0 (false) < 1 (true)
+bali.Probability.coinToss(p4);  // returns false 100% of the time
+
+bali.Probability.not(p1).isEqualTo(p4);  // returns true since not true = false
+const p5 = bali.Probability.not(p3);  // p5 = 1 - 0.75 = 0.25
+bali.Probability.and(p3, p5).toNumber();  // returns 0.75 * 0.25 = 0.19
+bali.Probability.sans(p3, p5).toNumber();  // returns 0.75 * (1 - 0.25) = 0.56
+bali.Probability.or(p3, p5).toNumber();  // returns 0.75 + 0.25 - 0.75 * 0.25 = 0.81
+bali.Probability.xor(p3, p5).toNumber();  // returns 0.75 + 0.25 - 2*(0.75 * 0.25) = 0.62
+```
 
 #### Numbers
 
