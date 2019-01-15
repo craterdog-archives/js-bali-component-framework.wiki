@@ -4,4 +4,4 @@
  * [Composites](Composites)
  * [Collections](Collections)
  * [Code Examples](Code-Examples)
- * [Release History](Release-History)
+ * [Release Notes](Release-Notes)
