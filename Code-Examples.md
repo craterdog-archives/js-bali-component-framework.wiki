@@ -40,33 +40,43 @@ const bali = require('bali-component-framework');
 const zero = new bali.Number(-0);  // -0 = 0 (on the complex Riemann Sphere)
 const integer = new bali.Number(42);
 const infinity = new bali.Number(-Infinity);  // -infinity = infinity (on the complex Riemann Sphere)
-const indefinite = new bali.Number(NaN);  // not even on the sphere!
+const indefinite = new bali.Number(0/0);  // not even on the sphere!
 const real = new bali.Number(1.23E-45);
 const imaginary = bali.Number.fromLiteral('137i');
-const rectangular = bali.Number.fromLiteral('(3, 4i)');
-const polar = bali.Number.fromLiteral('(1 e^~1.0471975511965976 i)');
+const rectangular1 = new bali.Number(3, 4);  // real and imaginary parts
+const rectangular2 = bali.Number.fromLiteral('(3, -4i)');
+const polar1 = new bali.Number(1, new bali.Angle(bali.precision.PI/3));  // magnitude and phase
+const polar2 = bali.Number.fromLiteral('(-1 e^~1.0471975511965976 i)');
 
 // accessors
 infinity.getReal();  // returns Infinity
 indefinite.getImaginary();  // returns NaN
 imaginary.getReal();  // returns 0
 imaginary.getMagnitude();  // returns 137
-rectangular.getImaginary();  // returns 4
-rectangular.getMagnitude();  // returns sqrt(3^2 + 4^2) = 5
+rectangular1.getImaginary();  // returns 4
+rectangular1.getMagnitude();  // returns sqrt(3^2 + 4^2) = 5
 real.getPhase();  // returns the same as bali.Angle.fromLiteral(0)
-polar.getPhase();  // returns the same as new bali.Angle(bali.precision.PI/3)
+polar1.getPhase();  // returns the same as new bali.Angle(bali.precision.PI/3)
 
 // conversions
 zero.toNumber();  // returns 0
 infinity.toLiteral();  // returns 'infinity'
 indefinite.toLiteral();  // returns 'undefined'
 imaginary.toNumber();  // returns 0 (the real part only)
-rectangular.toLiteral();  // returns '(3, 4i)'
-rectangular.toPolar();  // returns '(5 e^~0.9272952180016122i)'
-polar.toLiteral();  // returns '(0.5, 0.8660254037844386i)'  // canonical format is rectangular
-polar.toRectangular();  // returns '(0.5, 0.8660254037844386i)'
+rectangular1.toLiteral();  // returns '(3, 4i)'
+rectangular2.toPolar();  // returns '(5 e^~-0.9272952180016122i)'
+polar1.toLiteral();  // returns '(0.5, 0.8660254037844386i)'  // canonical format is rectangular
+polar2.toRectangular();  // returns '(-0.5, -0.8660254037844386i)'
 
 // comparisons
+zero.isZero();  // returns true
+indefinite.isUndefined();  // returns true
+infinity.isUndefined();  // returns false
+infinity.isInfinite();  // returns true
+rectangular1.comparedTo(rectangular2);  // returns 1
+polar1.comparedTo(polar2);  // returns 1
+zero.comparedTo(rectangular2);  // return -1
+polar1.comparedTo(infinity);  // return -1
 
 // numerical operations
 ```
