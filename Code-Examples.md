@@ -55,18 +55,19 @@ imaginary.getReal();  // returns 0
 imaginary.getMagnitude();  // returns 137
 rectangular1.getImaginary();  // returns 4
 rectangular1.getMagnitude();  // returns sqrt(3^2 + 4^2) = 5
-real.getPhase();  // returns the same as bali.Angle.fromLiteral(0)
-polar1.getPhase();  // returns the same as new bali.Angle(bali.precision.PI/3)
+real.getPhase();  // returns ~0
+polar1.getPhase();  // returns ~PI/3 = ~1.047197551196598
 
 // conversions
 zero.toNumber();  // returns 0
 infinity.toLiteral();  // returns 'infinity'
+infinity.toNumber();  // returns Infinity
 indefinite.toLiteral();  // returns 'undefined'
-imaginary.toNumber();  // returns 0 (the real part only)
+imaginary.toNumber();  // returns 137 (the magnitude)
 rectangular1.toLiteral();  // returns '(3, 4i)'
 rectangular2.toPolar();  // returns '(5 e^~-0.9272952180016122i)'
 polar1.toLiteral();  // returns '(0.5, 0.8660254037844386i)'  // canonical format is rectangular
-polar2.toRectangular();  // returns '(-0.5, -0.8660254037844386i)'
+polar2.toRectangular();  // returns '(-0.5, -0.8660254037844383i)'
 
 // comparisons
 zero.isZero();  // returns true
@@ -79,6 +80,14 @@ zero.comparedTo(rectangular2);  // return -1
 polar1.comparedTo(infinity);  // return -1
 
 // numerical operations
+bali.Number.inverse(rectangular1).toRectangular();  // returns '(-3, -4i)'
+bali.Number.reciprocal(polar1).toPolar();  // returns '(1 e^~-1.047197551196598i)'
+bali.Number.conjugate(rectangular2).isEqualTo(rectangular1);  // returns true
+const exp = bali.Number.exponential(rectangular1);
+exp.toRectangular();  // returns '(-13.1287830814622, -15.2007844630679i)'
+const log = bali.Number.logarithm(exp);
+log.toRectangular();  // returns 
+
 ```
 
 #### Patterns
