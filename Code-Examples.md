@@ -87,13 +87,13 @@ bali.Number.conjugate(rectangular2).isEqualTo(rectangular1);  // returns true
 bali.Number.sum(rectangular1, rectangular2).toLiteral();  // returns '3'
 bali.Number.difference(rectangular1, rectangular2).toLiteral();  // returns '(3, 8i)'
 bali.Number.scaled(polar1, 3).toPolar();  // returns '(3 e^~1i)'
-bali.Number.product(polar1, polar2).toLiteral();  // returns
+bali.Number.product(polar1, polar2).toLiteral();  // returns '(0.5, -0.8660254037844394i)'
 bali.Number.quotient(polar1, polar1).toLiteral();  // returns '1'
 
-const exp = bali.Number.exponential(polar1);
-exp.toRectangular();  // returns '(1.0681394822801, 1.25592988452917i)'
-const log = bali.Number.logarithm(exp);
-log.toPolar();  // returns '(1 e^~1.0471975511966i)'
+const exp = bali.Number.exponential(rectangular1, polar1);
+exp.toRectangular();  // returns '(-0.28322440499, 0.96078349272i)'
+const log = bali.Number.logarithm(rectangular1, exp);
+log.toPolar();  // returns '(1 e^~1.047197551204799i)'
 polar1.isEqualTo(log);  // returns true
 ```
 
