@@ -83,10 +83,17 @@ polar1.comparedTo(infinity);  // return -1
 bali.Number.inverse(rectangular1).toRectangular();  // returns '(-3, -4i)'
 bali.Number.reciprocal(polar1).toPolar();  // returns '(1 e^~-1.047197551196598i)'
 bali.Number.conjugate(rectangular2).isEqualTo(rectangular1);  // returns true
+
+bali.Number.sum(rectangular1, rectangular2).toLiteral();  // returns '3'
+bali.Number.difference(rectangular1, rectangular2).toLiteral();  // returns '(3, 8i)'
+bali.Number.product(polar1, polar2).toLiteral();  // returns
+bali.Number.quotient(polar1, polar1).toLiteral();  // returns '1'
+
 const exp = bali.Number.exponential(rectangular1);
 exp.toRectangular();  // returns '(-13.1287830814622, -15.2007844630679i)'
 const log = bali.Number.logarithm(exp);
 log.toRectangular();  // returns 
+rectangular1.isEqualTo(log);  // returns true
 
 ```
 
