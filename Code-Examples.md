@@ -24,6 +24,22 @@
 ### Elements
 
 #### Angles
+```
+// import the framework module
+const bali = require('bali-component-framework');
+
+// parameters
+const radians = new bali.Parameters(bali.Catalog.fromSequential({$units: '$radians'});
+const degrees = new bali.Parameters(bali.Catalog.fromSequential({$units: '$degrees'});
+
+// constructors
+const zero = bali.Angle.fromLiteral('~0');  // default units are radians
+const pi = bali.Angle.fromLiteral('~pi', radians);  // explicitly defining units
+const piOver4 = new bali.Angle(bali.precision.PI/4);
+const ninety = bali.Angle.fromLiteral('~90', degrees);  // requires explicit declaration for degrees
+const oneEighty = bali.parser.parseDocument('~180($units: $degrees)');  // parsing source string
+
+```
 
 #### Binaries
 
