@@ -45,7 +45,7 @@ zero.toNumber();  // returns 0
 pi.toBoolean();  // returns true
 pi.toLiteral();  // returns '~pi'
 piOver4.toBoolean();  // returns true
-piOver4.toLiteral();  // returns '~0.7853981633974483'
+ninety.toLiteral();  // returns '~0.7853981633974483' because default units are radians
 oneEighty.toString();  // returns '~180($units: $degrees)'
 
 ```
