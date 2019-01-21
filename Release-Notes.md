@@ -1,3 +1,6 @@
+### [Version 1.8.3](https://www.npmjs.com/package/bali-component-framework/v/1.8.3)
+ * Added a `Component.toBoolean()` method that can be used by the _Bali Virtual Machine™_ to evaluate any component as a condition.
+
 ### [Version 1.8.1](https://www.npmjs.com/package/bali-component-framework/v/1.8.1)
  * Refactored `index.js` files to make sure all modules are loaded in the same order no matter what.
  * Changed `Composite.asComponent()` to `utilities.converter.asElement()` to eliminate the circular dependencies that it caused.
