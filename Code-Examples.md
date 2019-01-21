@@ -29,8 +29,8 @@
 const bali = require('bali-component-framework');
 
 // parameters
-const radians = new bali.Parameters(bali.Catalog.fromSequential({$units: '$radians'});
-const degrees = new bali.Parameters(bali.Catalog.fromSequential({$units: '$degrees'});
+const radians = new bali.Parameters(bali.Catalog.fromSequential({$units: '$radians'}));
+const degrees = new bali.Parameters(bali.Catalog.fromSequential({$units: '$degrees'}));
 
 // constructors
 const zero = bali.Angle.fromLiteral('~0');  // default units are radians
@@ -38,6 +38,15 @@ const pi = bali.Angle.fromLiteral('~pi', radians);  // explicitly defining units
 const piOver4 = new bali.Angle(bali.precision.PI/4);
 const ninety = bali.Angle.fromLiteral('~90', degrees);  // requires explicit declaration for degrees
 const oneEighty = bali.parser.parseDocument('~180($units: $degrees)');  // parsing source string
+
+// conversions
+zero.toBoolean();  // returns false
+zero.toNumber();  // returns 0
+pi.toBoolean();  // returns true
+pi.toLiteral();  // returns '~pi'
+piOver4.toBoolean();  // returns true
+piOver4.toLiteral();  // returns '~0.7853981633974483'
+oneEighty.toString();  // returns '~180($units: $degrees)'
 
 ```
 
@@ -82,7 +91,7 @@ indefinite.toLiteral();  // returns 'undefined'
 imaginary.toNumber();  // returns 137 (the magnitude)
 rectangular1.toLiteral();  // returns '(3, 4i)'
 rectangular2.toPolar();  // returns '(5 e^~-0.9272952180016122i)'
-polar1.toLiteral();  // returns '(0.5, 0.8660254037844386i)'  // canonical format is rectangular
+polar1.toLiteral();  // returns '(0.5, 0.8660254037844386i)'
 polar2.toRectangular();  // returns '(-0.5, -0.8660254037844383i)'
 
 // comparisons
