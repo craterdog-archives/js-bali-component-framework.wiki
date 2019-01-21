@@ -1,3 +1,6 @@
+### [Version 1.8.5](https://www.npmjs.com/package/bali-component-framework/v/1.8.5)
+ * Fixed issues in the `bali.Exception` class that kept it from printing out any message or stack trace.
+
 ### [Version 1.8.3](https://www.npmjs.com/package/bali-component-framework/v/1.8.3)
  * Added a `Component.toBoolean()` method that can be used by the _Bali Virtual Machine™_ to evaluate any component as a condition.
 
