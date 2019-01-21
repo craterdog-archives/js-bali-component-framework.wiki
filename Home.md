@@ -49,7 +49,6 @@ The document itself is fairly straight forward. It captures the information asso
 
 ### Framework Classes
 Each of the structures and attributes within the example document maps to a Bali component class within the Bali Component Framework™. The classes are grouped by type. Click on each type for details about specific framework classes of that type:
- * [Abstractions](Abstractions) - Abstract classes that define the framework using various tried and true [_software design patterns_](https://en.wikipedia.org/wiki/Software_design_pattern).
  * [Elements](Elements) - Elemental components that are generally considered atomic in nature without any subcomponents.
  * [Composites](Composites) - Components that are composed of subcomponents.
  * [Collections](Collections) - Composite components that contain a group of subcomponents that can be added and removed from the collection dynamically.
