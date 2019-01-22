@@ -1,3 +1,6 @@
+### [Version 1.8.7](https://www.npmjs.com/package/bali-component-framework/v/1.8.7)
+ * Added full support for parameterized ranges that constrain the items in a collection.
+
 ### [Version 1.8.5](https://www.npmjs.com/package/bali-component-framework/v/1.8.5)
  * Fixed issues in the `bali.Exception` class that kept it from printing out any message or stack trace.
 
