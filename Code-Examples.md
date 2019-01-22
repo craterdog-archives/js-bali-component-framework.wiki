@@ -32,11 +32,12 @@ const bali = require('bali-component-framework');
 const degrees = new bali.Parameters(bali.Catalog.fromSequential({$units: '$degrees'}));
 
 // constructors
-const zero = bali.Angle.fromLiteral('~0');  // from literal source string
+const zero = new bali.Angle();  // defaults to zero
 const pi = bali.Angle.fromLiteral('~pi');  // default units are radians
 const piOver4 = new bali.Angle(bali.precision.PI/4);  // from raw value
-const ninety = bali.Angle.fromLiteral('~90', degrees);  // explicit declaration of units
+const fortyFive = bali.Angle.fromLiteral('~45', degrees);  // explicit declaration of units
 const oneEighty = bali.parser.parseDocument('~180($units: $degrees)');  // from full source string
+const minusPi = bali.Angle.fromLiteral('~-pi');  // normalized to ~pi
 
 // conversions
 zero.toBoolean();  // returns false
@@ -44,8 +45,22 @@ zero.toNumber();  // returns 0
 pi.toBoolean();  // returns true
 pi.toLiteral();  // returns '~pi'
 piOver4.toBoolean();  // returns true
-ninety.toLiteral(degrees);  // returns '~90'
+fortyFive.toLiteral(degrees);  // returns '~45'
 oneEighty.toString();  // returns '~180($units: $degrees)'
+
+// comparisons
+piOver4.isEqualTo(fortyFive);  // returns true
+zero.comparedTo(piOver4);  // return -1
+oneEighty.comparedTo(fortyFive);  // return 1
+minusPi.isEqualTo(pi);  // returns true because of the normalization
+
+// trigonometric operations
+bali.Angle.inverse(fortyFive).toLiteral(degrees);  // returns '~-135'
+bali.Angle.complement(zero).toLiteral(degrees);  // returns '~90'
+bali.Angle.supplement(pi).toNumber();  // returns 0
+bali.Angle.conjugate(fortyFive).toLiteral(degrees);  // returns '~-45'
+
+bali.Angle.sum(fortyFive, pi).toLiteral(degrees);  // returns '~-135'
 
 ```
 
