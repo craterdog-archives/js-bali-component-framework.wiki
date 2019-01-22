@@ -29,15 +29,14 @@
 const bali = require('bali-component-framework');
 
 // parameters
-const radians = new bali.Parameters(bali.Catalog.fromSequential({$units: '$radians'}));
 const degrees = new bali.Parameters(bali.Catalog.fromSequential({$units: '$degrees'}));
 
 // constructors
-const zero = bali.Angle.fromLiteral('~0');  // default units are radians
-const pi = bali.Angle.fromLiteral('~pi', radians);  // explicitly defining units
-const piOver4 = new bali.Angle(bali.precision.PI/4);
-const ninety = bali.Angle.fromLiteral('~90', degrees);  // requires explicit declaration for degrees
-const oneEighty = bali.parser.parseDocument('~180($units: $degrees)');  // parsing source string
+const zero = bali.Angle.fromLiteral('~0');  // from literal source string
+const pi = bali.Angle.fromLiteral('~pi');  // default units are radians
+const piOver4 = new bali.Angle(bali.precision.PI/4);  // from raw value
+const ninety = bali.Angle.fromLiteral('~90', degrees);  // explicit declaration of units
+const oneEighty = bali.parser.parseDocument('~180($units: $degrees)');  // from full source string
 
 // conversions
 zero.toBoolean();  // returns false
@@ -45,7 +44,7 @@ zero.toNumber();  // returns 0
 pi.toBoolean();  // returns true
 pi.toLiteral();  // returns '~pi'
 piOver4.toBoolean();  // returns true
-ninety.toLiteral();  // returns '~0.7853981633974483' because default units are radians
+ninety.toLiteral(degrees);  // returns '~90'
 oneEighty.toString();  // returns '~180($units: $degrees)'
 
 ```
