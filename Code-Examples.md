@@ -24,7 +24,7 @@
 ### Elements
 
 #### Angles
-```
+```javascript
 // import the framework module
 const bali = require('bali-component-framework');
 
@@ -72,7 +72,7 @@ bali.Angle.arctangent(1, -1).toLiteral(bali.degrees);  // returns '~135'
 ```
 
 #### Binaries
-```
+```javascript
 // import the framework module
 const bali = require('bali-component-framework');
 
@@ -139,7 +139,7 @@ while (iterator.hasNext()) {
 #### Moments
 
 #### Numbers
-```
+```javascript
 // import the framework module
 const bali = require('bali-component-framework');
 
@@ -209,7 +209,7 @@ polar1.isEqualTo(log);  // returns true
 #### Percentages
 
 #### Probabilities
-```
+```javascript
 // import the framework module
 const bali = require('bali-component-framework');
 
