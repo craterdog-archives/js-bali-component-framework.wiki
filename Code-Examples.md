@@ -72,7 +72,6 @@ bali.Angle.tangent(fortyFive);  // returns 1
 bali.Angle.arcsine(-1).toLiteral(degrees);  // returns '~-90'
 bali.Angle.arccosine(1).toLiteral(degrees);  // returns '~0'
 bali.Angle.arctangent(1, -1).toLiteral(degrees);  // returns '~135'
-
 ```
 
 #### Binaries
