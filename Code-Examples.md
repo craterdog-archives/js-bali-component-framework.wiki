@@ -75,6 +75,50 @@ bali.Angle.arctangent(1, -1).toLiteral(degrees);  // returns '~135'
 ```
 
 #### Binaries
+```
+// import the framework module
+const bali = require('bali-component-framework');
+
+// parameters
+const base2 = new bali.Parameters(bali.Catalog.fromSequential({$base: 2}));
+const base16 = new bali.Parameters(bali.Catalog.fromSequential({$base: 16}));
+const base32 = new bali.Parameters(bali.Catalog.fromSequential({$base: 32}));
+const base64 = new bali.Parameters(bali.Catalog.fromSequential({$base: 64}));
+
+// constructors
+const empty = new bali.Binary();  // defaults to an empty base 32 binary string
+const d27159 = bali.Binary.fromLiteral("'0110101000010111'", base2);  // base 2 binary string
+const h6A17 = bali.Binary.fromLiteral("'6A17'", base16);  // base 16 binary string
+const r32 = bali.Binary.fromRandom(40);  // a new random 40 byte base 32 binary string
+const jpeg = bali.parser.parseDocument("'\n" +
+    "2OGj/83okC3Ic/Qd7sWqTDCbAKUoNNsnpD1ccS1C8Vg4AWlr5v23ekPsPJai\n" +
+    "LWpNINAvKZjSiugx3Yp/iOidbolTexeVRt1etX+nem9ozwG5eG4wN7ul8edO\n" +
+    "QJvxWZ2KVkBqqWp1gqEo6gSfy5DXL3N/OPJIM/iVuWv49irzowhliOCW7NrO\n" +
+    "a6hbC6o4P+yA2AnUeaNwRwYgB6Wu1P4aJe3eWDBRo8lsh6Aq9nR5XHo3hcj1\n" +
+    "BIVadYxy+fV9LQN0S8rIXg1MBIymT3KVdgEGUmNX5I+g9t5rOEFANMrma5Sv\n" +
+    "uPs6YHNa9Mq3qWlnMyw2mzAVTaK5Q5DTvDaC0A8fwg==\n" +
+"'($base: 64, $mediatype: \"image/jpeg\")");  // base 64 binary string with mediatype
+
+// conversions
+empty.toBoolean();  // returns false
+r32.toBoolean();  // returns true
+d27159.toLiteral();  // returns "'D8BH'"
+h6A17.toLiteral(base2);  // returns "'0110101000010111'"
+jpeg.toLiteral();  // returns '
+//    V3HT7ZYDX282VK3LYHFYXJDA9HR9P05550TDP9X47NF72BA2Y5C3H0B9DGLG
+//    VDVT8GP3S5N25NN4T86H5WMSJMMAX0RXV2LZJ3M9TVM9ADXJG5A6VNGBAZX7
+//    G9QPJLR1Q5W6WC1QQFKZ3STF82DZ2PCXJ9B40TN9D9TR5898X829ZKWHTWQQ
+//    6ZSRY9437Y4NQ5NZJXJAYFJHHSC8W2BFSPPFDFM5P2XA70ZYS06R17A7L8VH
+//    8W3201X5NVAGW6J5XQG5HC2JMG4PS1X05BV78YAWG8VRBK7N0K2NMXCCFBWZ
+//    AZ9D0DT4QKP8BR6MR14CMS7Q55BP04354RTQWK7T1XPYDCW42H1MSBL6Q55G
+//    Q3XLMR3LBBTCNDX9D5LL6B1PLCR1ALD2Q51S1MXW6T1D03RZR8
+//'
+
+// comparisons
+d27159.isEqualTo(h6A17);  // returns true
+zero.comparedTo(r32);  // return -1
+
+```
 
 #### Durations
 
