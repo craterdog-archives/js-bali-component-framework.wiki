@@ -1,3 +1,8 @@
+### [Version 1.8.9](https://www.npmjs.com/package/bali-component-framework/v/1.8.9)
+ * Added custom `bali.Binary.comparedTo(that)` method.
+ * Fixed a bug in `bali.Element.literalToNumber(literal)` where negative constants were not converted correctly.
+ * Removed the check on first and last values from the range constructor so that it works with variables.
+
 ### [Version 1.8.7](https://www.npmjs.com/package/bali-component-framework/v/1.8.7)
  * Added full support for parameterized ranges that constrain the items in a collection.
 
