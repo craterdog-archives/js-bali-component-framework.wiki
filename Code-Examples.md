@@ -28,24 +28,21 @@
 // import the framework module
 const bali = require('bali-component-framework');
 
-// parameters
-const degrees = new bali.Parameters(bali.Catalog.fromSequential({$units: '$degrees'}));
-
 // constructors
 const zero = new bali.Angle();  // defaults to zero
-const pi = bali.Angle.fromLiteral('~pi');  // default units are radians
+const pi = bali.parse('~pi');  // default units are radians
 const piOver4 = new bali.Angle(bali.precision.PI/4);  // from raw value
-const fortyFive = bali.Angle.fromLiteral('~45', degrees);  // explicit declaration of units
-const oneEighty = bali.parser.parseDocument('~180($units: $degrees)');  // from full source string
+const fortyFive = bali.Angle.fromLiteral('~45', bali.degrees);  // explicit declaration of units
+const oneEighty = bali.parse('~180($units: $degrees)');  // from full source string
 const minusPi = bali.Angle.fromLiteral('~-pi');  // normalized to ~pi
 
 // conversions
 zero.toBoolean();  // returns false
 zero.toNumber();  // returns 0
 pi.toBoolean();  // returns true
-pi.toLiteral();  // returns '~pi'
+bali.format(pi);  // returns '~pi'
 piOver4.toBoolean();  // returns true
-fortyFive.toLiteral(degrees);  // returns '~45'
+fortyFive.toLiteral(bali.degrees);  // returns '~45'
 oneEighty.toString();  // returns '~180($units: $degrees)'
 
 // comparisons
@@ -55,23 +52,23 @@ oneEighty.comparedTo(fortyFive);  // return 1
 minusPi.isEqualTo(pi);  // returns true because of the normalization
 
 // angular operations
-bali.Angle.inverse(fortyFive).toLiteral(degrees);  // returns '~-135'
-bali.Angle.complement(zero).toLiteral(degrees);  // returns '~90'
+bali.Angle.inverse(fortyFive).toLiteral(bali.degrees);  // returns '~-135'
+bali.Angle.complement(zero).toLiteral(bali.degrees);  // returns '~90'
 bali.Angle.supplement(pi).toNumber();  // returns 0
-bali.Angle.conjugate(fortyFive).toLiteral(degrees);  // returns '~-45'
+bali.Angle.conjugate(fortyFive).toLiteral(bali.degrees);  // returns '~-45'
 
 // arithmetic operations
-bali.Angle.sum(fortyFive, fortyFive).toLiteral(degrees);  // returns '~90'
-bali.Angle.difference(pi, fortyFive).toLiteral(degrees);  // returns '~135'
+bali.Angle.sum(fortyFive, fortyFive).toLiteral(bali.degrees);  // returns '~90'
+bali.Angle.difference(pi, fortyFive).toLiteral(bali.degrees);  // returns '~135'
 bali.Angle.scaled(fortyFive, 4).toLiteral();  // returns '~pi'
 
 // trigonometric operations
 bali.Angle.sine(pi);  // returns 0
 bali.Angle.cosine(fortyFive);  // returns 0.7071067811865476
 bali.Angle.tangent(fortyFive);  // returns 1
-bali.Angle.arcsine(-1).toLiteral(degrees);  // returns '~-90'
-bali.Angle.arccosine(1).toLiteral(degrees);  // returns '~0'
-bali.Angle.arctangent(1, -1).toLiteral(degrees);  // returns '~135'
+bali.Angle.arcsine(-1).toLiteral(bali.degrees);  // returns '~-90'
+bali.Angle.arccosine(1).toLiteral(bali.degrees);  // returns '~0'
+bali.Angle.arctangent(1, -1).toLiteral(bali.degrees);  // returns '~135'
 ```
 
 #### Binaries
@@ -79,19 +76,13 @@ bali.Angle.arctangent(1, -1).toLiteral(degrees);  // returns '~135'
 // import the framework module
 const bali = require('bali-component-framework');
 
-// parameters
-const base2 = new bali.Parameters(bali.Catalog.fromSequential({$base: 2}));
-const base16 = new bali.Parameters(bali.Catalog.fromSequential({$base: 16}));
-const base32 = new bali.Parameters(bali.Catalog.fromSequential({$base: 32}));
-const base64 = new bali.Parameters(bali.Catalog.fromSequential({$base: 64}));
-
 // constructors
 const empty = new bali.Binary();  // defaults to an empty base 32 binary string
-const d27159 = bali.Binary.fromLiteral("'0110101000010111'", base2);  // base 2 binary string
-const d50350 = bali.Binary.fromLiteral("'1100010010101110'", base2);  // base 2 binary string
-const h6A17 = bali.Binary.fromLiteral("'6A17'", base16);  // base 16 binary string
+const d27159 = bali.Binary.fromLiteral("'0110101000010111'", bali.base2);  // base 2 binary string
+const d50350 = bali.Binary.fromLiteral("'1100010010101110'", bali.base2);  // base 2 binary string
+const h6A17 = bali.Binary.fromLiteral("'6A17'", bali.base16);  // base 16 binary string
 const r32 = bali.Binary.fromRandom(40);  // a new random 40 byte base 32 binary string
-const jpeg = bali.parser.parseDocument("'\n" +
+const jpeg = bali.parse("'\n" +
     "2OGj/83okC3Ic/Qd7sWqTDCbAKUoNNsnpD1ccS1C8Vg4AWlr5v23ekPsPJai\n" +
     "LWpNINAvKZjSiugx3Yp/iOidbolTexeVRt1etX+nem9ozwG5eG4wN7ul8edO\n" +
     "QJvxWZ2KVkBqqWp1gqEo6gSfy5DXL3N/OPJIM/iVuWv49irzowhliOCW7NrO\n" +
@@ -104,7 +95,7 @@ const jpeg = bali.parser.parseDocument("'\n" +
 empty.toBoolean();  // returns false
 r32.toBoolean();  // returns true
 d27159.toLiteral();  // returns "'D8BH'"
-h6A17.toLiteral(base2);  // returns "'0110101000010111'"
+h6A17.toLiteral(bali.base2);  // returns "'0110101000010111'"
 jpeg.toLiteral();  // returns '
 //    V3HT7ZYDX282VK3LYHFYXJDA9HR9P05550TDP9X47NF72BA2Y5C3H0B9DGLG
 //    VDVT8GP3S5N25NN4T86H5WMSJMMAX0RXV2LZJ3M9TVM9ADXJG5A6VNGBAZX7
@@ -126,14 +117,14 @@ empty.comparedTo(r32);  // return -1
 r32.getSize();  // return 40 (bytes)
 
 // logical operations
-bali.Binary.not(d27159).toLiteral(base2);  // returns "'1001010111101000'"
-bali.Binary.and(d27159, d50350).toLiteral(base2);  // returns "'0100000000000110'"
-bali.Binary.sans(d27159, d50350).toLiteral(base2);  // returns "'0010101000010001'"
-bali.Binary.or(d27159, d50350).toLiteral(base2);  // returns "'1110111010111111'"
-bali.Binary.xor(d27159, d50350).toLiteral(base2);  // returns "'1010111010111001'"
+bali.Binary.not(d27159).toLiteral(bali.base2);  // returns "'1001010111101000'"
+bali.Binary.and(d27159, d50350).toLiteral(bali.base2);  // returns "'0100000000000110'"
+bali.Binary.sans(d27159, d50350).toLiteral(bali.base2);  // returns "'0010101000010001'"
+bali.Binary.or(d27159, d50350).toLiteral(bali.base2);  // returns "'1110111010111111'"
+bali.Binary.xor(d27159, d50350).toLiteral(bali.base2);  // returns "'1010111010111001'"
 
 // chaining operations
-bali.Binary.concatenation(d27159, d50350).toLiteral(base2);  // returns "'01101010000101111100010010101110'"
+bali.Binary.concatenation(d27159, d50350).toLiteral(bali.base2);  // returns "'01101010000101111100010010101110'"
 
 // iteration
 const iterator = r32.getIterator();
