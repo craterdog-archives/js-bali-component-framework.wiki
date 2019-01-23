@@ -88,6 +88,7 @@ const base64 = new bali.Parameters(bali.Catalog.fromSequential({$base: 64}));
 // constructors
 const empty = new bali.Binary();  // defaults to an empty base 32 binary string
 const d27159 = bali.Binary.fromLiteral("'0110101000010111'", base2);  // base 2 binary string
+const d50350 = bali.Binary.fromLiteral("'1100010010101110'", base2);  // base 2 binary string
 const h6A17 = bali.Binary.fromLiteral("'6A17'", base16);  // base 16 binary string
 const r32 = bali.Binary.fromRandom(40);  // a new random 40 byte base 32 binary string
 const jpeg = bali.parser.parseDocument("'\n" +
@@ -112,12 +113,34 @@ jpeg.toLiteral();  // returns '
 //    8W3201X5NVAGW6J5XQG5HC2JMG4PS1X05BV78YAWG8VRBK7N0K2NMXCCFBWZ
 //    AZ9D0DT4QKP8BR6MR14CMS7Q55BP04354RTQWK7T1XPYDCW42H1MSBL6Q55G
 //    Q3XLMR3LBBTCNDX9D5LL6B1PLCR1ALD2Q51S1MXW6T1D03RZR8
-//'
+//' in the default base 32
+r32.toBase2();  // returns the random binary string in base 2
+r32.toBase16();  // returns the random binary string in base 16
+r32.toBase32();  // returns the random binary string in base 32
+r32.toBase64();  // returns the random binary string in base 64
 
 // comparisons
 d27159.isEqualTo(h6A17);  // returns true
-zero.comparedTo(r32);  // return -1
+empty.isEmpty();  // returns true
+empty.comparedTo(r32);  // return -1
+r32.getSize();  // return 40 (bytes)
 
+// logical operations
+bali.Binary.not(d27159).toLiteral(base2);  // returns "'1001010111101000'"
+bali.Binary.and(d27159, d50350).toLiteral(base2);  // returns "'0100000000000110'"
+bali.Binary.sans(d27159, d50350).toLiteral(base2);  // returns "'0010101000010001'"
+bali.Binary.or(d27159, d50350).toLiteral(base2);  // returns "'1110111010111111'"
+bali.Binary.xor(d27159, d50350).toLiteral(base2);  // returns "'1010111010111001'"
+
+// chaining operations
+bali.Binary.concatenation(d27159, d50350).toLiteral(base2);  // returns "'01101010000101111100010010101110'"
+
+// iteration
+const iterator = r32.getIterator();
+while (iterator.hasNext()) {
+    var byte = iterator.getNext();
+    // do something with the byte
+}
 ```
 
 #### Durations
