@@ -54,13 +54,24 @@ zero.comparedTo(piOver4);  // return -1
 oneEighty.comparedTo(fortyFive);  // return 1
 minusPi.isEqualTo(pi);  // returns true because of the normalization
 
-// trigonometric operations
+// angular operations
 bali.Angle.inverse(fortyFive).toLiteral(degrees);  // returns '~-135'
 bali.Angle.complement(zero).toLiteral(degrees);  // returns '~90'
 bali.Angle.supplement(pi).toNumber();  // returns 0
 bali.Angle.conjugate(fortyFive).toLiteral(degrees);  // returns '~-45'
 
-bali.Angle.sum(fortyFive, pi).toLiteral(degrees);  // returns '~-135'
+// arithmetic operations
+bali.Angle.sum(fortyFive, fortyFive).toLiteral(degrees);  // returns '~90'
+bali.Angle.difference(pi, fortyFive).toLiteral(degrees);  // returns '~135'
+bali.Angle.scaled(fortyFive, 4).toLiteral();  // returns '~pi'
+
+// trigonometric operations
+bali.Angle.sine(pi);  // returns 0
+bali.Angle.cosine(fortyFive);  // returns 0.7071067811865476
+bali.Angle.tangent(fortyFive);  // returns 1
+bali.Angle.arcsine(-1).toLiteral(degrees);  // returns '~-90'
+bali.Angle.arccosine(1).toLiteral(degrees);  // returns '~0'
+bali.Angle.arctangent(1, -1).toLiteral(degrees);  // returns '~135'
 
 ```
 
