@@ -43,6 +43,8 @@ pi.toBoolean();  // returns true
 bali.format(pi);  // returns '~pi'
 piOver4.toBoolean();  // returns true
 fortyFive.toLiteral(bali.degrees);  // returns '~45'
+oneEighty.toLiteral();  // returns '~pi' because default units are radians
+oneEighty.toLiteral(bali.degrees);  // returns '~180'
 oneEighty.toString();  // returns '~180($units: $degrees)'
 
 // comparisons
@@ -197,14 +199,15 @@ const bali = require('bali-component-framework');
 // constructors
 const zero = new bali.Number(-0);  // -0 = 0 (on the complex Riemann Sphere)
 const integer = new bali.Number(42);
-const infinity = new bali.Number(-Infinity);  // -infinity = infinity (on the complex Riemann Sphere)
+const infinity = new bali.Number(-Infinity);  // -infinity = infinity on the sphere
 const indefinite = new bali.Number(0/0);  // not even on the sphere!
-const real = new bali.Number(1.23E-45);
-const imaginary = bali.Number.fromLiteral('137i');
+const real = bali.parse('1.23E-45');  // from source string
+const imaginary = bali.parse('137i');  // from source string
 const rectangular1 = new bali.Number(3, 4);  // real and imaginary parts
-const rectangular2 = bali.Number.fromLiteral('(3, -4i)');
-const polar1 = new bali.Number(1, new bali.Angle(bali.precision.PI/3));  // magnitude and phase
-const polar2 = bali.Number.fromLiteral('(-1 e^~1.0471975511965976 i)');
+const rectangular2 = bali.parse('(3, -4i)');  // from source string
+const angle = new bali.Angle(bali.precision.PI/3);
+const polar1 = new bali.Number(1, angle);  // magnitude and phase
+const polar2 = bali.parse('(-1 e^~1.0471975511965976 i)');  // polar form
 
 // accessors
 infinity.getReal();  // returns Infinity
@@ -213,15 +216,15 @@ imaginary.getReal();  // returns 0
 imaginary.getMagnitude();  // returns 137
 rectangular1.getImaginary();  // returns 4
 rectangular1.getMagnitude();  // returns sqrt(3^2 + 4^2) = 5
-real.getPhase();  // returns ~0
-polar1.getPhase();  // returns ~PI/3 = ~1.047197551196598
+real.getPhase().toLiteral();  // returns '~0'
+polar1.getPhase().toLiteral();  // returns '~1.047197551196598' which equals ~pi/3
 
 // conversions
 zero.toNumber();  // returns 0
 infinity.toLiteral();  // returns 'infinity'
 infinity.toNumber();  // returns Infinity
 indefinite.toLiteral();  // returns 'undefined'
-imaginary.toNumber();  // returns 137 (the magnitude)
+imaginary.toNumber();  // returns 0 (the real part)
 rectangular1.toLiteral();  // returns '(3, 4i)'
 rectangular2.toPolar();  // returns '(5 e^~-0.9272952180016122i)'
 polar1.toLiteral();  // returns '(0.5, 0.8660254037844386i)'
@@ -242,8 +245,8 @@ bali.Number.inverse(rectangular1).toRectangular();  // returns '(-3, -4i)'
 bali.Number.reciprocal(polar1).toPolar();  // returns '(1 e^~-1.047197551196598i)'
 bali.Number.conjugate(rectangular2).isEqualTo(rectangular1);  // returns true
 
-bali.Number.sum(rectangular1, rectangular2).toLiteral();  // returns '3'
-bali.Number.difference(rectangular1, rectangular2).toLiteral();  // returns '(3, 8i)'
+bali.Number.sum(rectangular1, rectangular2).toLiteral();  // returns '6'
+bali.Number.difference(rectangular1, rectangular2).toLiteral();  // returns '8i'
 bali.Number.scaled(polar1, 3).toPolar();  // returns '(3 e^~1i)'
 bali.Number.product(polar1, polar2).toLiteral();  // returns '(0.5, -0.8660254037844394i)'
 bali.Number.quotient(polar1, polar1).toLiteral();  // returns '1'
