@@ -135,6 +135,33 @@ while (iterator.hasNext()) {
 ```
 
 #### Durations
+```javascript
+// import the framework module
+const bali = require('bali-component-framework');
+
+// constructors
+const zero = new bali.Duration();  // defaults to zero milliseconds
+const duration = new bali.Duration('P2Y3M16D');  // raw ISO 8601 format
+const days = bali.parse('~P7D');  // 7 days
+const week = bali.parse('~P1W');  // 1 week
+
+// conversions
+zero.toBoolean();  // returns false
+zero.toNumber();  // returns 0 milliseconds
+duration.toBoolean();  // returns true
+bali.format(duration);  // returns '~P2Y3M16D'
+
+// comparisons
+days.isEqualTo(week);  // returns true
+zero.comparedTo(days);  // return -1
+duration.comparedTo(week);  // return 1
+
+// duration operations
+bali.Duration.inverse(week).toLiteral();  // returns '~-P7D'
+bali.Duration.sum(duration, week).toLiteral();  // returns '~P2Y3M23D'
+bali.Duration.difference(duration, week).toLiteral();  // returns '~P2Y3M9D'
+bali.Duration.scaled(week, 3).toLiteral();  // returns '~PT504H'
+```
 
 #### Moments
 
