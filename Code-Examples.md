@@ -266,14 +266,14 @@ const bali = require('bali-component-framework');
 // constructors
 const none = new bali.Pattern();  // default pattern is 'none'
 const any = bali.parse('any');  // from source string
-const pattern = bali.parse('"[a-zA-Z]+"?');  // regular expression
+const pattern = bali.parse('"^[a-zA-Z]+$"?');  // regular expression
 
 // conversions
 none.toBoolean();  // returns false
 none.toLiteral();  // returns 'none'
 any.toBoolean();  // returns true
 any.toLiteral();  // returns 'any'
-pattern.toLiteral();  // returns '"[a-zA-Z]+"?'
+pattern.toLiteral();  // returns '"^[a-zA-Z]+$"?'
 
 // comparisons
 any.isEqualTo(bali.parse('".*"?'));  // returns true
