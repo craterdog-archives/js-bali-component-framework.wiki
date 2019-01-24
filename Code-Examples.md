@@ -164,6 +164,30 @@ bali.Duration.scaled(week, 3).toLiteral();  // returns '~PT504H'
 ```
 
 #### Moments
+```javascript
+// import the framework module
+const bali = require('bali-component-framework');
+
+// constructors
+const now = new bali.Moment();  // defaults to the current moment
+const moment = new bali.Moment('2017-12-30T17:38:35.726');  // raw ISO 8601 format
+const event = bali.parse('<2017-12-30T17:38:35.726>($city: London, $country: England)');  // parameterized
+
+// conversions
+now.toBoolean();  // returns true
+now.toNumber();  // returns the number of milliseconds since UNIX EPOC
+bali.format(moment);  // returns '<2017-12-30T17:38:35.726>'
+
+// comparisons
+moment.isEqualTo(event);  // returns true
+now.comparedTo(moment);  // return 1
+
+// moment operations
+bali.Moment.duration(moment, now).toLiteral();  // returns the duration between moments
+const weeks = bali.parse('~P3W');  // three weeks
+bali.Moment.earlier(now, weeks).toLiteral();  // returns three weeks ago
+bali.Moment.later(now, weeks).toLiteral();  // returns three weeks from now
+```
 
 #### Numbers
 ```javascript
