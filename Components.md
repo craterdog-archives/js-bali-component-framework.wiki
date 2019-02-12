@@ -11,7 +11,7 @@ The [`bali.Component`](https://github.com/craterdog-bali/js-bali-component-frame
  * **`toString()`** - Returns a canonically formatted source string containing the Bali Document Notation™ form of this component.
  * **`isEqualTo(that)`** - Returns whether or not this component is equal to that component when compared using the standard [`bali.Comparator`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/utilities/Comparator.js) utility type.
  * **`comparedTo(that)`** - Returns a _signum_ value showing how this component compares to that component again using the standard [`bali.Comparator`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/utilities/Comparator.js) utility type: `-1` if this < that; `0` if this = that; and `1` if this > that.
- * **`matches(pattern)`** - Returns whether or not this component matches the specified pattern. The pattern may be a [regular expression](https://en.wikipedia.org/wiki/Regular_expression) that is used to match the source string for this component, or another component that is used as a template to see if this component matches it.
+ * **`isMatchedBy(pattern)`** - Returns whether or not the specified pattern matches this component. The pattern may be a [regular expression](https://en.wikipedia.org/wiki/Regular_expression) that is used to match the source string for this component, or another component that is used as a template to see if this component matches it.
 
 The abstract components are split into two types of components:
  * [`bali.Element`](https://github.com/craterdog-bali/js-bali-component-framework/blob/master/src/abstractions/Element.js) - Elemental components that are atomic in nature and not generally broken down into smaller parts.
