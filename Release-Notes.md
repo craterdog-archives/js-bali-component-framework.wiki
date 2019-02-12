@@ -3,7 +3,7 @@
  * Moved all formatting into the `bali.Formatter` class instead of having formatting functionality in the element classes. The parser and formatter are now completely symmetrical.
  * Changed the `bali.Formatter` to calculate the inlining on the fly instead of the less accurate way based on pre-calculated complexities of each component.
  * Made all private attributes hidden by defining the methods that use them in the constructor rather than on the prototype.
- * Replaced the precision constants PI, E, and PHI with Math.PI, Math.E and a new Math.PHI.
+ * Replaced the precision constants `PI`, `E`, and `PHI` with `Math.PI`, `Math.E` and a new `Math.PHI` constant.
  * Added implementation of `baliDuration.inverse(duration)` and associated unit tests.
  * Added functions to the `bali.Moment` class.
  * Fixed bugs in the `bali.Comparator` class. It wasn't handling booleans and numbers correctly.
