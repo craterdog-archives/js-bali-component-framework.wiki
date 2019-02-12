@@ -1,3 +1,21 @@
+### [Version 1.9.2](https://www.npmjs.com/package/bali-component-framework/v/1.9.2)
+ * Refactored the top level `index.js` file to provide a much simpler and easy to use interface to all of the component classes and utilities.
+ * Moved all formatting into the `bali.Formatter` class instead of having formatting functionality in the element classes. The parser and formatter are now completely symmetrical.
+ * Changed the `bali.Formatter` to calculate the inlining on the fly instead of the less accurate way based on pre-calculated complexities of each component.
+ * Made all private attributes hidden by defining the methods that use them in the constructor rather than on the prototype.
+ * Replaced the precision constants PI, E, and PHI with Math.PI, Math.E and a new Math.PHI.
+ * Added implementation of `baliDuration.inverse(duration)` and associated unit tests.
+ * Added functions to the `bali.Moment` class.
+ * Fixed bugs in the `bali.Comparator` class. It wasn't handling booleans and numbers correctly.
+ * Fixed problem with the language grammar for negative time durations.
+ * Removed the ability for the `bali.Binary()` constructor to create a random byte string. Pass in `bali.random.bytes(size)` to the constructor instead for consistency.
+ * Merged `bali.Parameters.getValue()` and `bali.Parameters.getParameter()` to make it simpler and more intuitive.
+ * Changed `bali.Tag.getNumberOfBytes()` to `bali.Tag.getSize()` for consistency even though the number of bytes is not the same as the number of base 32 characters.  The number bytes is the more important aspect from a collision estimation perspective.
+ * Removed redundant `bali.Probability.coinToss()` method.
+ * Renamed the `bali.Collection.clear()` method to `bali.Collection.deleteAll()` to be consistent with the naming conventions.
+ * Swapped `bali.Component.matches()` and `bali.Pattern.isMatchedBy()` method names to be consistent with the naming conventions.
+ * Refactored the new `bali.Component.isMatchedBy(pattern)` method and added some unit tests for it.
+
 ### [Version 1.8.9](https://www.npmjs.com/package/bali-component-framework/v/1.8.9)
  * Added custom `bali.Binary.comparedTo(that)` method.
  * Fixed a bug in `bali.Element.literalToNumber(literal)` where negative constants were not converted correctly.
