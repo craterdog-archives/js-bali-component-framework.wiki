@@ -29,22 +29,24 @@
 const bali = require('bali-component-framework');
 
 // constructors
-const zero = new bali.Angle();  // defaults to zero
+const zero = bali.angle();  // defaults to zero
+const piOver4 = bali.angle(Math.PI/4);  // from raw value
+const fortyFive = bali.angle(45, bali.degrees);  // explicit declaration of units
 const pi = bali.parse('~pi');  // default units are radians
-const piOver4 = new bali.Angle(bali.precision.PI/4);  // from raw value
-const fortyFive = bali.Angle.fromLiteral('~45', bali.degrees);  // explicit declaration of units
 const oneEighty = bali.parse('~180($units: $degrees)');  // from full source string
-const minusPi = bali.Angle.fromLiteral('~-pi');  // normalized to ~pi
+const minusPi = bali.parse('~-pi');  // normalized to ~pi
 
 // conversions
 zero.toBoolean();  // returns false
 zero.toNumber();  // returns 0
+zero.toString();  // returns '~0'
+
 pi.toBoolean();  // returns true
-bali.format(pi);  // returns '~pi'
-piOver4.toBoolean();  // returns true
-fortyFive.toLiteral(bali.degrees);  // returns '~45'
-oneEighty.toLiteral();  // returns '~pi' because default units are radians
-oneEighty.toLiteral(bali.degrees);  // returns '~180'
+pi.toNumber();  // returns 3.141592653589793
+pi.toString();  // returns '~pi'
+
+oneEighty.toBoolean();  // returns true
+oneEighty.toNumber();  // returns 3.141592653589793
 oneEighty.toString();  // returns '~180($units: $degrees)'
 
 // comparisons
@@ -54,23 +56,23 @@ oneEighty.comparedTo(fortyFive);  // return 1
 minusPi.isEqualTo(pi);  // returns true because of the normalization
 
 // angular operations
-bali.Angle.inverse(fortyFive).toLiteral(bali.degrees);  // returns '~-135'
-bali.Angle.complement(zero).toLiteral(bali.degrees);  // returns '~90'
-bali.Angle.supplement(pi).toNumber();  // returns 0
-bali.Angle.conjugate(fortyFive).toLiteral(bali.degrees);  // returns '~-45'
+bali.literal(bali.angle.inverse(fortyFive), bali.degrees);  // returns '~-135'
+bali.literal(bali.angle.complement(zero), bali.degrees);  // returns '~90'
+bali.literal(bali.angle.supplement(pi));  // returns '~0'
+bali.literal(bali.angle.conjugate(fortyFive), bali.degrees);  // returns '~-45'
 
 // arithmetic operations
-bali.Angle.sum(fortyFive, fortyFive).toLiteral(bali.degrees);  // returns '~90'
-bali.Angle.difference(pi, fortyFive).toLiteral(bali.degrees);  // returns '~135'
-bali.Angle.scaled(fortyFive, 4).toLiteral();  // returns '~pi'
+bali.literal(bali.angle.sum(fortyFive, fortyFive), bali.degrees);  // returns '~90'
+bali.literal(bali.angle.difference(pi, fortyFive), bali.degrees);  // returns '~135'
+bali.literal(bali.angle.scaled(fortyFive, 4));  // returns '~pi'
 
 // trigonometric operations
-bali.Angle.sine(pi);  // returns 0
-bali.Angle.cosine(fortyFive);  // returns 0.7071067811865476
-bali.Angle.tangent(fortyFive);  // returns 1
-bali.Angle.arcsine(-1).toLiteral(bali.degrees);  // returns '~-90'
-bali.Angle.arccosine(1).toLiteral(bali.degrees);  // returns '~0'
-bali.Angle.arctangent(1, -1).toLiteral(bali.degrees);  // returns '~135'
+bali.angle.sine(pi);  // returns 0
+bali.angle.cosine(fortyFive);  // returns 0.7071067811865476
+bali.angle.tangent(fortyFive);  // returns 1
+bali.literal(bali.angle.arcsine(-1), bali.degrees);  // returns '~-90'
+bali.literal(bali.angle.arccosine(1), bali.degrees);  // returns '~0'
+bali.literal(bali.angle.arctangent(1, -1), bali.degrees);  // returns '~135'
 ```
 
 #### Binaries
