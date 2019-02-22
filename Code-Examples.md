@@ -75,13 +75,13 @@ A few key things to notice:
  * The `catalog` component used to capture the transaction attributes is made up of key-value pairs (like a JavaScript Object). The keys and values may be any type of component. In the example all keys are `symbol` components. Each value is a different type of component.
  * The Bali Component Framework™ supports a rich set of elemental component types. Six of the more common types are shown in the example, but there are a total of thirteen elemental types:
    * `angle`: `~pi`, `~90($degrees)`, `~1.23($radians)`
-   * `binary`: `'0110100100011110'($encoding: $base2)`, `'A0F281A0F282'($encoding: $base16)`
-   * `duration`: `~P3M2DT15H31M22S`  // 3 months, 2 days, 15 hours, 31 minutes and 22 seconds
+   * `binary`: `'0110100100011110'($encoding: $base2)`, `'5J5Q9Q76HW90CH'`
+   * `duration`: `~P3M2DT15H31M`  3 months, 2 days, 15 hours and 31 minutes
    * `moment`: `<2017-12-30T17:38:35.726>($city: "Madrid", $country: "Spain")`
-   * `number`: `42`, `e`, `1.23E-56`, `5i`, `(3, 4i)`, `(1 e^~pi i)`, `infinity`, `undefined`
+   * `number`: `42`, `e`, `1.23E-56`, `5i`, `(3, 4i)`, `(1 e^~pi i)`, `infinity`
    * `pattern`: `none`, `any`, `"foo[bB]ar"?`
    * `percent`: `25%`, `1.2%`
-   * `probability`: `false`, `.5`, `true`  // includes boolean values at the extremes
+   * `probability`: `false`, `.5`, `true`  includes boolean values at the extremes
    * `reference`: `<https://google.com/>`
    * `symbol`: `$first`, `$target`, `$type`
    * `tag`: `#QBZZHC49`, `#D8QB12WSB2LSZW1ATD4D289KPV5ZK6A9`
