@@ -1,3 +1,14 @@
+### [Version 1.9.3](https://www.npmjs.com/package/bali-component-framework/v/1.9.3)
+ * Reversed the order of the parameters in the `bali.Set()` constructor to be consistent with other collections and fix a bug in the `bali.Collection.getItems()` method. Also fixed bugs in `bali.Set`, `bali.Stack` and `bali.Queue` constructors where the type of the collection was not getting set in the parameters.
+ * Added a `bali.Duplicator` class for doing deep copies of components.
+ * Fixed bug with the `bali.Formatter` which couldn't handle parameters containing a `bali.Range` as its collection.
+ * Moved the `Component.getType()` method out of this project since it really belongs in the `bali-virtual-machine` project.
+ * Added a `Parser.parseComponent()` method for parsing a single component from a string containing multiple components rather than a document containing just one component.
+ * Changed `bali.Moment` class to default to UTC timezone for all times.
+ * Replaced all `throw new Error()` statements with `throw new utilities.Exception()` to make exception handling consistent throughout and much easier to understand what is causing an exception.
+ * Added encoding and decoding of the '#' character in the body of a `bali.Reference` containing a citation. Otherwise, the string after the hash character is interpreted as the URI fragment.
+ * Added getters to the `bali.Reference` class for the different components of the URI.
+
 ### [Version 1.9.2](https://www.npmjs.com/package/bali-component-framework/v/1.9.2)
  * Refactored the top level `index.js` file to provide a much simpler and easy to use interface to all of the component classes and utilities.
  * Moved all formatting into the `bali.Formatter` class instead of having formatting functionality in the element classes. The parser and formatter are now completely symmetrical.
