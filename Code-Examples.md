@@ -71,8 +71,8 @@ transaction.getKeys().isEqualTo(list);
 In a nutshell, we created a `catalog` component that captures the attributes associated with a payment transaction. Then we extracted the keys from the catalog as a `list` component that preserves the order of the keys in the catalog. We used the list to create a `set` component which automatically orders the items in their natural (alphabetical) order. And finally we sorted the items in both the list and the catalog alphabetically and showed that the sorted list is equal to the sorted keys from the catalog.
 
 A few key things to notice:
- * The _JavaScript_ `toString()` method for each component type returns the Bali Document Notation™ source code for that component. It is like _JSON_ on steroids and makes troubleshooting much easier.
- * The `catalog` component used to capture the transaction attributes is made up of key-value pairs (like a JavaScript Object). The keys and values may be any type of component. In the example all keys are `symbol` components. Each value is a different type of component.
+ * The _JavaScript_ `toString()` method for each component type returns the _Bali Document Notation™_ source code for that component. It is like _JSON_ on steroids and makes troubleshooting much easier.
+ * The `catalog` component used to capture the transaction attributes is made up of key-value pairs (like a JavaScript Object). The keys and values may be any type of component. In the example all keys are `symbol` components. Each value in the example demonstrates a different type of elemental component.
  * The Bali Component Framework™ supports a rich set of elemental component types. Six of the more common types are shown in the example, but there are a total of thirteen elemental types:
    * `angle`: `~pi`, `~90($degrees)`, `~1.23($radians)`
    * `binary`: `'0110100100011110'($encoding: $base2)`, `'5J5Q9Q76HW90CH'`
@@ -88,5 +88,5 @@ A few key things to notice:
    * `text`: `"This is a text string."`
    * `version`: `v1`, `v4.3.2`
  * In addition to the three collection types shown in the example (`catalog`, `list`, and `set`), there is also support for `stack` and `queue` collection types.
- * Any two components can be compared to see if they are equal to each other. In fact, they can be compared for their natural order as well, which is how the `set` component orders its items and how the `sortItems()` method compares items.
+ * Any two components can be compared to see if they are equal to each other. In fact, they can be compared for their natural order as well, which is how the `set` component orders its items and how the `sortItems()` method compares items within a collection.
 
