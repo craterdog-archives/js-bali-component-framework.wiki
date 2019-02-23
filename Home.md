@@ -1,6 +1,6 @@
 ## The Bali Component Framework™
 
-![Components](https://raw.githubusercontent.com/craterdog-bali/js-bali-component-framework/master/docs/images/BaliPyramid-ComponentFramework.png)
+![Components](https://raw.githubusercontent.com/craterdog-bali/js-bali-component-framework/master/docs/images/BaliPyramid.png)
 
 _**WARNING:**_
 _This project is still in its early stages and the classes and interfaces to the classes are likely to change._
@@ -60,7 +60,7 @@ npm install bali-component-framework
 ```
 Then add the following line to your NodeJS modules:
 ```
-const bali = require('bali-component-framework);
+const bali = require('bali-component-framework');
 ```
 
 Check out the example code [here](Code-Examples).
