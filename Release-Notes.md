@@ -1,3 +1,6 @@
+### [Version 1.9.4](https://www.npmjs.com/package/bali-component-framework/v/1.9.4)
+ * Renamed the `$function` exception attribute to `$procedure` since it is a more general term for a function or method.
+
 ### [Version 1.9.3](https://www.npmjs.com/package/bali-component-framework/v/1.9.3)
  * Reversed the order of the parameters in the `bali.Set()` constructor to be consistent with other collections and fix a bug in the `bali.Collection.getItems()` method. Also fixed bugs in `bali.Set`, `bali.Stack` and `bali.Queue` constructors where the type of the collection was not getting set in the parameters.
  * Added a `bali.Duplicator` class for doing deep copies of components.
