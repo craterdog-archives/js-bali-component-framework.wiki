@@ -1,4 +1,4 @@
-![Components](https://raw.githubusercontent.com/craterdog-bali/js-bali-component-framework/master/docs/images/BaliPyramid.png)
+![Components](https://raw.githubusercontent.com/craterdog-bali/js-bali-component-framework/master/docs/images/ComponentFramework.png)
 
 ### The Bali Component Framework™
 
