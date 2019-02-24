@@ -5,13 +5,9 @@
 _**WARNING:**_
 _This project is still in its early stages and the classes and interfaces to the classes are likely to change._
 
-The Bali Component Framework™ provides a foundation for the [_Bali Nebula™_](https://github.com/craterdog-bali/bali-project-documentation/wiki). It provides a rich JavaScript framework of _elements_ and _collections_ that can be used to capture structured information and processes. This information can then be captured in documents using [_Bali Document Notation™_](https://github.com/craterdog-bali/bali-project-documentation/wiki/The-Bali-Reference-Guide:-Part-I). The documents can later be imported back into the corresponding JavaScript components.
+The Bali Component Framework™ provides a rich set of JavaScript _elements_ and _collections_ that can be used to capture structured information and processes. This information can be formatted as documents that follow the [_Bali Document Notation™_](https://github.com/craterdog-bali/bali-project-documentation/wiki/The-Bali-Reference-Guide:-Part-I). These documents can later be imported back into the corresponding JavaScript components.
 
-The Bali Component Framework™ is like JSON on steroids. It supports a much richer set of primitive types (13 in all) and collection types (6 in all) than JSON's five total types. It also provides powerful higher-level programming constructs that may integrate directly with the _Bali Nebula™_.
-
-This project provides all of the JavaScript/NodeJS modules that are required to work with Bali components and Bali Document Notation™ strings.
-
-### Example Document
+### An Example Document
 To whet your appetite here is a short example Bali document demonstrating some of the component types available from the Bali Document Notation™:
 ```
 [
@@ -45,6 +41,8 @@ To whet your appetite here is a short example Bali document demonstrating some o
 ```
 
 The document itself is fairly straight forward. It captures the information associated with a payment from a consumer to a merchant. The example is overly simple but it should give you the gist of the power behind the Bali Component Framework™ and its associated Bali Document Notation™.
+
+The Bali Component Framework™ is like JSON on steroids. It supports a much richer set of primitive types and collection types (20 in all) compared to JSON's five total types.
 
 ### Framework Classes
 Each of the structures and attributes within the example document maps to a Bali component class within the Bali Component Framework™. The classes are grouped by type. Click on each type for details about specific framework classes of that type:
