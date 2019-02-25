@@ -22,3 +22,10 @@ A set or a sorter may be passed a specific comparator for it to use to compare i
 ### Collection Details
 The following UML class diagram shows the details for the collection types.
 ![Bali Collection Details](https://raw.githubusercontent.com/craterdog-bali/js-bali-component-framework/master/docs/images/CollectionDetails.png)
+ 
+### Choosing a Collection
+Different collection types suit different needs.  The following flow chart helps you decide which collection type suits your needs.
+![Bali Collection Details](https://raw.githubusercontent.com/craterdog-bali/js-bali-component-framework/master/docs/images/FlowChart.png)
+
+Note, the flow chart shows a _Bag_ collection type that is ordered like a _Set_ but allows duplicate items. The need for this case is rare, so the Bali Component Framework™ omits that type.
+
