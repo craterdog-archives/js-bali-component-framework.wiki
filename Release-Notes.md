@@ -1,3 +1,6 @@
+### [Version 1.9.5](https://www.npmjs.com/package/bali-component-framework/v/1.9.5)
+ * Fixed bug in language grammar that did not accept a zero as the last decimal of a fraction. This affected the `bali.Probability`, `bali.Number`, `bali.Percent`, `bali.Moment`, and `bali.Duration` element types.
+
 ### [Version 1.9.4](https://www.npmjs.com/package/bali-component-framework/v/1.9.4)
  * Renamed the `$function` exception attribute to `$procedure` since it is a more general term for a function or method.
 
