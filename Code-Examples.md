@@ -1,69 +1,81 @@
 ### A Quick Example
-The following _NodeJS_ session shows a simple example covering some of the more common components in the _Bali Component Framework™_.
+The following _nodejs_ session shows a simple example covering some of the more common components in the _Bali Component Framework™_.
 ```
+// import the framework module
 const bali = require('bali-component-framework');
 
+// construct a transaction component
 const transaction = bali.catalog({
-    $transactionId: bali.tag(),  // generate a new unique tag
+    $transaction: bali.tag(),  // generate a new unique tag
     $timestamp: bali.moment(),  // now
     $consumer: bali.text('Derk Norton'),
     $merchant: bali.reference('https://www.starbucks.com/'),
     $amount: bali.parse('4.95($USD)')
 });
 
+// print it to the console as a Bali document
 console.log('transaction: ' + transaction);
   transaction: [
-      $transactionId: #KXTXMM5ZTGNV3DD8FZP4MFMDR8WQBJ6Y
+      $transaction: #KXTXMM5ZTGNV3DD8FZP4MFMDR8WQBJ6Y
       $timestamp: <2019-02-22T15:20:32.465>
       $consumer: "Derk Norton"
       $merchant: <https://www.starbucks.com/>
       $amount: 4.95($USD)
   ]
 
+// create a list containing the the keys from the transaction
 const list = bali.list(transaction.getKeys());
 
+// print the list to the console as a Bali document
 console.log('list: ' + list);
   list: [
-      $transactionId
+      $transaction
       $timestamp
       $consumer
       $merchant
       $amount
   ]
 
+// create an ordered set from the list of keys
 const set = bali.set(list);  // automatically ordered
 
+// print the set to the console as a Bali document
 console.log('set: ' + set);
   set: [
       $amount
       $consumer
       $merchant
       $timestamp
-      $transactionId
+      $transaction
   ]($type: $Set)
 
+// sort the items in the list
 list.sortItems();
 
+// print the sorted list to the console as a Bali document
 console.log('list: ' + list);
   list: [
       $amount
       $consumer
       $merchant
       $timestamp
-      $transactionId
+      $transaction
   ]
 
+// sort the associations in the transaction
 transaction.sortItems();
 
+// print the sorted transaction to the console as a Bali document
 console.log('transaction: ' + transaction);
   transaction: [
       $amount: 4.95($USD)
       $consumer: "Derk Norton"
       $merchant: <https://www.starbucks.com/>
       $timestamp: <2019-02-22T15:20:32.465>
-      $transactionId: #KXTXMM5ZTGNV3DD8FZP4MFMDR8WQBJ6Y
+      $transaction: #KXTXMM5ZTGNV3DD8FZP4MFMDR8WQBJ6Y
   ]
 
+// compare the sorted list with the keys from the sorted transaction
 transaction.getKeys().isEqualTo(list);
   true
 ```
