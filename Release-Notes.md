@@ -1,3 +1,7 @@
+### [Version 1.9.6](https://www.npmjs.com/package/bali-component-framework/v/1.9.6)
+ * Changed formatter `indentation` parameter from a string containing the indentation to a number representing the number of levels to indent the top level.
+ * Added the ability to do _inline_ formatting by passing a value of `-1` as the `indentation` parameter to the formatter.
+
 ### [Version 1.9.5](https://www.npmjs.com/package/bali-component-framework/v/1.9.5)
  * Fixed bug in language grammar that did not accept a zero as the last decimal of a fraction. This affected the `bali.Probability`, `bali.Number`, `bali.Percent`, `bali.Moment`, and `bali.Duration` element types.
 
