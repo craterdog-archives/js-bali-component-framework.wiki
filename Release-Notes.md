@@ -1,3 +1,7 @@
+### [Version 1.10.0](https://www.npmjs.com/package/bali-component-framework/v/1.10.0)
+ * Added a `$module` attribute to `bali.Exception` and updated the `Exception.toString()` method to print out the chain of exceptions.
+ * Renamed some of the attribute keys in the `bali.Exception` attributes to be more consistent.
+
 ### [Version 1.9.6](https://www.npmjs.com/package/bali-component-framework/v/1.9.6)
  * Changed formatter `indentation` parameter from a string containing the indentation to a number representing the number of levels to indent the top level.
  * Added the ability to do _inline_ formatting by passing a value of `-1` as the `indentation` parameter to the formatter.
