@@ -1,3 +1,7 @@
+### [Version 1.10.1](https://www.npmjs.com/package/bali-component-framework/v/1.10.1)
+ * Fixed a typo in the README.md file.
+ * Added missing documentation to the index.js file. 
+
 ### [Version 1.10.0](https://www.npmjs.com/package/bali-component-framework/v/1.10.0)
  * Added a `$module` attribute to `bali.Exception` and updated the `Exception.toString()` method to print out the chain of exceptions.
  * Renamed some of the attribute keys in the `bali.Exception` attributes to be more consistent.
