@@ -4,7 +4,7 @@ The following _nodejs_ session shows a simple example covering some of the more 
 // import the framework module
 const bali = require('bali-component-framework');
 
-// construct a transaction component
+// construct a transaction component from a javascript object
 const transaction = bali.catalog({
     transaction: bali.tag(),  // generate a new unique tag
     timestamp: bali.moment(),  // now
