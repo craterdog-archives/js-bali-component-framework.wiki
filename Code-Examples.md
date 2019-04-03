@@ -6,11 +6,11 @@ const bali = require('bali-component-framework');
 
 // construct a transaction component
 const transaction = bali.catalog({
-    $transaction: bali.tag(),  // generate a new unique tag
-    $timestamp: bali.moment(),  // now
-    $consumer: bali.text('Derk Norton'),
-    $merchant: bali.reference('https://www.starbucks.com/'),
-    $amount: bali.parse('4.95($USD)')
+    transaction: bali.tag(),  // generate a new unique tag
+    timestamp: bali.moment(),  // now
+    consumer: bali.text('Derk Norton'),
+    merchant: bali.reference('https://www.starbucks.com/'),
+    amount: bali.parse('4.95($USD)')
 });
 
 // print it to the console as a Bali document
