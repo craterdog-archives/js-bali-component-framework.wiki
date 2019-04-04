@@ -1,3 +1,6 @@
+### [Version 1.10.3](https://www.npmjs.com/package/bali-component-framework/v/1.10.3)
+ * Fixed bugs in `bali.Catalog.concatenation()` and `bali.Catalog.extraction()` where the catalog parameters were not being preserved in the resulting catalog.
+
 ### [Version 1.10.2](https://www.npmjs.com/package/bali-component-framework/v/1.10.2)
  * Changed the `bali.catalog({...})` function to allow object key strings that don't include the '$' prefix. The function now inserts the '$' as needed.  This makes example code more understandable to traditional javascript programmers who are not used to seeing object keys beginning with '$'.
 
