@@ -1,3 +1,8 @@
+### [Version 1.11.0](https://www.npmjs.com/package/bali-component-framework/v/1.11.0)
+ * Added a `NAME` token and `name` element to represent global naming of directories and versioned documents.
+ * Added a `bali.Name.concatenation()` function and unit testing for the `bali.Name` class.
+ * Merged the `UNICODE` grammar token with the `CHARACTER` token to avoid confusion.
+
 ### [Version 1.10.3](https://www.npmjs.com/package/bali-component-framework/v/1.10.3)
  * Fixed bugs in `bali.Catalog.concatenation()` and `bali.Catalog.extraction()` where the catalog parameters were not being preserved in the resulting catalog.
 
