@@ -47,7 +47,7 @@ console.log('set: ' + set);
       $merchant
       $timestamp
       $transaction
-  ]($type: $Set)
+  ]($type: /bali/types/Set/v1)
 
 // sort the items in the list
 list.sortItems();
@@ -85,11 +85,12 @@ In a nutshell, we created a `catalog` component that captures the attributes ass
 A few key things to notice:
  * The _JavaScript_ `toString()` method for each component type returns the _Bali Document Notation™_ source code for that component. It is like _JSON_ on steroids and makes troubleshooting much easier.
  * The `catalog` component used to capture the transaction attributes is made up of key-value pairs (like a JavaScript Object). The keys and values may be any type of component. In the example all keys are `symbol` components. Each value in the example demonstrates a different type of elemental component.
- * The Bali Component Framework™ supports a rich set of elemental component types. Six of the more common types are shown in the example, but there are a total of thirteen elemental types:
+ * The Bali Component Framework™ supports a rich set of elemental component types. Six of the more common types are shown in the example, but there are a total of fourteen elemental types:
    * `angle`: `~pi`, `~90($degrees)`, `~1.23($radians)`
    * `binary`: `'0110100100011110'($encoding: $base2)`, `'5J5Q9Q76HW90CH'`
    * `duration`: `~P3M2DT15H31M`  3 months, 2 days, 15 hours and 31 minutes
    * `moment`: `<2017-12-30T17:38:35.726>($city: "Madrid", $country: "Spain")`
+   * `name`: `/bali/types`, `/bali/types/Text/v1.2`, `/acme/results/Q3/v1`
    * `number`: `42`, `e`, `1.23E-56`, `5i`, `(3, 4i)`, `(1 e^~pi i)`, `infinity`
    * `pattern`: `none`, `any`, `"foo[bB]ar"?`
    * `percent`: `25%`, `1.2%`
