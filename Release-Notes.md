@@ -1,3 +1,6 @@
+### [Version 1.11.1](https://www.npmjs.com/package/bali-component-framework/v/1.11.1)
+ * Replaced symbols with global names for type and module attributes since both require a global namespace.
+
 ### [Version 1.11.0](https://www.npmjs.com/package/bali-component-framework/v/1.11.0)
  * Added a `NAME` token and `name` element to represent global naming of directories and versioned documents.
  * Added a `bali.Name.concatenation()` function and unit testing for the `bali.Name` class.
