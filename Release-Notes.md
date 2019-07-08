@@ -1,3 +1,8 @@
+### [Version 1.11.2](https://www.npmjs.com/package/bali-component-framework/v/1.11.2)
+ * Removed unused parameter from the base 32 decoder.
+ * Simplified the names of some base 32 private functions.
+ * Updated the package dependencies for `antlr4` and `moment`.
+
 ### [Version 1.11.1](https://www.npmjs.com/package/bali-component-framework/v/1.11.1)
  * Replaced symbols with global names for type and module attributes since both require a global namespace.
 
