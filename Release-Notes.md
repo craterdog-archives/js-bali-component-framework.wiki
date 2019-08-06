@@ -1,3 +1,7 @@
+### [Version 1.11.3](https://www.npmjs.com/package/bali-component-framework/v/1.11.3)
+ * Fixed reference problems in the top-level index.js file.
+ * Update base dependencies.
+
 ### [Version 1.11.2](https://www.npmjs.com/package/bali-component-framework/v/1.11.2)
  * Removed unused parameter from the base 32 decoder.
  * Simplified the names of some base 32 private functions.
