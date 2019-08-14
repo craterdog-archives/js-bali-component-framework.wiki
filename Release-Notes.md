@@ -1,3 +1,8 @@
+### [Version 1.12.0](https://www.npmjs.com/package/bali-component-framework/v/1.12.0)
+ * Simplified and alphabetized the public interface to the module.
+ * Added parameter type validation checks to all public functions.
+ * Fixed bug that occurs when an `bali.exception()` is created using bad attributes.
+
 ### [Version 1.11.3](https://www.npmjs.com/package/bali-component-framework/v/1.11.3)
  * Fixed reference problems in the top-level index.js file.
  * Update base dependencies.
