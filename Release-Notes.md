@@ -1,5 +1,5 @@
 ### [Version 1.12.1](https://www.npmjs.com/package/bali-component-framework/v/1.12.1)
- * Fixed a bug in the private function `validateType()` when an undefined value is passed as the argument.
+ * Fixed a bug in the private function `validateType()` when an `undefined` value is passed as the argument.
 
 ### [Version 1.12.0](https://www.npmjs.com/package/bali-component-framework/v/1.12.0)
  * Simplified and alphabetized the public interface to the module.
