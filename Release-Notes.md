@@ -1,3 +1,6 @@
+### [Version 1.12.2](https://www.npmjs.com/package/bali-component-framework/v/1.12.2)
+ * Added an `export` of the `bali.utilities.Visitor` class as `bali.visitor` in the top level `index.js` file.
+
 ### [Version 1.12.1](https://www.npmjs.com/package/bali-component-framework/v/1.12.1)
  * Added support for more interface types in the private `validateType()` function.
  * Fixed a bug in the private function `validateType()` when an `undefined` value is passed as the argument.
