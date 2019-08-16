@@ -1,3 +1,6 @@
+### [Version 1.12.3](https://www.npmjs.com/package/bali-component-framework/v/1.12.3)
+ * Fixed bug in top level `index.js` file for validating the type of the `cause` parameter in the `bali.exception()` implementation.
+
 ### [Version 1.12.2](https://www.npmjs.com/package/bali-component-framework/v/1.12.2)
  * Added an `export` of the `bali.utilities.Visitor` class as `bali.visitor` in the top level `index.js` file.
 
