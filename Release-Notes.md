@@ -1,5 +1,5 @@
 ### [Version 1.13.0](https://www.npmjs.com/package/bali-component-framework/v/1.13.0)
- * Added a new finite state automata (FSA) Automaton utility class that can be used to enforce state machines.
+ * Added a new finite state automata (FSA) `utilities.Automaton` class that can be used to enforce state machines.
  * Moved `utilities.Visitor` to `abstractions.Visitor` and `utilities.Exception` to `composites.Exception` to better match their purposes.
  * Added missing `tree()` and `source()` functions to top level index.js file.
  * Eliminated another possible circular dependency between the top level `convert()` function and the `composites.Exception` class.
