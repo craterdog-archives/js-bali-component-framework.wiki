@@ -1,3 +1,6 @@
+### [Version 1.13.1](https://www.npmjs.com/package/bali-component-framework/v/1.13.1)
+ * Updated the top level `visitor` export to point to the correct subdirectory.
+
 ### [Version 1.13.0](https://www.npmjs.com/package/bali-component-framework/v/1.13.0)
  * Added a new finite state automata (FSA) `utilities.Automaton` class that can be used to enforce state machines.
  * Moved `utilities.Visitor` to `abstractions.Visitor` and `utilities.Exception` to `composites.Exception` to better match their purposes.
