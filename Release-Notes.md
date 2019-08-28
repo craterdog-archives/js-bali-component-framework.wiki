@@ -1,3 +1,8 @@
+### [Version 1.14.0](https://www.npmjs.com/package/bali-component-framework/v/1.14.0)
+ * Added methods to components that determine their meta types and the interfaces they support.
+ * Removed the `bali.types` module to simplify the access to component type information.
+ * Turned the `bali.Exception` class into a true `bali.Composite` component so that it can be used as both a JavaScript `Error` and a Bali Nebula™ component.
+
 ### [Version 1.13.1](https://www.npmjs.com/package/bali-component-framework/v/1.13.1)
  * Updated the top level `visitor` export to point to the correct subdirectory.
 
