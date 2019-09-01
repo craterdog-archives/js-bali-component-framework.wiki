@@ -1,3 +1,6 @@
+### [Version 1.14.1](https://www.npmjs.com/package/bali-component-framework/v/1.14.1)
+ * Filled in missing parameter type checking throughout the framework.
+
 ### [Version 1.14.0](https://www.npmjs.com/package/bali-component-framework/v/1.14.0)
  * Added methods to components that determine their meta types and the interfaces they support.
  * Removed the `bali.types` module to simplify the access to component type information.
