@@ -1,3 +1,11 @@
+### [Version 1.15.0](https://www.npmjs.com/package/bali-component-framework/v/1.15.0)
+ * Added parameter validation to most methods.
+ * Modified the language grammar to split out the `parameters` rule into two rules, `parameters` which only allows a `catalog`, and `arguments` which only allows a `list`. Components are still parameterized, but functions and messages take arguments instead of parameters. Changed the `indices` rule to allow either a `list` of keys or a `range` of keys.
+ * Removed an indentation option of `-1` for inlining and removed `Angle.toDegrees()`, `Angle.toRadians()`, `Binary.toBaseXX()`, `Complex.toRectangular()`, and `Complex.toPolar()` methods.
+ * Added missing `toArray()` method to `bali.Tree` class.
+ * Removed the `setParameters()` method from the `Component` class.
+ * Removed the `bali.literal()` function from the interface.
+
 ### [Version 1.14.1](https://www.npmjs.com/package/bali-component-framework/v/1.14.1)
  * Filled in missing parameter type checking throughout the framework.
 
