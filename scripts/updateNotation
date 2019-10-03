@@ -1,0 +1,29 @@
+#!/bin/bash
+
+printf "### Bali Document Notation™" > Document-Notation.md
+printf "\n\n#### Component Related Rules" >> Document-Notation.md
+printf '\n\n```' >> Document-Notation.md
+tail -n+3 ../js-bali-component-framework/src/grammar/Components.g4 >> Document-Notation.md
+printf '```' >> Document-Notation.md
+
+printf "\n\n#### Statement Related Rules" >> Document-Notation.md
+printf '\n\n```' >> Document-Notation.md
+tail -n+3 ../js-bali-component-framework/src/grammar/Statements.g4 >> Document-Notation.md
+printf '```' >> Document-Notation.md
+
+printf "\n\n#### Expression Related Rules" >> Document-Notation.md
+printf '\n\n```' >> Document-Notation.md
+tail -n+3 ../js-bali-component-framework/src/grammar/Expressions.g4 >> Document-Notation.md
+printf '```' >> Document-Notation.md
+
+printf "\n\n#### Element Related Rules" >> Document-Notation.md
+printf '\n\n```' >> Document-Notation.md
+tail -n+3 ../js-bali-component-framework/src/grammar/Elements.g4 >> Document-Notation.md
+printf '```' >> Document-Notation.md
+
+printf "\n\n#### Token Related Rules" >> Document-Notation.md
+printf '\n\n```' >> Document-Notation.md
+tail -n+2 ../js-bali-component-framework/src/grammar/Tokens.g4 >> Document-Notation.md
+printf '```' >> Document-Notation.md
+
+sed -i '' 's/funcxion/function/g' Document-Notation.md

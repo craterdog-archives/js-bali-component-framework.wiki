@@ -1,0 +1,27 @@
+### Composite Framework
+Composite components consist of one or more subcomponents that define attributes of its state.
+Unlike elements, the state of a composite component may be modified. In general, an attribute
+that is part of a composite component belongs to that component exclusively. When the component
+is destroyed, all of its attributes are destroyed as well.
+
+The following UML class diagram shows a high-level view of the composite component types (gray)
+and the utility classes (green), and composite classes (blue) with which they interact.
+![Composite Framework](docs/images/CompositeFramework.png)
+
+Abstract type names are _italicized_ whereas concrete type names are not.
+
+### Composite Classes
+
+##### Association
+An association maintains a binding between a key component and a value component. It is used by
+the catalog collection as its item type.
+
+##### Procedure
+A procedure captures the procedural aspects of the Bali Document Notation™ in a tree structure
+containing a sequence of statements that may be compiled and executed on the Bali Nebula™
+virtual machine.
+
+##### Exception
+An exception captures the attributes associated with a run-time exception in a way that it may
+be treated as a catalog component. By turning on a debug level greater than `0` all exceptions
+will be printed out to the error console.

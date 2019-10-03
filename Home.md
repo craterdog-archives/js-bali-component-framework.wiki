@@ -1,21 +1,32 @@
-![Components](https://raw.githubusercontent.com/craterdog-bali/js-bali-component-framework/master/docs/images/ComponentFramework.png)
+### Welcome
+You have arrived at version 2 of the _Bali Component Framework™_ project. If you are a "bottom-up"
+type learner, you have come to the right place. If not, maybe start
+[here](https://github.com/craterdog-bali/js-bali-nebula-api/wiki) instead, or iterate between
+the two. The Bali Component Framework™ provides the foundation for the _Bali Nebula™_ cloud-based
+operating system. Version 2 is the first stable version of the framework and is ready for general
+use. There are likely some bugs remaining in the framework so watch for _minor releases_ which fix
+bugs and add functionality, and for _emergency bug patches_. Neither minor releases (e.g. v2.x) nor
+emergency bug patches (e.g. v2.x.y) should ever **break** the public interface for the framework.
+![Pyramid](docs/images/BaliPyramid.png)
 
-### The Bali Component Framework™
-
-_**WARNING:**_
-_This project is still in its early stages and the classes and interfaces to the classes are likely to change._
-
-The Bali Component Framework™ provides a rich set of JavaScript _elements_ and _collections_ that can be used to capture structured information and processes. This information can be formatted as documents that follow the [_Bali Document Notation™_](https://github.com/craterdog-bali/bali-project-documentation/wiki/The-Bali-Reference-Guide:-Part-I). These documents can later be imported back into the corresponding JavaScript components.
+The framework provides a rich set of JavaScript based _components_ and _utilities_
+that can be used to model structured information and processes. A component representing such
+information may then be exported as a _document_ string containing
+[_Bali Document Notation™_](Document-Notation).
 
 ### An Example Document
-To whet your appetite here is a short example Bali document demonstrating some of the component types available from the Bali Document Notation™:
+To whet your appetite, here is a short example document that demonstrates the use of some of the
+more common component types available in the framework:
 ```
 [
     $transactionId: #LYZ6PJ9GBABSF18MQMBSJDV7KAPV4MS7
-    $timestamp: <2017-12-30T17:38:35.726>($city: "Madrid", $country: "Spain")
+    $timestamp: <2017-12-30T17:38:35.726>(
+        $city: "Madrid"
+        $country: "Spain"
+    )
     $consumer: [
         $accountId: #SFNYCS6WTNCAVQ43DDS9HQJQX2A1XAPZ
-        $email: <jane.smith@gmail.com>
+        $email: <mailto:jane.smith@gmail.com>
     ]
     $merchant: [
         $accountId: #GYR0D0N7D7RGLAMM50TA7YYP9TRCYFF0
@@ -26,39 +37,31 @@ To whet your appetite here is a short example Bali document demonstrating some o
             $name: "Hover Board"
             $version: v2.65
             $quantity: 1
-            $price: 142.00($units: $USD)
+            $price: 142($currency: $USD)
         ]
         [
             $name: "Hover Battery Packs"
             $version: v15.3.7
             $quantity: 2
-            $price: 16.00($units: $USD)
+            $price: 16($currency: $USD)
         ]
     ]
-    $tax: 10.77($units: $EUR)
-    $total: 184.77($units: $EUR)
-]
+    $tax: 10.77($currency: $EUR)
+    $total: 184.77($currency: $EUR)
+]($type: /acme/accounting/Transaction/v3.4)
 ```
 
-The document itself is fairly straight forward. It captures the information associated with a payment from a consumer to a merchant. The example is overly simple but it should give you the gist of the power behind the Bali Component Framework™ and its associated Bali Document Notation™.
+The document itself is fairly straight forward. It captures the transaction information associated
+with a payment from a consumer to a merchant. The example has been overly simplified but it gives
+you the gist of the rich component types available from the Bali Component Framework™ via their
+corresponding [_Bali Document Notation™_](Document-Notation) representation.
 
-The Bali Component Framework™ is like JSON on steroids. It supports a much richer set of primitive types and collection types (20 in all) compared to JSON's five total types.
+### In Summary
+The Bali Component Framework™ is a bit like [JSON](https://www.json.org/) on steroids. It supports
+a much richer set of primitive elements and collection classes (20 types in all) compared with
+JSON's five total types. And just as JavaScript extends JSON to support functions, the Bali
+Component Framework™ provides a rich set of procedural constructs that make managing the components
+in the cloud simple and secure.
 
-### Framework Classes
-Each of the structures and attributes within the example document maps to a Bali component class within the Bali Component Framework™. The classes are grouped by type. Click on each type for details about specific framework classes of that type:
- * [Elements](Elements) - Elemental components that are generally considered atomic in nature without any subcomponents.
- * [Composites](Composites) - Components that are composed of subcomponents.
- * [Collections](Collections) - Composite components that contain a group of subcomponents that can be added and removed from the collection dynamically.
-
-### Getting Started
-To install the NodeJS package for this project, execute the following command:
-```
-npm install bali-component-framework
-```
-Then add the following line to your NodeJS modules:
-```
-const bali = require('bali-component-framework');
-```
-
-Check out the example code [here](Code-Examples).
-
+To dive in deeper on the parts of the framework that interest you most, click on links listed in
+the side bar in the upper right corner [↗️](#Welcome)of this page.
