@@ -122,13 +122,13 @@ EOL character and is terminated by an EOL character followed by a double quote. 
 including double quotes may be part of a text block. Text elements can be iterated over and support
 chaining. Some example text strings:
  * `"This is a text string."`
- *
-```
-"
-     This is a multiline text block containing
-     both "double" and 'single' quotes.
-"
-```
+ * 
+    ```
+    "
+        This is a multiline text block containing
+        both "double" and 'single' quotes.
+    "
+    ```
 
 ##### Version String
 A version element represents a version string (e.g. `v1.2.3`) in a way that makes it easy to
