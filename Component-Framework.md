@@ -1,3 +1,5 @@
+![Logo](docs/images/CraterDogLogo.png)
+
 ### Component Framework
 The following UML class diagram shows a high-level view of the abstract component types (yellow)
 and the utility classes (green) with which they interact.

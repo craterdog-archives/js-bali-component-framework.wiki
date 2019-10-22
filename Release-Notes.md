@@ -1,3 +1,5 @@
+![Logo](docs/images/CraterDogLogo.png)
+
 ### [Version 2.0.0](https://www.npmjs.com/package/bali-component-framework/v/2.0.0)
  * This is the first release of v2 of the framework. The framework is ready for general use.
  * It's public interfaces should now be stable, though it is far from bug-free.

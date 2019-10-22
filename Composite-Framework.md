@@ -1,3 +1,5 @@
+![Logo](docs/images/CraterDogLogo.png)
+
 ### Composite Framework
 Composite components consist of one or more subcomponents that define attributes of its state.
 Unlike elements, the state of a composite component may be modified. In general, an attribute

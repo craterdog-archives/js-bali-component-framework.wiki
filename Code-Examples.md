@@ -1,3 +1,5 @@
+![Logo](docs/images/CraterDogLogo.png)
+
 ### A Quick Example
 The following _nodejs_ session shows a simple example covering some of the more common components in the _Bali Component Framework™_.
 ```

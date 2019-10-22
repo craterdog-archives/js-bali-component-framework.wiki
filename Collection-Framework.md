@@ -1,3 +1,5 @@
+![Logo](docs/images/CraterDogLogo.png)
+
 ### Collection Framework
 Collection components contain zero or more items, each of which is also a component.
 Items can be added and removed from a collection. In fact, an item may be contained in multiple

@@ -1,3 +1,5 @@
+![Logo](docs/images/CraterDogLogo.png)
+
 ### [Version 1.15.0](https://www.npmjs.com/package/bali-component-framework/v/1.15.0)
  * Added parameter validation to most methods.
  * Modified the language grammar to split out the `parameters` rule into two rules, `parameters` which only allows a `catalog`, and `arguments` which only allows a `list`. Components are still parameterized, but functions and messages take arguments instead of parameters. Changed the `indices` rule to allow either a `list` of keys or a `range` of keys.

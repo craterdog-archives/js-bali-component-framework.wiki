@@ -1,4 +1,4 @@
-![Logo](docs/images/BaliLogo.png)
+![Logo](docs/images/CraterDogLogo.png)
 
 ### Welcome
 You have arrived at version 2 of the _Bali Component Framework™_ project. If you are a "bottom-up"

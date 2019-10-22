@@ -1,3 +1,5 @@
+![Logo](docs/images/CraterDogLogo.png)
+
 ### Element Framework
 Elements are primitive components that cannot be broken down into subcomponents. Each element has
 an immutable value. And although the value of an element cannot be changed, many elements provide
