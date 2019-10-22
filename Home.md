@@ -1,3 +1,5 @@
+![Logo](docs/images/BaliLogo.png)
+
 ### Welcome
 You have arrived at version 2 of the _Bali Component Framework™_ project. If you are a "bottom-up"
 type learner, you have come to the right place. If not, maybe start
