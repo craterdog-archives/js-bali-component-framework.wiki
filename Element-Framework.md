@@ -109,7 +109,7 @@ iterated over. Some example symbols:
  * `$type`
 
 ##### Unique Tag
-A tag element defines a potentially [_galactically unique_](docs/presos/PowerOfRandomIdentifiers.pdf)
+A tag element defines a potentially [_galactically unique_](https://docs.google.com/viewer?url=https://github.com/craterdog-bali/js-bali-component-framework/wiki/docs/presos/PowerOfRandomIdentifiers.pdf)
 identifier that guarantees there will be no collisions between it and other tags, and makes the
 tags impossible to guess. Each tag is an arbitrary number of bytes long and is encoded using base 32
 characters. Some example tags:
