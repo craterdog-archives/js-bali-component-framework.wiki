@@ -7,8 +7,8 @@ type learner, you have come to the right place. If not, maybe start
 the two. The Bali Component Framework™ provides the foundation for the _Bali Nebula™_ cloud-based
 operating system. Version 2 is the first stable version of the framework and is ready for general
 use. There are likely some bugs remaining in the framework so watch for _minor releases_ which fix
-bugs and add functionality, and for _emergency bug patches_. Neither minor releases (e.g. v2.x) nor
-emergency bug patches (e.g. v2.x.y) should ever **break** the public interface for the framework.
+bugs and add functionality, and for _emergency bug patches_. Minor releases (e.g. v2.x) and
+emergency bug patches (e.g. v2.x.y) should **never break** the public interface for the framework.
 ![Pyramid](docs/images/BaliPyramid.png)
 
 The framework provides a rich set of JavaScript based _components_ and _utilities_
