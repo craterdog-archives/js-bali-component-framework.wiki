@@ -4,14 +4,14 @@
 The follow sections define the formal language specification for the _Bali Document Notation™_.
 
 #### Document
-This section defines the rule that is used to define a _document_. For a graphical view of this rule click [here](https://docs.google.com/viewer?url=https://github.com/craterdog-bali/js-bali-component-framework/wiki/docs/models/DocumentSyntaxDiagram.pdf).
+This section defines the rule that is used to define a _document_. For a graphical view of this rule click [here](docs/models/DocumentSyntaxDiagram.pdf).
 
 ```
 document: EOL* component EOL* EOF;
 ```
 
 #### Components
-This section defines the rules that are used to define _components_. For a graphical view of these rules click [here](https://docs.google.com/viewer?url=https://github.com/craterdog-bali/js-bali-component-framework/wiki/docs/models/ComponentSyntaxDiagrams.pdf).
+This section defines the rules that are used to define _components_. For a graphical view of these rules click [here](docs/models/ComponentSyntaxDiagrams.pdf).
 
 ```
 component: value parameters?;
@@ -50,7 +50,7 @@ statements:
 ```
 
 #### Statements
-This section defines the rules that are used to define _statements_. For a graphical view of these rules click [here](https://docs.google.com/viewer?url=https://github.com/craterdog-bali/js-bali-component-framework/wiki/docs/models/StatementSyntaxDiagrams.pdf).
+This section defines the rules that are used to define _statements_. For a graphical view of these rules click [here](docs/models/StatementSyntaxDiagrams.pdf).
 
 ```
 statement: mainClause handleClause*;
@@ -116,7 +116,7 @@ subcomponent: variable indices;
 ```
 
 #### Expressions
-This section defines the rules that are used to define _expressions_. For a graphical view of these rules click [here](https://docs.google.com/viewer?url=https://github.com/craterdog-bali/js-bali-component-framework/wiki/docs/models/ExpressionSyntaxDiagrams.pdf).
+This section defines the rules that are used to define _expressions_. For a graphical view of these rules click [here](docs/models/ExpressionSyntaxDiagrams.pdf).
 
 ```
 expression:                  // Precedence (highest to lowest)
@@ -154,7 +154,7 @@ keys: range | list;
 ```
 
 #### Elements
-This section defines the rules that are used to define _elements_. For a graphical view of these rules click [here](https://docs.google.com/viewer?url=https://github.com/craterdog-bali/js-bali-component-framework/wiki/docs/models/ElementSyntaxDiagrams.pdf).
+This section defines the rules that are used to define _elements_. For a graphical view of these rules click [here](docs/models/ElementSyntaxDiagrams.pdf).
 
 ```
 element:
@@ -183,8 +183,6 @@ duration: DURATION;
 
 pattern: 'none' | REGEX | 'any';
 
-imaginary: IMAGINARY;
-
 moment: MOMENT;
 
 name: NAME;
@@ -192,16 +190,15 @@ name: NAME;
 number:
     'undefined' |
     'infinity' |
-    real |
-    imaginary |
-    '(' real (',' imaginary | 'e^' angle 'i') ')'
+    '∞' |
+    REAL |
+    IMAGINARY |
+    '(' REAL (',' IMAGINARY | 'e^' ANGLE 'i') ')'
 ;
 
 percent: PERCENT;
 
 probability: 'false' | FRACTION | 'true';
-
-real: REAL;
 
 reference: RESOURCE;
 
@@ -217,7 +214,7 @@ version: VERSION;
 ```
 
 #### Tokens
-This section defines the rules that are used to define _tokens_. For a graphical view of these rules click [here](https://docs.google.com/viewer?url=https://github.com/craterdog-bali/js-bali-component-framework/wiki/docs/models/TokenSyntaxDiagrams.pdf).
+This section defines the rules that are used to define _tokens_. For a graphical view of these rules click [here](docs/models/TokenSyntaxDiagrams.pdf).
 
 ```
 /* TOKEN RULES
@@ -242,7 +239,7 @@ DURATION:
 FRACTION: '.' ('0'..'9')+;
 
 
-IMAGINARY: FLOAT 'i' | 'e i' | 'pi i' | 'phi i';
+IMAGINARY: FLOAT 'i' | 'e i' | 'pi i' | 'π i' | 'phi i' | 'φ i' | 'tau i' | 'τ i';
 
 MOMENT: '<' YEARS ('-' MONTHS ('-' DAYS ('T' HOURS (':' MINUTES (':' SECONDS FRACTION?)?)?)?)?)? '>';
 
@@ -257,7 +254,7 @@ RESOURCE: '<' SCHEME ':' CONTEXT '>';
 // NOTE: We cannot define negative constants here because the scanner would scan
 //       a negative variable like '-exponent' as a single '-e' token rather than
 //       two tokens '-' and 'exponent'.
-REAL: '0' | FLOAT | 'e' | 'pi' | 'phi';
+REAL: '0' | FLOAT | 'e' | 'pi' | 'π' | 'phi' | 'φ' | 'tau' | 'τ';
 
 REGEX: TEXT '?';
 
