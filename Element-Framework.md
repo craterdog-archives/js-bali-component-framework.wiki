@@ -13,11 +13,12 @@ Abstract type names are _italicized_ whereas concrete type names are not.
 ### Element Classes
 
 ##### Angle
-An angle element represents an angular measurement in the range `(-pi..pi]` and supports the
+An angle element represents an angular measurement in the range `(-π..π]` and supports the
 trigonometric operations associated with geometry and complex analysis. Some example angles:
- * `~pi`
+ * `~π`
  * `~-1.601`
  * `~90($units: $degrees)`
+ * `~τ` tau is the same as `~2π` or `~0`
 
 ##### Binary String
 A binary element represents a binary byte string encoded in base 2, 16, 32 (default) or 64 string
@@ -62,12 +63,13 @@ numbers, and even complex numbers. A complex number can be in rectangular form o
 which case the imaginary part of the complex number is an angle. Complex elements support scaling
 and numerical operations. Some example complex numbers:
  * `42`
- * `e`
+ * `e` Euler's constant
+ * `φ` the golden mean
  * `1.23E-56`
  * `-5i`
  * `(-3, 4i)` in rectangular form
- * `(1 e^~pi i)` in polar form
- * `infinity`
+ * `(1 e^~π i)` in polar form
+ * `∞` infinity
 
 ##### Regular Expression Pattern
 A pattern element captures a [_regular expression_](https://en.wikipedia.org/wiki/Regular_expression)
@@ -124,7 +126,7 @@ EOL character and is terminated by an EOL character followed by a double quote. 
 including double quotes may be part of a text block. Text elements can be iterated over and support
 chaining. Some example text strings:
  * `"This is a text string."`
- * 
+ *
     ```
     "
         This is a multiline text block containing
