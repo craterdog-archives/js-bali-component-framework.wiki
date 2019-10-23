@@ -6,37 +6,37 @@ printf "\n\n### Bali Document Notation™" >> Document-Notation.md
 printf "\nThe follow sections define the formal language specification for the _Bali Document Notation™_." >> Document-Notation.md
 
 printf "\n\n#### Document" >> Document-Notation.md
-printf "\nThis section defines the rule that is used to define a _document_. For a graphical view of this rule click [here](docs/models/DocumentSyntaxDiagram.pdf)." >> Document-Notation.md
+printf "\nThis section defines the rule that is used to define a _document_. For a graphical view of this rule click [here](https://docs.google.com/viewer?url=https://github.com/craterdog-bali/js-bali-component-framework/wiki/docs/models/DocumentSyntaxDiagram.pdf)." >> Document-Notation.md
 printf '\n\n```' >> Document-Notation.md
 tail -n+3 ../js-bali-component-framework/src/grammar/Document.g4 >> Document-Notation.md
 printf '```' >> Document-Notation.md
 
 printf "\n\n#### Components" >> Document-Notation.md
-printf "\nThis section defines the rules that are used to define _components_. For a graphical view of these rules click [here](docs/models/ComponentSyntaxDiagrams.pdf)." >> Document-Notation.md
+printf "\nThis section defines the rules that are used to define _components_. For a graphical view of these rules click [here](https://docs.google.com/viewer?url=https://github.com/craterdog-bali/js-bali-component-framework/wiki/docs/models/ComponentSyntaxDiagrams.pdf)." >> Document-Notation.md
 printf '\n\n```' >> Document-Notation.md
 tail -n+3 ../js-bali-component-framework/src/grammar/Components.g4 >> Document-Notation.md
 printf '```' >> Document-Notation.md
 
 printf "\n\n#### Statements" >> Document-Notation.md
-printf "\nThis section defines the rules that are used to define _statements_. For a graphical view of these rules click [here](docs/models/StatementSyntaxDiagrams.pdf)." >> Document-Notation.md
+printf "\nThis section defines the rules that are used to define _statements_. For a graphical view of these rules click [here](https://docs.google.com/viewer?url=https://github.com/craterdog-bali/js-bali-component-framework/wiki/docs/models/StatementSyntaxDiagrams.pdf)." >> Document-Notation.md
 printf '\n\n```' >> Document-Notation.md
 tail -n+3 ../js-bali-component-framework/src/grammar/Statements.g4 >> Document-Notation.md
 printf '```' >> Document-Notation.md
 
 printf "\n\n#### Expressions" >> Document-Notation.md
-printf "\nThis section defines the rules that are used to define _expressions_. For a graphical view of these rules click [here](docs/models/ExpressionSyntaxDiagrams.pdf)." >> Document-Notation.md
+printf "\nThis section defines the rules that are used to define _expressions_. For a graphical view of these rules click [here](https://docs.google.com/viewer?url=https://github.com/craterdog-bali/js-bali-component-framework/wiki/docs/models/ExpressionSyntaxDiagrams.pdf)." >> Document-Notation.md
 printf '\n\n```' >> Document-Notation.md
 tail -n+3 ../js-bali-component-framework/src/grammar/Expressions.g4 >> Document-Notation.md
 printf '```' >> Document-Notation.md
 
 printf "\n\n#### Elements" >> Document-Notation.md
-printf "\nThis section defines the rules that are used to define _elements_. For a graphical view of these rules click [here](docs/models/ElementSyntaxDiagrams.pdf)." >> Document-Notation.md
+printf "\nThis section defines the rules that are used to define _elements_. For a graphical view of these rules click [here](https://docs.google.com/viewer?url=https://github.com/craterdog-bali/js-bali-component-framework/wiki/docs/models/ElementSyntaxDiagrams.pdf)." >> Document-Notation.md
 printf '\n\n```' >> Document-Notation.md
 tail -n+3 ../js-bali-component-framework/src/grammar/Elements.g4 >> Document-Notation.md
 printf '```' >> Document-Notation.md
 
 printf "\n\n#### Tokens" >> Document-Notation.md
-printf "\nThis section defines the rules that are used to define _tokens_. For a graphical view of these rules click [here](docs/models/TokenSyntaxDiagrams.pdf)." >> Document-Notation.md
+printf "\nThis section defines the rules that are used to define _tokens_. For a graphical view of these rules click [here](https://docs.google.com/viewer?url=https://github.com/craterdog-bali/js-bali-component-framework/wiki/docs/models/TokenSyntaxDiagrams.pdf)." >> Document-Notation.md
 printf '\n\n```' >> Document-Notation.md
 tail -n+2 ../js-bali-component-framework/src/grammar/Tokens.g4 >> Document-Notation.md
 printf '```' >> Document-Notation.md
