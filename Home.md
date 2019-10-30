@@ -66,4 +66,4 @@ Component Framework™ provides a rich set of procedural constructs that make ma
 in the cloud simple and secure.
 
 To dive in deeper on the parts of the framework that interest you most, click on links listed in
-the side bar in the upper right corner [↗️](#Welcome) of this page.
+the side bar in the upper right corner [↗️](#Home) of this page.
