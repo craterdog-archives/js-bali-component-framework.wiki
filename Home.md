@@ -3,7 +3,7 @@
 ### Welcome
 You have arrived at version 2 of the _Bali Component Framework™_ project. If you are a "bottom-up"
 type learner, you have come to the right place. If not, maybe start
-[here](https://github.com/craterdog-bali/js-bali-nebula-api/wiki) instead, or iterate between
+[here](https://github.com/craterdog-bali/js-bali-nebula-api) instead, or iterate between
 the two. The Bali Component Framework™ provides the foundation for the _Bali Nebula™_ cloud-based
 operating system. Version 2 is the first stable version of the framework and is ready for general
 use. There are likely some bugs remaining in the framework so watch for _minor releases_ which fix
