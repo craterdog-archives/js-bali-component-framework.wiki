@@ -1,7 +1,13 @@
 ![Logo](docs/images/CraterDogLogo.png)
 
 ### Bali Document Notation™
-The follow sections define the formal language specification for the _Bali Document Notation™_.
+The follow sections define the formal language specification for the _Bali Document Notation™_:
+ * [Document](#Document)
+ * [Components](#Components)
+ * [Elements](#Elements)
+ * [Statements](#Statements)
+ * [Expressions](#Expressions)
+ * [Tokens](#Tokens)
 
 #### Document
 This section defines the rule that is used to define a _document_. For a graphical view of this rule click [here](docs/images/DocumentSyntaxDiagram.jpg).
@@ -29,13 +35,13 @@ range: component '..' component;
 list:
     component (',' component)* |
     EOL (component EOL)* |
-    /* empty list */
+    /* no items */
 ;
 
 catalog:
     association (',' association)* |
     EOL (association EOL)* |
-    ':' /* empty catalog */
+    ':' /* no associations */
 ;
 
 association: element ':' component;
@@ -47,6 +53,67 @@ statements:
     EOL (statement EOL)* |
     /* no statements */
 ;
+```
+
+#### Elements
+This section defines the rules that are used to define _elements_. For a graphical view of these rules click [here](docs/images/ElementSyntaxDiagrams.jpg).
+
+```
+element:
+    angle |
+    binary |
+    duration |
+    moment |
+    name |
+    number |
+    pattern |
+    percent |
+    probability |
+    reference |
+    reserved |
+    symbol |
+    tag |
+    text |
+    version
+;
+
+angle: ANGLE;
+
+binary: BINARY;
+
+duration: DURATION;
+
+pattern: 'none' | REGEX | 'any';
+
+moment: MOMENT;
+
+name: NAME;
+
+number:
+    'undefined' |
+    '0' |
+    '∞' |
+    'infinity' |
+    REAL |
+    IMAGINARY |
+    '(' REAL (',' IMAGINARY | 'e^' ANGLE 'i') ')'
+;
+
+percent: PERCENT;
+
+probability: 'false' | FRACTION | 'true';
+
+reference: RESOURCE;
+
+reserved: RESERVED;
+
+symbol: SYMBOL;
+
+tag: TAG;
+
+text: TEXT | TEXT_BLOCK;
+
+version: VERSION;
 ```
 
 #### Statements
@@ -152,67 +219,6 @@ arguments:
 
 
 indices: expression (',' expression)*;
-```
-
-#### Elements
-This section defines the rules that are used to define _elements_. For a graphical view of these rules click [here](docs/images/ElementSyntaxDiagrams.jpg).
-
-```
-element:
-    angle |
-    binary |
-    duration |
-    moment |
-    name |
-    number |
-    pattern |
-    percent |
-    probability |
-    reference |
-    reserved |
-    symbol |
-    tag |
-    text |
-    version
-;
-
-angle: ANGLE;
-
-binary: BINARY;
-
-duration: DURATION;
-
-pattern: 'none' | REGEX | 'any';
-
-moment: MOMENT;
-
-name: NAME;
-
-number:
-    'undefined' |
-    '0' |
-    '∞' |
-    'infinity' |
-    REAL |
-    IMAGINARY |
-    '(' REAL (',' IMAGINARY | 'e^' ANGLE 'i') ')'
-;
-
-percent: PERCENT;
-
-probability: 'false' | FRACTION | 'true';
-
-reference: RESOURCE;
-
-reserved: RESERVED;
-
-symbol: SYMBOL;
-
-tag: TAG;
-
-text: TEXT | TEXT_BLOCK;
-
-version: VERSION;
 ```
 
 #### Tokens
