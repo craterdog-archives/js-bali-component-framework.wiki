@@ -1,7 +1,7 @@
 ![Logo](docs/images/CraterDogLogo.png)
 
 ### Bali Document Notation™
-The follow sections define the formal language specification for the _Bali Document Notation™_:
+The follow sections define the formal language specification for the _Bali Document Notation™_.
  * [Document](#Document)
  * [Components](#Components)
  * [Elements](#Elements)
