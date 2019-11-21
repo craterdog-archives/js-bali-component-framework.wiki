@@ -16,19 +16,19 @@ This section defines the rules that are used to define _components_. For a graph
 ```
 component: value parameters?;
 
-value: element | collection | procedure;
+value: element | sequence | procedure;
 
-collection: '[' sequence ']';
+sequence: '[' collection ']';
 
-sequence: range | list | catalog;
+collection: range | list | catalog;
 
 parameters: '(' catalog ')';
 
-range: expression '..' expression;
+range: component '..' component;
 
 list:
-    expression (',' expression)* |
-    EOL (expression EOL)* |
+    component (',' component)* |
+    EOL (component EOL)* |
     /* empty list */
 ;
 
@@ -38,7 +38,7 @@ catalog:
     ':' /* empty catalog */
 ;
 
-association: component ':' expression;
+association: element ':' component;
 
 procedure: '{' statements '}';
 
@@ -112,7 +112,7 @@ throwClause: 'throw' expression;
 
 recipient: symbol | subcomponent;
 
-subcomponent: variable indices;
+subcomponent: variable '[' indices ']';
 ```
 
 #### Expressions
@@ -122,11 +122,11 @@ This section defines the rules that are used to define _expressions_. For a grap
 expression:                  // Precedence (highest to lowest)
     component                                                      #componentExpression     |
     variable                                                       #variableExpression      |
-    function arguments                                             #functionExpression      |
+    function '(' arguments ')'                                     #functionExpression      |
     '(' expression ')'                                             #precedenceExpression    |
     '@' expression                                                 #dereferenceExpression   |
-    expression '.' message arguments                               #messageExpression       |
-    expression indices                                             #subcomponentExpression  |
+    expression '.' message '(' arguments ')'                       #messageExpression       |
+    expression '[' indices ']'                                     #subcomponentExpression  |
     expression '&' expression                                      #concatenationExpression |
     expression '!'                                                 #factorialExpression     |
     <assoc=right> expression '^' expression                        #exponentialExpression   |
@@ -145,12 +145,13 @@ function: IDENTIFIER;
 
 message: IDENTIFIER;
 
-arguments: '(' list ')';
+arguments:
+    expression (',' expression)* |
+    /* no arguments */
+;
 
-indices: '[' keys ']';
 
-keys: range | list;
-
+indices: expression (',' expression)*;
 ```
 
 #### Elements
