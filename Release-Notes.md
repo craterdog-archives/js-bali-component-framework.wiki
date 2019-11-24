@@ -1,5 +1,8 @@
 ![Logo](docs/images/CraterDogLogo.png)
 
+### [Version 2.2.1](https://www.npmjs.com/package/bali-component-framework/v/2.2.1)
+ * Cleaned up some formatting issues with the new HTML formatter class.
+
 ### [Version 2.2.0](https://www.npmjs.com/package/bali-component-framework/v/2.2.0)
  * Fixed a bugs in the language grammar for Bali Document Notation™ that allowed components to be used as endpoints in a range instead of restricting them to just element types.
  * Added a new `HTML` utility class and a `Component.html(style)` method that returns a static web page for the component using the specified link to a CSS style sheet.
