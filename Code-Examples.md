@@ -3,7 +3,7 @@
 ### A Quick Example
 The following _nodejs_ session shows a simple example covering some of the more common components in the _Bali Component Framework™_.
 ```
-// import the framework module
+// import the required modules
 const debug = 1;  // debug level: [0..3]
 const bali = require('bali-component-framework').api(debug);
 
@@ -13,74 +13,76 @@ const transaction = bali.catalog({
     timestamp: bali.moment(),  // now
     consumer: bali.text('Derk Norton'),
     merchant: bali.reference('https://www.starbucks.com/'),
-    amount: bali.parse('4.95($USD)')
+    amount: bali.component('4.95($currency: $USD)')
 });
 
 // print it to the console as a Bali document
-console.log('transaction: ' + transaction);
-  transaction: [
-      $transaction: #KXTXMM5ZTGNV3DD8FZP4MFMDR8WQBJ6Y
-      $timestamp: <2019-02-22T15:20:32.465>
-      $consumer: "Derk Norton"
-      $merchant: <https://www.starbucks.com/>
-      $amount: 4.95($USD)
-  ]
+console.log(transaction.toString());
+[
+    $transaction: #T33WMRM58A66VFW0TW07N1RADFCRMAMB
+    $timestamp: <2019-11-25T18:36:41.111>
+    $consumer: "Derk Norton"
+    $merchant: <https://www.starbucks.com/>
+    $amount: 4.95($currency: $USD)
+]
 
 // create a list containing the the keys from the transaction
 const list = bali.list(transaction.getKeys());
 
 // print the list to the console as a Bali document
-console.log('list: ' + list);
-  list: [
-      $transaction
-      $timestamp
-      $consumer
-      $merchant
-      $amount
-  ]
+console.log(list.toString());
+[
+    $transaction
+    $timestamp
+    $consumer
+    $merchant
+    $amount
+]
 
 // create an ordered set from the list of keys
 const set = bali.set(list);  // automatically ordered
 
 // print the set to the console as a Bali document
-console.log('set: ' + set);
-  set: [
-      $amount
-      $consumer
-      $merchant
-      $timestamp
-      $transaction
-  ]($type: /bali/types/Set/v1)
+console.log(set.toString());
+[
+    $amount
+    $consumer
+    $merchant
+    $timestamp
+    $transaction
+]($type: /bali/collections/Set/v1)
 
 // sort the items in the list
 list.sortItems();
 
 // print the sorted list to the console as a Bali document
-console.log('list: ' + list);
-  list: [
-      $amount
-      $consumer
-      $merchant
-      $timestamp
-      $transaction
-  ]
+console.log(list.toString());
+[
+    $amount
+    $consumer
+    $merchant
+    $timestamp
+    $transaction
+]
 
 // sort the associations in the transaction
 transaction.sortItems();
 
 // print the sorted transaction to the console as a Bali document
-console.log('transaction: ' + transaction);
-  transaction: [
-      $amount: 4.95($USD)
-      $consumer: "Derk Norton"
-      $merchant: <https://www.starbucks.com/>
-      $timestamp: <2019-02-22T15:20:32.465>
-      $transaction: #KXTXMM5ZTGNV3DD8FZP4MFMDR8WQBJ6Y
-  ]
+console.log(transaction.toString());
+[
+    $amount: 4.95($currency: $USD)
+    $consumer: "Derk Norton"
+    $merchant: <https://www.starbucks.com/>
+    $timestamp: <2019-11-25T18:36:41.111>
+    $transaction: #T33WMRM58A66VFW0TW07N1RADFCRMAMB
+]
 
 // compare the sorted list with the keys from the sorted transaction
-transaction.getKeys().isEqualTo(list);
-  true
+const keys = transaction.getKeys();
+const result = keys.isEqualTo(list);
+console.log(result);
+true
 ```
 
 In a nutshell, we created a `catalog` component that captures the attributes associated with a payment transaction. Then we extracted the keys from the catalog as a `list` component that preserves the order of the keys in the catalog. We used the list to create a `set` component which automatically orders the items in their natural (alphabetical) order. And finally we sorted the items in both the list and the catalog alphabetically and showed that the sorted list is equal to the sorted keys from the catalog.
