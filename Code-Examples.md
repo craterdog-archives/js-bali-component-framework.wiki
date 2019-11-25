@@ -4,7 +4,7 @@
 The following _nodejs_ session shows a simple example covering some of the more common components in the _Bali Component Framework™_.
 ```
 // import the framework module
-const debug = 1;
+const debug = 1;  // debug level: [0..3]
 const bali = require('bali-component-framework').api(debug);
 
 // construct a transaction component from a javascript object
