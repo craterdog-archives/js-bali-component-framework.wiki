@@ -1,7 +1,11 @@
 ![Logo](docs/images/CraterDogLogo.png)
 
+### [Version 2.2.3](https://www.npmjs.com/package/bali-component-framework/v/2.2.3)
+ * Changed font family for HTML style sheet to be Roboto to address formatting issues.
+
 ### [Version 2.2.2](https://www.npmjs.com/package/bali-component-framework/v/2.2.2)
- * Deprecated `Component.format()` and `Component.html()`, and replaced them with 'Component.toBDN()' and 'Component.toHTML()'.
+ * Deprecated `Component.format()` and `Component.html()`, and replaced them with 'Component.toBDN()'
+ and 'Component.toHTML()'.
 
 ### [Version 2.2.1](https://www.npmjs.com/package/bali-component-framework/v/2.2.1)
  * Cleaned up some formatting issues with the new HTML formatter class.
