@@ -1,5 +1,8 @@
 ![Logo](docs/images/CraterDogLogo.png)
 
+### [Version 2.2.4](https://www.npmjs.com/package/bali-component-framework/v/2.2.4)
+ * Added a missing `this` pointer to anonymous functions that attempt to reference `this.debug`.
+
 ### [Version 2.2.3](https://www.npmjs.com/package/bali-component-framework/v/2.2.3)
  * Changed font family for HTML style sheet to be Roboto to address formatting issues.
 
