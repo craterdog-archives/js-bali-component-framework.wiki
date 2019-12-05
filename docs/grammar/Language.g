@@ -227,7 +227,7 @@ fragment
 SPAN: ('0' | '-'? NUMBER) FRACTION?;
 
 fragment
-TYPE: ('a'..'z'{}|'A'..'Z') ('a'..'z'{}|'A'..'Z'|'0'..'9'|'+'|'-'|'.')*;
+TYPE: ('a'..'z'{}|'A'..'Z'|'0'..'9'|'+'|'-'|'.')+;
 
 fragment
 CONTEXT: ('!'..'=' {}| '?'..'~')*;
