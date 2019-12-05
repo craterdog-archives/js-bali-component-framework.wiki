@@ -1,5 +1,9 @@
 ![Logo](docs/images/CraterDogLogo.png)
 
+### [Version 2.3.0](https://www.npmjs.com/package/bali-component-framework/v/2.3.0)
+ * Fixed bug in language grammar definition for `name` that rejected digits following a slash.
+ * Removed `Component.format()` and `Component.html()` methods that were deprecated.
+
 ### [Version 2.2.4](https://www.npmjs.com/package/bali-component-framework/v/2.2.4)
  * Added a missing `this` pointer to anonymous functions that attempt to reference `this.debug`.
 
