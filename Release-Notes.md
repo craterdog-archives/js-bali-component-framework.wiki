@@ -1,5 +1,8 @@
 ![Logo](docs/images/CraterDogLogo.png)
 
+### [Version 2.3.1](https://www.npmjs.com/package/bali-component-framework/v/2.3.1)
+ * Changed "Powered By" logo and style sheet for HTML formatting to use the Bali Nebula™ site.
+
 ### [Version 2.3.0](https://www.npmjs.com/package/bali-component-framework/v/2.3.0)
  * Fixed bug in language grammar definition for `name` that rejected digits following a slash.
  * Removed `Component.format()` and `Component.html()` methods that were deprecated.
