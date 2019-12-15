@@ -1,6 +1,6 @@
 ![Logo](docs/images/CraterDogLogo.png)
 
-### [Version 2.3.2](https://www.npmjs.com/package/bali-component-framework/v/2.3.2)
+### [Version 2.3.3](https://www.npmjs.com/package/bali-component-framework/v/2.3.3)
  * Added a check for a configurator directory that does not end with `/` and fixes it if necessary.
 
 ### [Version 2.3.1](https://www.npmjs.com/package/bali-component-framework/v/2.3.1)
