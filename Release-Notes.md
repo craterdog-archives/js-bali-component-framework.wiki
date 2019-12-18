@@ -1,5 +1,9 @@
 ![Logo](docs/images/CraterDogLogo.png)
 
+### [Version 2.4.1](https://www.npmjs.com/package/bali-component-framework/v/2.4.1)
+ * Fixed error in the location of the static resources for the HTML formatter, the correct path is 
+`https://bali-nebula.net/repository/statics/`.
+
 ### [Version 2.4.0](https://www.npmjs.com/package/bali-component-framework/v/2.4.0)
  * Changed the location of the static resources for the HTML formatter to be in
 `https://bali-nebula.net/statics/`.
