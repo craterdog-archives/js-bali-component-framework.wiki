@@ -1,5 +1,9 @@
 ![Logo](docs/images/CraterDogLogo.png)
 
+### [Version 2.4.0](https://www.npmjs.com/package/bali-component-framework/v/2.4.0)
+ * Changed the location of the static resources for the HTML formatter to be in
+`https://bali-nebula.net/statics/`.
+
 ### [Version 2.3.3](https://www.npmjs.com/package/bali-component-framework/v/2.3.3)
  * Added a check for a configurator directory that does not end with `/` and fixes it if necessary.
 
