@@ -1,5 +1,11 @@
 ![Logo](docs/images/CraterDogLogo.png)
 
+### [Version 2.4.2](https://www.npmjs.com/package/bali-component-framework/v/2.4.2)
+ * Having the repository service serve up the static content for the HTML formatter was too slow.
+It is now served up by a seperate API Gateway instance that connects directly to the S3 bucket
+holding the content.  This required a change to the URI for the static content. It is now
+`https://bali-nebula.net/static/*`.
+
 ### [Version 2.4.1](https://www.npmjs.com/package/bali-component-framework/v/2.4.1)
  * Fixed error in the location of the static resources for the HTML formatter, the correct path is 
 `https://bali-nebula.net/repository/statics/`.
