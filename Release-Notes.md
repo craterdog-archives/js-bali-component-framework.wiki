@@ -1,5 +1,9 @@
 ![Logo](docs/images/CraterDogLogo.png)
 
+### [Version 2.4.3](https://www.npmjs.com/package/bali-component-framework/v/2.4.3)
+ * Added a meta tag to the header for the HTML formatted output that sets the character set to UTF-8.
+ * Added an explicit link reference to the favicon.
+
 ### [Version 2.4.2](https://www.npmjs.com/package/bali-component-framework/v/2.4.2)
  * Having the repository service serve up the static content for the HTML formatter was too slow.
 It is now served up by a seperate API Gateway instance that connects directly to the S3 bucket
