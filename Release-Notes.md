@@ -1,5 +1,8 @@
 ![Logo](docs/images/CraterDogLogo.png)
 
+### [Version 2.5.2](https://www.npmjs.com/package/bali-component-framework/v/2.5.2)
+ * Fixed bugs in how the `Probability` class handles booleans passed into its constructor.
+
 ### [Version 2.5.1](https://www.npmjs.com/package/bali-component-framework/v/2.5.1)
  * Fixed an error in the path for the favicon.ico file when generating HTML.
 
