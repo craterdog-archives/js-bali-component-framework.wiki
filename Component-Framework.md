@@ -36,7 +36,7 @@ Items can be added and removed from a collection. In fact, an item may be contai
 collections at the same time. The lifetime of an item is not necessarily tied to the lifetime of
 a collection that contains it. Different types of collections serve different purposes, the
 following flow chart shows some of the more common collection types.
-![Flow Chart](docs/images/FlowChart.png)
+![Flow Chart](docs/images/CollectionFlowChart.png)
 
 The need for a _bag_ which is an ordered collection where duplicate items are allowed is rare, so
 the framework does not currently support it. But it can easily be added if there is enough demand.
