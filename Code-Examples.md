@@ -102,7 +102,7 @@ sorted list: [
 ```
 Note that a custom comparison algorithm may be passed into the `sortItems(algorithm)` method to achieve a different desired ordering.
 
-### Sorting Association in a Catalog
+### Sorting Associations in a Catalog
 Similarly, the next example shows how we can **manually** sort the associations that are in our original catalog.
 ```
 catalog.sortItems();
