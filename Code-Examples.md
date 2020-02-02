@@ -1,110 +1,136 @@
 ![Logo](docs/images/CraterDogLogo.png)
 
-### A Quick Example
-The following _nodejs_ session shows a simple example covering some of the more common components in the _Bali Component Framework™_.
+### Importing the Module
+The following code shows a typical import for using the _Bali Component Framework™_.
 ```
-// import the required modules
 const debug = 1;  // debug level: [0..3]
 const bali = require('bali-component-framework').api(debug);
+```
+The `debug` level can be set to one of the following values:
+ * 0 - no logging to `console.log` or `console.error` will occur
+ * 1 - exceptions will be logged to `console.error`
+ * 2 - additional validation of arguments passed into the API will occur
+ * 3 - detailed information will be logged to `console.log`
 
-// construct a transaction component from a javascript object
-const transaction = bali.catalog({
+### An Example Catalog Component
+This code creates a _catalog_ component from a JavaScript object.
+```
+const catalog = bali.catalog({
     transaction: bali.tag(),  // generate a new unique tag
     timestamp: bali.moment(),  // now
     consumer: bali.text('Derk Norton'),
     merchant: bali.reference('https://www.starbucks.com/'),
     amount: bali.component('4.95($currency: $USD)')
 });
+console.log('catalog: ' + catalog);
+```
 
-// print it to the console as a Bali document
-console.log(transaction.toString());
-[
-    $transaction: #T33WMRM58A66VFW0TW07N1RADFCRMAMB
-    $timestamp: <2019-11-25T18:36:41.111>
+The resulting catalog is displayed using _[Bali Document Notation](Document-Notation)™_, or _BDN_ for short.
+```
+catalog: [
+    $transaction: #PJG67WY8S78AZ8LG4CCWZ0119273AV3V
+    $timestamp: <2020-02-01T16:11:01.601>
     $consumer: "Derk Norton"
     $merchant: <https://www.starbucks.com/>
     $amount: 4.95($currency: $USD)
 ]
+```
+Notice that a catalog consists of a list of _attributes_, each consisting of a _key_ and an associated _value_. In this
+example, each key is a _symbol_ which is denoted by the `$` prefix. The keys however, may be any [element type](Element-Framework).
+Also, unlike many programming languages, there is no need to separate each attribute by a comma when each
+attribute is on a different line.
 
-// create a list containing the the keys from the transaction
-const list = bali.list(transaction.getKeys());
+### An Example List Component
+This code creates a _list_ component using the keys from the previous example.
+```
+const list = bali.list(catalog.getKeys());
+console.log('list: ' + list);
+```
 
-// print the list to the console as a Bali document
-console.log(list.toString());
-[
+The resulting list is also displayed in BDN.
+```
+list: [
     $transaction
     $timestamp
     $consumer
     $merchant
     $amount
 ]
+```
+Notice that the _items_ in the list are in the same order as the keys in the catalog. Also notice that _[collections](Collection-Framework)_
+like catalogs and lists are always displayed within square brackets when formatted in _[Bali Document Notation](Document-Notation)™_.
 
-// create an ordered set from the list of keys
+### An Example Set Component
+This code creates a _set_ component using the items in the list from the previous example.
+```
 const set = bali.set(list);  // automatically ordered
+console.log('set: ' + set);
+```
 
-// print the set to the console as a Bali document
-console.log(set.toString());
-[
+The resulting set, also a type of collection.
+```
+set: [
     $amount
     $consumer
     $merchant
     $timestamp
     $transaction
 ]($type: /bali/collections/Set/v1)
+```
+Notice that the items in the set are **automatically** ordered in their _natural_ order. A set also does not allow
+any duplicate values. Since the BDN for a set looks the same as that for the list it is parameterized with the
+collection type in the parenthesis following the set itself. The value of the `$type` attribute in the parameterization
+`/bali/collections/Set/v1` is a _name_ element. Each name references a component stored in the Bali Nebula™.
+In this case the referenced component defines the first version of the collection type `Set`.
 
-// sort the items in the list
+### Sorting Items in a List
+The next code example shows how we can **manually** sort the items that are in our original list.
+```
 list.sortItems();
+console.log('sorted list: ' + list);
+```
 
-// print the sorted list to the console as a Bali document
-console.log(list.toString());
-[
+The resulting list shows the items sorted in their _natural_ order.
+```
+sorted list: [
     $amount
     $consumer
     $merchant
     $timestamp
     $transaction
 ]
+```
+Note that a custom comparison algorithm may be passed into the `sortItems(algorithm)` method to achieve a different desired ordering.
 
-// sort the associations in the transaction
-transaction.sortItems();
+### Sorting Association in a Catalog
+Similarly, the next example shows how we can **manually** sort the associations that are in our original catalog.
+```
+catalog.sortItems();
+console.log('sorted catalog: ' + catalog);
+```
+Again, a custom comparison algorithm may be passed into the sort method for a catalog.
 
-// print the sorted transaction to the console as a Bali document
-console.log(transaction.toString());
-[
+```
+sorted catalog: [
     $amount: 4.95($currency: $USD)
     $consumer: "Derk Norton"
     $merchant: <https://www.starbucks.com/>
-    $timestamp: <2019-11-25T18:36:41.111>
-    $transaction: #T33WMRM58A66VFW0TW07N1RADFCRMAMB
+    $timestamp: <2020-02-01T16:11:01.601>
+    $transaction: #PJG67WY8S78AZ8LG4CCWZ0119273AV3V
 ]
-
-// compare the sorted list with the keys from the sorted transaction
-const keys = transaction.getKeys();
-const result = keys.isEqualTo(list);
-console.log(result);
-true
+```
+### Comparing Two Components
+We can compare any two [components](Component-Framework) for equality. Two components are considered equal if their _[Bali Document Notation](Document-Notation)™_
+representations are identical. For example, we can compare the list of keys from our sorted catalog with our sorted
+list of keys that we created earlier.
+```
+const keys = catalog.getKeys();
+const areEqual = keys.isEqualTo(list);
+console.log('are equal: ' + areEqual);
 ```
 
-In a nutshell, we created a `catalog` component that captures the attributes associated with a payment transaction. Then we extracted the keys from the catalog as a `list` component that preserves the order of the keys in the catalog. We used the list to create a `set` component which automatically orders the items in their natural (alphabetical) order. And finally we sorted the items in both the list and the catalog alphabetically and showed that the sorted list is equal to the sorted keys from the catalog.
-
-A few key things to notice:
- * The _JavaScript_ `toString()` method for each component type returns the _Bali Document Notation™_ source code for that component. It is like _JSON_ on steroids and makes troubleshooting much easier.
- * The `catalog` component used to capture the transaction attributes is made up of key-value pairs (like a JavaScript Object). The keys and values may be any type of component. In the example all keys are `symbol` components. Each value in the example demonstrates a different type of elemental component.
- * The Bali Component Framework™ supports a rich set of elemental component types. Six of the more common types are shown in the example, but there are a total of fourteen elemental types:
-   * `angle`: `~pi`, `~90($degrees)`, `~1.23($radians)`
-   * `binary`: `'0110100100011110'($encoding: $base2)`, `'5J5Q9Q76HW90CH'`
-   * `duration`: `~P3M2DT15H31M`  3 months, 2 days, 15 hours and 31 minutes
-   * `moment`: `<2017-12-30T17:38:35.726>($city: "Madrid", $country: "Spain")`
-   * `name`: `/bali/types`, `/bali/types/Text/v1.2`, `/acme/results/Q3/v1`
-   * `number`: `42`, `e`, `1.23E-56`, `5i`, `(3, 4i)`, `(1 e^~pi i)`, `infinity`
-   * `pattern`: `none`, `any`, `"foo[bB]ar"?`
-   * `percent`: `25%`, `1.2%`
-   * `probability`: `false`, `.5`, `true`  includes boolean values at the extremes
-   * `reference`: `<https://google.com/>`
-   * `symbol`: `$first`, `$target`, `$type`
-   * `tag`: `#QBZZHC49`, `#D8QB12WSB2LSZW1ATD4D289KPV5ZK6A9`
-   * `text`: `"This is a text string."`
-   * `version`: `v1`, `v4.3.2`
- * In addition to the three collection types shown in the example (`catalog`, `list`, and `set`), there is also support for `stack` and `queue` collection types.
- * Any two components can be compared to see if they are equal to each other. In fact, they can be compared for their natural order as well, which is how the `set` component orders its items and how the `sortItems()` method compares items within a collection.
-
+They should be equal.
+```
+are equal: true
+```
+And they are.
