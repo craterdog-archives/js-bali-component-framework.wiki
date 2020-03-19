@@ -1,4 +1,4 @@
-![Logo](docs/images/CraterDogLogo.png)
+<img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
 ### Composite Framework
 Composite components consist of one or more subcomponents that define attributes of its state.

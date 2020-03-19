@@ -1,4 +1,4 @@
-![Logo](docs/images/CraterDogLogo.png)
+<img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
 ### Importing the Module
 The following code shows a typical import for using the _Bali Component Framework™_.

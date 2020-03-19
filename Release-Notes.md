@@ -1,4 +1,4 @@
-![Logo](docs/images/CraterDogLogo.png)
+<img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
 ### [Version 2.5.2](https://www.npmjs.com/package/bali-component-framework/v/2.5.2)
  * Fixed bugs in how the `Probability` class handles booleans passed into its constructor.

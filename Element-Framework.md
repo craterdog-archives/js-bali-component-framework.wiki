@@ -1,4 +1,4 @@
-![Logo](docs/images/CraterDogLogo.png)
+<img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
 ### Element Framework
 Elements are primitive components that cannot be broken down into subcomponents. Each element has

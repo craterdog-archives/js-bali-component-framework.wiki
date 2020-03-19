@@ -1,4 +1,4 @@
-![Logo](docs/images/CraterDogLogo.png)
+<img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
 ### [Version 1.15.0](https://www.npmjs.com/package/bali-component-framework/v/1.15.0)
  * Added parameter validation to most methods.

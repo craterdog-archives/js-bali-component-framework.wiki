@@ -1,4 +1,4 @@
-![Logo](docs/images/CraterDogLogo.png)
+<img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
 ### Bali Document Notation™
 The follow sections define the formal language specification for the _Bali Document Notation™_.

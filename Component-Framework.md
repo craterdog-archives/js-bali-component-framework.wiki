@@ -1,4 +1,4 @@
-![Logo](docs/images/CraterDogLogo.png)
+<img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
 ### Component Framework
 The following UML class diagram shows a high-level view of the abstract component types (yellow)
