@@ -1,5 +1,8 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.5.3](https://www.npmjs.com/package/bali-component-framework/v/2.5.3)
+ * Updated the generated HTML header to use the latest `bali-nebula.net` images and icons.
+
 ### [Version 2.5.2](https://www.npmjs.com/package/bali-component-framework/v/2.5.2)
  * Fixed bugs in how the `Probability` class handles booleans passed into its constructor.
 
