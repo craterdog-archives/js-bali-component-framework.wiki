@@ -1,5 +1,8 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.6.0](https://www.npmjs.com/package/bali-component-framework/v/2.6.0)
+ * Refactored the `Iterator` class into an abstract class that is now inherited by all iterator classes.
+
 ### [Version 2.5.3](https://www.npmjs.com/package/bali-component-framework/v/2.5.3)
  * Updated the generated HTML header to use the latest `bali-nebula.net` images and icons.
 
