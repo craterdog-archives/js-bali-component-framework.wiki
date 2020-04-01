@@ -1,5 +1,12 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.7.0](https://www.npmjs.com/package/bali-component-framework/v/2.7.0)
+ * Fixed a bug in the `index.type(component)` function.
+ * Added some missing interfaces.
+ * Added some missing arguments to the `index.tree()` function.
+ * Moved the `addItem(item)` and `addItems(items)` methods to the `bali.Collection` class.
+ * Fixed an erroneous comment in the bali `Catalog.extraction()` method.
+
 ### [Version 2.6.0](https://www.npmjs.com/package/bali-component-framework/v/2.6.0)
  * Refactored the `Iterator` class into an abstract class that is now inherited by all iterator classes.
 
