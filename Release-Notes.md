@@ -1,5 +1,12 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.8.0](https://www.npmjs.com/package/bali-component-framework/v/2.8.0)
+ * Added the missing `new` keyword to `Generator` and `Sorter` constructor calls within some functions.
+ * Changed the `Version.nextVersion()` and `Version.validNextVersion()` methods into class functions.
+ * Fixed a bug in the `Calculator` class where zero significant digits was getting calculated.
+ * Fixed bugs in the `Collection.addItem()` method and added a `Range.addItem()` implement that throws
+   a more specific exception when it is called.
+
 ### [Version 2.7.0](https://www.npmjs.com/package/bali-component-framework/v/2.7.0)
  * Fixed a bug in the `index.type(component)` function.
  * Added some missing interfaces.
