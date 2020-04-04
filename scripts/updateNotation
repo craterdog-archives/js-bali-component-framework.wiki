@@ -1,6 +1,6 @@
 #!/bin/bash
 
-printf "![Logo](docs/images/CraterDogLogo.png)" > Document-Notation.md
+printf "<img src=\"https://craterdog.com/images/CraterDogLogo.png\" width=\"50%%\">" > Document-Notation.md
 
 printf "\n\n### Bali Document Notation™" >> Document-Notation.md
 printf "\nThe follow sections define the formal language specification for the _Bali Document Notation™_." >> Document-Notation.md
