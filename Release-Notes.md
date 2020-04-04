@@ -1,5 +1,9 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.9.0](https://www.npmjs.com/package/bali-component-framework/v/2.9.0)
+ * Added a second `<-` operator to the `messageExpression` rule grammar for _asynchronous_ message passing
+   to complement the existing `.` operator for synchronous message passing.
+
 ### [Version 2.8.0](https://www.npmjs.com/package/bali-component-framework/v/2.8.0)
  * Added the missing `new` keyword to `Generator` and `Sorter` constructor calls within some functions.
  * Changed the `Version.nextVersion()` and `Version.validNextVersion()` methods into class functions.
