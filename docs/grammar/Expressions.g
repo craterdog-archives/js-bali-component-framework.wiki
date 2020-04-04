@@ -7,7 +7,7 @@ expression:                                                        // Precedence
     function arguments |
     '(' expression ')' |
     '@' expression |
-    expression '.' message arguments |
+    expression ('.' | '<-'{}) message arguments |
     expression indices |
     expression '&' expression |
     expression '!' |
