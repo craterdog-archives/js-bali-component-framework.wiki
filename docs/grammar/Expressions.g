@@ -15,9 +15,9 @@ expression:                                                        // Precedence
     ('-' | '*'{}) expression |
     expression ('*' | '/' | '//' | '+' | '-'{}) expression |
     '|' expression '|' |
-    expression ('<' | '=' | '>' | 'is' | 'matches'{}) expression |
-    'not' expression |
-    expression ('and' | 'sans' | 'xor' | 'or'{}) expression |
+    expression ('<' | '=' | '>' | 'IS' | 'MATCHES'{}) expression |
+    'NOT' expression |
+    expression ('AND' | 'SANS' | 'XOR' | 'OR'{}) expression |
     expression '?' expression
 ;
 
