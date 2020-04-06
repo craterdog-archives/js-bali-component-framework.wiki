@@ -1,5 +1,11 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.10.0](https://www.npmjs.com/package/bali-component-framework/v/2.10.0)
+ * Changed all text based expression operators to all uppercase to avoid name collisions with their
+   intrinsic function counterparts. The new operators are `IS`, `MATCHES`, `NOT`, `AND`, `SANS`, `OR`, and `XOR`.
+ * Renamed the `queue <message>` statement to `post <message>` to avoid a naming collision between the `queue`
+   keyword and the `queue()` intrinsic function name.  The symantics remain the same.
+
 ### [Version 2.9.0](https://www.npmjs.com/package/bali-component-framework/v/2.9.0)
  * Added a second `<-` operator to the `messageExpression` rule grammar for _asynchronous_ message passing
    to complement the existing `.` operator for synchronous message passing.
