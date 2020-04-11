@@ -14,16 +14,16 @@
 ### [Version 1.14.0](https://www.npmjs.com/package/bali-component-framework/v/1.14.0)
  * Added methods to components that determine their meta types and the interfaces they support.
  * Removed the `bali.types` module to simplify the access to component type information.
- * Turned the `bali.Exception` class into a true `bali.Composite` component so that it can be used as both a JavaScript `Error` and a Bali Nebula™ component.
+ * Turned the `bali.Exception` class into a true `bali.Structure` component so that it can be used as both a JavaScript `Error` and a Bali Nebula™ component.
 
 ### [Version 1.13.1](https://www.npmjs.com/package/bali-component-framework/v/1.13.1)
  * Updated the top level `visitor` export to point to the correct subdirectory.
 
 ### [Version 1.13.0](https://www.npmjs.com/package/bali-component-framework/v/1.13.0)
  * Added a new finite state automata (FSA) `utilities.Automaton` class that can be used to enforce state machines.
- * Moved `utilities.Visitor` to `abstractions.Visitor` and `utilities.Exception` to `composites.Exception` to better match their purposes.
+ * Moved `utilities.Visitor` to `abstractions.Visitor` and `utilities.Exception` to `structures.Exception` to better match their purposes.
  * Added missing `tree()` and `source()` functions to top level index.js file.
- * Eliminated another possible circular dependency between the top level `convert()` function and the `composites.Exception` class.
+ * Eliminated another possible circular dependency between the top level `convert()` function and the `structures.Exception` class.
 
 ### [Version 1.12.3](https://www.npmjs.com/package/bali-component-framework/v/1.12.3)
  * Fixed bug in top level `index.js` file for validating the type of the `cause` parameter in the `bali.exception()` implementation.
@@ -126,11 +126,11 @@
 
 ### [Version 1.8.1](https://www.npmjs.com/package/bali-component-framework/v/1.8.1)
  * Refactored `index.js` files to make sure all modules are loaded in the same order no matter what.
- * Changed `Composite.asComponent()` to `utilities.converter.asElement()` to eliminate the circular dependencies that it caused.
+ * Changed `Structure.asComponent()` to `utilities.converter.asElement()` to eliminate the circular dependencies that it caused.
 
 ### [Version 1.7.4](https://www.npmjs.com/package/bali-component-framework/v/1.7.4)
  * Simplified how parameters are accessed from parameter lists.
- * Removed `value instanceof bali.Component` check from `bali.Composite.asComponent()` method once and for all since it can't made to behave with the circular dependency between `bali.Composite` and the Bali elements classes.  This circular dependency cannot be avoided and provides a much nicer interface between Bali and JS.
+ * Removed `value instanceof bali.Component` check from `bali.Structure.asComponent()` method once and for all since it can't made to behave with the circular dependency between `bali.Structure` and the Bali elements classes.  This circular dependency cannot be avoided and provides a much nicer interface between Bali and JS.
  * Revisited all `require()` statements in the modules and index.js files to make sure they always require the modules in the same order to help minimize the effects of the circular dependency.
 
 ### [Version 1.6.1](https://www.npmjs.com/package/bali-component-framework/v/1.6.1)

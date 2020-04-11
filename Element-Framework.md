@@ -73,7 +73,7 @@ and numerical operations. Some example complex numbers:
 
 ##### Regular Expression Pattern
 A pattern element captures a [_regular expression_](https://en.wikipedia.org/wiki/Regular_expression)
-string pattern or a composite component template pattern that can be used to match other components.
+string pattern or a structure component template pattern that can be used to match other components.
 Some example patterns:
  * `none` matches nothing
  * `any` matches anything
