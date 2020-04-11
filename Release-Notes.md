@@ -1,5 +1,10 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.11.0](https://www.npmjs.com/package/bali-component-framework/v/2.11.0)
+ * Renamed the `Composite` class to `Structure` and the `abstractions` directory to `types`.
+ * Added a default implementation to `Collection.getItem(index)` which uses the iterator to go directly
+   to the requested index.
+
 ### [Version 2.10.0](https://www.npmjs.com/package/bali-component-framework/v/2.10.0)
  * Changed all text based expression operators to all uppercase to avoid name collisions with their
    intrinsic function counterparts. The new operators are `IS`, `MATCHES`, `NOT`, `AND`, `SANS`, `OR`, and `XOR`.
