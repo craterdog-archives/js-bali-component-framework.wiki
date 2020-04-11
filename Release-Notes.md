@@ -1,5 +1,10 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.11.1](https://www.npmjs.com/package/bali-component-framework/v/2.11.1)
+ * Added a `Composite` interface that supports `getSubcomponent(index)` and `setSubcomponent(index, subcomponent)`
+   methods.  The `Structure`, `List` and `Catalog` classes support this interface.  This interface is only
+   useful for the compiler and virtual machine.
+
 ### [Version 2.11.0](https://www.npmjs.com/package/bali-component-framework/v/2.11.0)
  * Renamed the `Composite` class to `Structure` and the `abstractions` directory to `types`.
  * Added a default implementation to `Collection.getItem(index)` which uses the iterator to go directly
