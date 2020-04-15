@@ -1,5 +1,8 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.12.3](https://www.npmjs.com/package/bali-component-framework/v/2.12.3)
+ * Fixed a small bug in the `Decoder` constructor where an undefined `indentation` was not handled correctly.
+
 ### [Version 2.12.2](https://www.npmjs.com/package/bali-component-framework/v/2.12.2)
  * Fixed a bug in `List.removeItems(range)` where the items were being removed in order which changes the
    indexing. They must be removed last to first in the range.
