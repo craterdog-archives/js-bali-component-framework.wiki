@@ -1,5 +1,9 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.12.1](https://www.npmjs.com/package/bali-component-framework/v/2.12.1)
+ * Fixed some bugs in the `getSubcomponent()` and the `setSubcomponent()` methods. The index that was passed
+   in is an element and must be converted to a number for some types of collections.
+
 ### [Version 2.12.0](https://www.npmjs.com/package/bali-component-framework/v/2.12.0)
  * Redesigned the `Range` class and made it an `Element` instead of a `Collection` to address the many issues
    that arose from the previous design.
