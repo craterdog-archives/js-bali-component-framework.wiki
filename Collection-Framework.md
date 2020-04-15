@@ -30,12 +30,6 @@ A queue maintains a sequence of items that are added to and removed from the que
 first out" (aka [FIFO](https://en.wikipedia.org/wiki/Queue_(abstract_data_type))) semantics. It
 behaves like a line of people waiting to be served.  The first person in line is served first.
 
-##### Range
-A range is a collection that is derived from the items in another collection. The range specifies
-the first and last items from the collection to be included in the range. The collection may be
-an explicit collection of items or an implicit collection like the integers (e.g. `2..5`) or
-alphabetic characters (e.g. `k..t`).
-
 ##### Set
 A set maintains an ordered sequence of items that are automatically placed in their
 [natural order](https://en.wikipedia.org/wiki/Natural_sort_order) by the set. A set does not allow
@@ -46,11 +40,6 @@ A stack maintains a sequence of items that are added to and removed from the sta
 first out" (aka [LIFO](https://en.wikipedia.org/wiki/Stack_(abstract_data_type))) semantics. It
 behaves like a dish stack in a cafeteria where all dishes are added and removed from the top of
 the stack.
-
-##### Tree
-A tree maintains a sequence of subtrees where each subtree may be an arbitrary type. Trees are
-used extensively in the Bali Component Framework™ to model the procedural aspects of the Bali
-Document Notation™.
 
 ### Structure Classes
 
