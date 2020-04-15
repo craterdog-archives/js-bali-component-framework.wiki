@@ -1,5 +1,10 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.12.0](https://www.npmjs.com/package/bali-component-framework/v/2.12.0)
+ * Redesigned the `Range` class and made it an `Element` instead of a `Collection` to address the many issues
+   that arose from the previous design.
+ * Moved the `removeAll()` method to `Collection` class since is now implemented by all collections.
+
 ### [Version 2.11.1](https://www.npmjs.com/package/bali-component-framework/v/2.11.1)
  * Added a `Composite` interface that supports `getSubcomponent(index)` and `setSubcomponent(index, subcomponent)`
    methods.  The `Structure`, `List` and `Catalog` classes support this interface.  This interface is only
