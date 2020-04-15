@@ -1,5 +1,9 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.12.2](https://www.npmjs.com/package/bali-component-framework/v/2.12.2)
+ * Fixed a bug in `List.removeItems(range)` where the items were being removed in order which changes the
+   indexing. They must be removed last to first in the range.
+
 ### [Version 2.12.1](https://www.npmjs.com/package/bali-component-framework/v/2.12.1)
  * Fixed some bugs in the `getSubcomponent()` and the `setSubcomponent()` methods. The index that was passed
    in is an element and must be converted to a number for some types of collections.
