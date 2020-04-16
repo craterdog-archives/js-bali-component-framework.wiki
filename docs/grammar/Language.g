@@ -4,15 +4,13 @@ document: EOL* component EOL* EOF;
 
 component: value parameters?;
 
-value: element | collection | procedure;
+value: element | sequence | procedure;
 
-collection: '[' sequence ']';
+sequence: '[' collection ']';
 
-sequence: range | list | catalog;
+collection: list | catalog;
 
 parameters: '(' catalog ')';
-
-range: expression '..' expression;
 
 list:
     expression (',' expression)* |
@@ -26,7 +24,7 @@ catalog:
     ':' /* empty catalog */
 ;
 
-association: component ':' expression;
+association: element ':' component;
 
 procedure: '{' statements '}';
 
@@ -121,6 +119,7 @@ element:
     pattern |
     percent |
     probability |
+    range |
     reference |
     symbol |
     tag |
@@ -153,6 +152,8 @@ number:
 percent: PERCENT;
 
 probability: 'false' | FRACTION {}| 'true';
+
+range: ('0' | REAL{})? '..' ('0' | REAL{})?;
 
 reference: RESOURCE;
 
@@ -224,7 +225,10 @@ fragment
 FLOAT: '-'? (NUMBER FRACTION? | '0' FRACTION) ('E' '-'? NUMBER)?;
 
 fragment
-SPAN: ('0' | '-'? NUMBER) FRACTION?;
+INTEGER: '0' | '-'? NUMBER;
+
+fragment
+SPAN: INTEGER FRACTION?;
 
 fragment
 TYPE: ('a'..'z'{}|'A'..'Z'|'0'..'9'|'+'|'-'|'.')+;
@@ -233,7 +237,7 @@ fragment
 CONTEXT: ('!'..'=' {}| '?'..'~')*;
 
 fragment
-YEARS: '0' | '-'? NUMBER;
+YEARS: INTEGER;
 
 fragment
 MONTHS: (('0' '0'..'9') | ('1' '0'..'2'));
