@@ -14,16 +14,16 @@ Abstract type names are _italicized_ whereas concrete type names are not.
 
 ### Structure Classes
 
-##### Association
+#### Association
 An association maintains a binding between a key component and a value component. It is used by
 the catalog collection as its item type.
 
-##### Procedure
+#### Procedure
 A procedure captures the procedural aspects of the Bali Document Notation™ in a tree structure
 containing a sequence of statements that may be compiled and executed on the Bali Nebula™
 virtual machine.
 
-##### Exception
+#### Exception
 An exception captures the attributes associated with a run-time exception in a way that it may
 be treated as a catalog component. By turning on a debug level greater than `0` all exceptions
 will be printed out to the error console.
