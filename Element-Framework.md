@@ -6,7 +6,7 @@ an immutable value. And although the value of an element cannot be changed, many
 functions that operate on one or more elements to produce a new element.
 
 The following UML class diagram shows a high-level view of the elemental component types (red).
-![Element Framework](docs/images/ElementFramework.png)
+![Element Framework](docs/images/ElementFramework.jpg)
 
 Abstract type names are _italicized_ whereas concrete type names are not.
 

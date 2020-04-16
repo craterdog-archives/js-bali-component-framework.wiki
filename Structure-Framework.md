@@ -8,7 +8,7 @@ is destroyed, all of its attributes are destroyed as well.
 
 The following UML class diagram shows a high-level view of the structure component types (gray)
 and the utility classes (green), and structure classes (blue) with which they interact.
-![Structure Framework](docs/images/Structure.png)
+![Structure Framework](docs/images/StructureFramework.jpg)
 
 Abstract type names are _italicized_ whereas concrete type names are not.
 

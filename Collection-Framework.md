@@ -8,7 +8,7 @@ a collection that contains it.
 
 The following UML class diagram shows a high-level view of the collection component types (gray)
 and the utility classes (green), and structure classes (blue) with which they interact.
-![Collection Framework](docs/images/CollectionFramework.png)
+![Collection Framework](docs/images/CollectionFramework.jpg)
 
 Abstract type names are _italicized_ whereas concrete type names are not.
 
