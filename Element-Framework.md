@@ -101,7 +101,7 @@ Notice that probabilities do not include the leading zero in front of the decima
 A range element represents a range of real numbers with an optional delta value for the distance
 between each number in the range. The specified endpoints are included in the range. Some example
 number ranges:
- * `-1..1` includes [-1, 0, 1]
+ * `-1..1` includes -1, 0, and 1
  * `0..τ($delta: 0.7853981633)` angles in π/4 increments where τ = 2π
  * `1..` all positive integers
  * `..-1` all negative integers
