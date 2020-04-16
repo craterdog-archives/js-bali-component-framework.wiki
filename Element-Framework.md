@@ -104,7 +104,7 @@ number ranges:
  * `-1..1` includes [-1, 0, 1]
  * `0..τ($delta: 0.7853981633)` angles in π/4 increments where τ = 2π
  * `1..` all positive integers
- * `..-1` all negaive integers
+ * `..-1` all negative integers
  * `..` all integers
 
 Notice that even the endpoints are optional and default to an infinite positive or negative value.
