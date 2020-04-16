@@ -26,11 +26,9 @@ value: element | sequence | procedure;
 
 sequence: '[' collection ']';
 
-collection: range | list | catalog;
+collection: list | catalog;
 
 parameters: '(' catalog ')';
-
-range: element '..' element;
 
 list:
     component (',' component)* |
@@ -69,6 +67,7 @@ element:
     pattern |
     percent |
     probability |
+    range |
     reference |
     reserved |
     symbol |
@@ -82,8 +81,6 @@ angle: ANGLE;
 binary: BINARY;
 
 duration: DURATION;
-
-pattern: 'none' | REGEX | 'any';
 
 moment: MOMENT;
 
@@ -99,9 +96,13 @@ number:
     '(' REAL (',' IMAGINARY | 'e^' ANGLE 'i') ')'
 ;
 
+pattern: 'none' | REGEX | 'any';
+
 percent: PERCENT;
 
 probability: 'false' | FRACTION | 'true';
+
+range: ('0' | REAL)? '..' ('0' | REAL)?;
 
 reference: RESOURCE;
 
@@ -292,7 +293,10 @@ fragment
 FLOAT: '-'? (NUMBER FRACTION? | '0' FRACTION) ('E' '-'? NUMBER)?;
 
 fragment
-SPAN: ('0' | '-'? NUMBER) FRACTION?;
+INTEGER: '0' | '-'? NUMBER;
+
+fragment
+SPAN: INTEGER FRACTION?;
 
 fragment
 TYPE: ('a'..'z'|'A'..'Z'|'0'..'9'|'+'|'-'|'.')+;
@@ -301,7 +305,7 @@ fragment
 CONTEXT: ('!'..'=' | '?'..'~')*;
 
 fragment
-YEARS: '0' | '-'? NUMBER;
+YEARS: INTEGER;
 
 fragment
 MONTHS: (('0' '0'..'9') | ('1' '0'..'2'));
