@@ -3,7 +3,7 @@
 ### Importing the Module
 The following code shows a typical import for using the _Bali Component Framework™_.
 ```
-const debug = 1;  // debug level: [0..3]
+const debug = 1;  // debug level: 0..3
 const bali = require('bali-component-framework').api(debug);
 ```
 The `debug` level can be set to one of the following values:
