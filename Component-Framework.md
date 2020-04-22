@@ -30,6 +30,11 @@ Unlike elements, the state of a structure component may be modified. In general,
 that is part of a structure component belongs to that component exclusively. When the component
 is destroyed, all of its attributes are destroyed as well.
 
+#### Sequence
+Some elements, even though they behave as primitive components, are sequential in nature. They
+consist of subparts that may be iterated over. A sequence element is still immutable though,
+unlike collection components whose subcomponents may be added, modified and removed.
+
 #### Collection
 And finally, collection components contain zero or more items, each of which is also a component.
 Items can be added and removed from a collection. In fact, an item may be contained in multiple
