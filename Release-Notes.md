@@ -1,5 +1,8 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.14.0](https://www.npmjs.com/package/bali-component-framework/v/2.14.0)
+ * Added the `Symbol` and `Reserved` elements as additional subclasses of the abstract `Sequence` class.
+
 ### [Version 2.13.0](https://www.npmjs.com/package/bali-component-framework/v/2.13.0)
  * Added an abstract `Sequence` class that the `Binary`, `Name`, `Range`, `Text`, and `Version` element
    classes inherit from. This adds the `getItem(index)` and `getItems(range)` methods to those classes.
