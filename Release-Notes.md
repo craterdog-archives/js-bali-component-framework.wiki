@@ -1,5 +1,9 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.13.0](https://www.npmjs.com/package/bali-component-framework/v/2.13.0)
+ * Added an abstract `Sequence` class that the `Binary`, `Name`, `Range`, `Text`, and `Version` element
+   classes inherit from. This adds the `getItem(index)` and `getItems(range)` methods to those classes.
+
 ### [Version 2.12.3](https://www.npmjs.com/package/bali-component-framework/v/2.12.3)
  * Fixed a small bug in the `Decoder` constructor where an undefined `indentation` was not handled correctly.
 
