@@ -69,7 +69,6 @@ element:
     probability |
     range |
     reference |
-    reserved |
     symbol |
     tag |
     text |
@@ -105,8 +104,6 @@ probability: 'false' | FRACTION | 'true';
 range: ('0' | REAL)? '..' ('0' | REAL)?;
 
 reference: RESOURCE;
-
-reserved: RESERVED;
 
 symbol: SYMBOL;
 
@@ -250,8 +247,6 @@ NAME: ('/' TYPE)+;
 
 PERCENT: ('0' | REAL) '%';
 
-RESERVED: '$$' IDENTIFIER ('-' NUMBER)?;
-
 RESOURCE: '<' TYPE ':' CONTEXT '>';
 
 // NOTE: We cannot define negative constants here because the scanner would scan
@@ -261,7 +256,7 @@ REAL: FLOAT | 'e' | 'pi' | 'π' | 'phi' | 'φ' | 'tau' | 'τ';
 
 REGEX: TEXT '?';
 
-SYMBOL: '$' IDENTIFIER;
+SYMBOL: '$' IDENTIFIER ('-' NUMBER)?;
 
 TAG: '#' BASE32*;
 
