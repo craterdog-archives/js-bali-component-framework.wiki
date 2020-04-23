@@ -1,5 +1,8 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.15.0](https://www.npmjs.com/package/bali-component-framework/v/2.15.0)
+ * Removed the `Reserved` element class since it is not really needed anymore.
+
 ### [Version 2.14.0](https://www.npmjs.com/package/bali-component-framework/v/2.14.0)
  * Added the `Symbol` and `Reserved` elements as additional subclasses of the abstract `Sequence` class.
 
