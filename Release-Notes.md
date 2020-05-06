@@ -1,5 +1,8 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.17.1](https://www.npmjs.com/package/bali-component-framework/v/2.17.1)
+ * Fixed a bug in how keys are created when converting an object into a catalog.
+
 ### [Version 2.17.0](https://www.npmjs.com/package/bali-component-framework/v/2.17.0)
  * Added methods to the `Duration` class to retrieve parts of the duration.
 
