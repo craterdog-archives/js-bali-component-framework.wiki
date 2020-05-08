@@ -1,5 +1,14 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.18.0](https://www.npmjs.com/package/bali-component-framework/v/2.18.0)
+ * Fixed an HTML formatting bug for `Range` parameters.
+ * Found an elegant way to allow a component's parameters to be stored as a `Catalog` instead of a
+   JavaScript `Object` without introducing circular dependencies.
+ * Simplified the language grammar for handle clauses.
+ * Added a `toLiteral()` method to the `Element` and `Procedure` classes for use by the VM.
+ * Converted the `Complex`, `Duration`, `Moment` and `Range` constructors to take a value type that
+   is the same as what is returned from getValue(). This makes duplicating elements more consistent.
+
 ### [Version 2.17.1](https://www.npmjs.com/package/bali-component-framework/v/2.17.1)
  * Fixed a bug in how keys are created when converting an object into a catalog.
 
