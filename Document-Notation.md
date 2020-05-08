@@ -118,7 +118,7 @@ version: VERSION;
 This section defines the rules that are used to define _statements_. For a graphical view of these rules click [here](docs/images/StatementSyntaxDiagrams.jpg).
 
 ```
-statement: mainClause handleClause*;
+statement: mainClause handleClause?;
 
 mainClause:
     evaluateClause |
@@ -139,7 +139,7 @@ mainClause:
     throwClause
 ;
 
-handleClause: 'handle' symbol 'matching' expression 'with' block;
+handleClause: 'handle' symbol ('matching' expression 'with' block)+;
 
 block: '{' statements '}';
 
