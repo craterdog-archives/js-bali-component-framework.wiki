@@ -1,5 +1,12 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.18.1](https://www.npmjs.com/package/bali-component-framework/v/2.18.1)
+ * Added many more unit test cases for the `Comparator` class.
+ * Made the natural algorithm defined in the `Comparator` class more general and accurate.
+ * Fixed several bugs in the `Range` and `Comparator` classes when dealing with zero values that were
+   being treated as `undefined`.
+ * Added the missing `Exception` import in the `Range` class.
+
 ### [Version 2.18.0](https://www.npmjs.com/package/bali-component-framework/v/2.18.0)
  * Fixed an HTML formatting bug for `Range` parameters.
  * Found an elegant way to allow a component's parameters to be stored as a `Catalog` instead of a
