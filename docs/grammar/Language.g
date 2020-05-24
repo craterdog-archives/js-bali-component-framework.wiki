@@ -45,6 +45,7 @@ mainClause:
     publishClause |
     postClause |
     waitClause |
+    acknowledgeClause |
     ifClause |
     selectClause |
     withClause |
@@ -61,7 +62,7 @@ block: '{' statements '}';
 
 evaluateClause: (recipient ':=')? expression;
 
-checkoutClause: 'checkout' recipient 'from' expression;
+checkoutClause: 'checkout' recipient ('at' 'level' expression)? 'from' expression;
 
 saveClause: 'save' expression 'to' expression;
 
@@ -71,7 +72,7 @@ commitClause: 'commit' expression 'to' expression;
 
 publishClause: 'publish' expression;
 
-postClause: 'post' expression 'on' expression;
+postClause: 'post' expression 'to' expression;
 
 waitClause: 'wait' 'for' recipient 'from' expression;
 
@@ -80,6 +81,8 @@ ifClause: 'if' expression 'then' block ('else' 'if' expression 'then' block)* ('
 selectClause: 'select' expression 'from' (expression 'do' block)+ ('else' block)?;
 
 withClause: 'with' ('each' symbol 'in')? expression 'do' block;
+
+acknowledgeClause: 'acknowledge' expression 'from' expression;
 
 whileClause: 'while' expression 'do' block;
 
