@@ -1,5 +1,11 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.19.0](https://www.npmjs.com/package/bali-component-framework/v/2.19.0)
+ * Changed the `Exception.toString()` method to include the native stack trace when there is a javascript
+   exception as the cause.
+ * Updated the document repository related language statement grammar to reflect the latest changes to the
+   repository API and the VM.
+
 ### [Version 2.18.1](https://www.npmjs.com/package/bali-component-framework/v/2.18.1)
  * Added many more unit test cases for the `Comparator` class.
  * Made the natural algorithm defined in the `Comparator` class more general and accurate.
