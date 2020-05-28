@@ -1,25 +1,25 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
-### Composite Framework
-Composite components consist of one or more subcomponents that define attributes of its state.
-Unlike elements, the state of a composite component may be modified. In general, an attribute
-that is part of a composite component belongs to that component exclusively. When the component
+### Structure Framework
+Structure components consist of one or more subcomponents that define attributes of its state.
+Unlike elements, the state of a structure component may be modified. In general, an attribute
+that is part of a structure component belongs to that component exclusively. When the component
 is destroyed, all of its attributes are destroyed as well.
 
-The following UML class diagram shows a high-level view of the composite component types (gray)
-and the utility classes (green), and composite classes (blue) with which they interact.
-![Composite Framework](docs/images/CompositeFramework.jpg)
+The following UML class diagram shows a high-level view of the structure component types (gray)
+and the utility classes (green), and structure classes (blue) with which they interact.
+![Structure Framework](docs/images/StructureFramework.jpg)
 
 Abstract type names are _italicized_ whereas concrete type names are not.
 
-### Composite Classes
+### Structure Classes
 
 #### Association
 An association maintains a binding between a key component and a value component. It is used by
 the catalog collection as its item type.
 
 #### Procedure
-A procedure captures the procedural aspects of the Bali Document Notation™ in a tree composite
+A procedure captures the procedural aspects of the Bali Document Notation™ in a tree structure
 containing a sequence of statements that may be compiled and executed on the Bali Nebula™
 virtual machine.
 

@@ -1,7 +1,7 @@
  * [Project Overview](Home)
  * [Component Framework](Component-Framework)
  * [Element Framework](Element-Framework)
- * [Composite Framework](Composite-Framework)
+ * [Structure Framework](Structure-Framework)
  * [Collection Framework](Collection-Framework)
  * [Document Notation](Document-Notation)
  * [Code Examples](Code-Examples)
