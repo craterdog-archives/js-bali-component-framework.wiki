@@ -1,5 +1,9 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.20.0](https://www.npmjs.com/package/bali-component-framework/v/2.19.0)
+ * Added back in the `Structure` abstract class for the `Association`, `Procedure`, and `Exception`
+   classes to inherit from.
+
 ### [Version 2.19.0](https://www.npmjs.com/package/bali-component-framework/v/2.19.0)
  * Changed the `Exception.toString()` method to include the native stack trace when there is a javascript
    exception as the cause.
