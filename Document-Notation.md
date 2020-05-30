@@ -128,7 +128,7 @@ mainClause:
     commitClause |
     publishClause |
     postClause |
-    receiveClause |
+    retrieveClause |
     rejectClause |
     acceptClause |
     ifClause |
@@ -150,8 +150,8 @@ evaluateClause: (recipient ':=')? expression;
 // checkout level 2 of $draft from /acme/reports/Q3/v1.3.6
 checkoutClause: 'checkout' ('level' expression 'of')? recipient 'from' expression;
 
-// save draft
-saveClause: 'save' expression;
+// save draft as $citation
+saveClause: 'save' expression ('as' recipient)?;
 
 // discard draft
 discardClause: 'discard' expression;
@@ -165,8 +165,8 @@ publishClause: 'publish' expression;
 // post message to /acme/blogs/v3.2
 postClause: 'post' expression 'to' expression;
 
-// receive $message from /acme/blogs/v3.2
-receiveClause: 'receive' recipient 'from' expression;
+// retrieve $message from /acme/blogs/v3.2
+retrieveClause: 'retrieve' recipient 'from' expression;
 
 // reject message
 rejectClause: 'reject' expression;

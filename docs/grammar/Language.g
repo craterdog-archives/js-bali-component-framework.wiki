@@ -44,7 +44,7 @@ mainClause:
     commitClause |
     publishClause |
     postClause |
-    receiveClause |
+    retrieveClause |
     rejectClause |
     acceptClause |
     ifClause |
@@ -65,7 +65,7 @@ evaluateClause: (recipient ':=')? expression;
 
 checkoutClause: 'checkout' ('level' expression 'of')? recipient 'from' expression;
 
-saveClause: 'save' expression;
+saveClause: 'save' expression ('as' recipient)?;
 
 discardClause: 'discard' expression;
 
@@ -75,7 +75,7 @@ publishClause: 'publish' expression;
 
 postClause: 'post' expression 'to' expression;
 
-receiveClause: 'receive' recipient 'from' expression;
+retrieveClause: 'retrieve' recipient 'from' expression;
 
 ifClause: 'if' expression 'then' block ('else' 'if' expression 'then' block)* ('else' block)?;
 

@@ -1,5 +1,9 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.22.0](https://www.npmjs.com/package/bali-component-framework/v/2.22.0)
+ * Renamed the `'receive' message` statement to `'retrieve' message` to be consistent with the other
+   repository retrieval methods.
+
 ### [Version 2.21.0](https://www.npmjs.com/package/bali-component-framework/v/2.21.0)
  * Added an optional `('as' recipient)?` part to the `'save' expression` grammar rule. The resulting
    draft citation will be stored in the recipient.
