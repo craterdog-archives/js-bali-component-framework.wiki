@@ -1,5 +1,8 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.22.1](https://www.npmjs.com/package/bali-component-framework/v/2.22.1)
+ * Fixed a bug in `Catalog` where a `$type` parameter was not being integrated into the ancestry.
+
 ### [Version 2.22.0](https://www.npmjs.com/package/bali-component-framework/v/2.22.0)
  * Renamed the `'receive' message` statement to `'retrieve' message` to be consistent with the other
    repository retrieval methods.
