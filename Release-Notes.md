@@ -1,5 +1,8 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.22.2](https://www.npmjs.com/package/bali-component-framework/v/2.22.2)
+ * Fixed bug in how `Catalog` constructor handles a type parameter.
+
 ### [Version 2.22.1](https://www.npmjs.com/package/bali-component-framework/v/2.22.1)
  * Fixed a bug in `Catalog` where a `$type` parameter was not being integrated into the ancestry.
 
