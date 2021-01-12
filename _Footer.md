@@ -1,1 +1,1 @@
-<p align="center"> _Copyright © 2009 - 2021  Crater Dog Technologies™. All rights reserved._ </p>
+_<p align="center"> Copyright © 2009 - 2021  Crater Dog Technologies™. All rights reserved. </p>_
