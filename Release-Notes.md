@@ -1,5 +1,8 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.23.0](https://www.npmjs.com/package/bali-component-framework/v/2.23.0)
+ * Updated to the latest versions all dependencies except antr4 which forces ES6 modules after version 4.8.
+
 ### [Version 2.22.2](https://www.npmjs.com/package/bali-component-framework/v/2.22.2)
  * Fixed bug in how `Catalog` constructor handles a type parameter.
 
