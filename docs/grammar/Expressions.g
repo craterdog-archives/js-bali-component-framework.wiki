@@ -12,7 +12,7 @@ expression:                                                        // Precedence
     expression '&' expression |
     expression '!' |
     expression '^' expression |
-    ('-' | '*'{}) expression |
+    ('-' | '/' | '*'{}) expression |
     expression ('*' | '/' | '//' | '+' | '-'{}) expression |
     '|' expression '|' |
     expression ('<' | '=' | '>' | 'IS' | 'MATCHES'{}) expression |
