@@ -147,16 +147,16 @@ block: '{' statements '}';
 
 evaluateClause: (recipient ':=')? expression;
 
-// checkout level 2 of $draft from /acme/reports/Q3/v1.3.6
+// checkout level 2 of $document from /acme/reports/Q3/v1.3.6
 checkoutClause: 'checkout' ('level' expression 'of')? recipient 'from' expression;
 
-// save draft as $citation
+// save document as $citation
 saveClause: 'save' expression ('as' recipient)?;
 
-// discard draft
+// discard document
 discardClause: 'discard' expression;
 
-// commit draft to /acme/reports/Q3/v1.4
+// commit document to /acme/reports/Q3/v1.4
 commitClause: 'commit' expression 'to' expression;
 
 // publish event
@@ -210,7 +210,7 @@ expression:                  // Precedence (highest to lowest)
     expression '&' expression                                      #concatenationExpression |
     expression '!'                                                 #factorialExpression     |
     <assoc=right> expression '^' expression                        #exponentialExpression   |
-    op=('-' | '*') expression                                      #inversionExpression     |
+    op=('-' | '/' | '*') expression                                #inversionExpression     |
     expression op=('*' | '/' | '//' | '+' | '-') expression        #arithmeticExpression    |
     '|' expression '|'                                             #magnitudeExpression     |
     expression op=('<' | '=' | '>' | 'IS' | 'MATCHES') expression  #comparisonExpression    |
