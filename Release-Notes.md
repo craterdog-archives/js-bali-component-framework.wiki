@@ -1,5 +1,9 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.24.1](https://www.npmjs.com/package/bali-component-framework/v/2.24.1)
+ * Added missing changes from last release as a patch: `Catalog.getValues(...)` to
+  `Catalog.getAttributes(...)` and `Catalog.removeValue(...)` to `Catalog.removeAttribute(...)`.
+
 ### [Version 2.24.0](https://www.npmjs.com/package/bali-component-framework/v/2.24.0)
  * Merged the `Composite.[gs]etValue(...)` and `Structure.[gs]etSubcomponent(...)` methods into a new
    `Composite.[gs]etAttribute()` method since they implemented the same functionality and were causing
