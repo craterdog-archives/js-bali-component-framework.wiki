@@ -1,5 +1,12 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.24.0](https://www.npmjs.com/package/bali-component-framework/v/2.24.0)
+ * Merged the `Composite.[gs]etValue(...)` and `Structure.[gs]etSubcomponent(...)` methods into a new
+   `Composite.[gs]etAttribute()` method since they implemented the same functionality and were causing
+   confusion with the `Element.getValue()` method.
+ * Fixed bug in `Complex.toNumber()` which was returning only the real part rather than the magnitude.
+ * Added in the missing reciprocal operation to inversion expressions in the language grammar.
+
 ### [Version 2.23.0](https://www.npmjs.com/package/bali-component-framework/v/2.23.0)
  * Updated to the latest versions all dependencies except antr4 which forces ES6 modules after version 4.8.
 
