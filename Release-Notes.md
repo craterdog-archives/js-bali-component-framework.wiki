@@ -1,5 +1,9 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.24.2](https://www.npmjs.com/package/bali-component-framework/v/2.24.2)
+ * Another patch to revert the change of `Complex.toNumber()` returning the _magnitude_ back to
+   returning the _real_ part.  Otherwise, negative real numbers come back positive.
+
 ### [Version 2.24.1](https://www.npmjs.com/package/bali-component-framework/v/2.24.1)
  * Added missing changes from last release as a patch: `Catalog.getValues(...)` to
   `Catalog.getAttributes(...)` and `Catalog.removeValue(...)` to `Catalog.removeAttribute(...)`.
