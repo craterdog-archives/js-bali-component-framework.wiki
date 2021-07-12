@@ -190,9 +190,9 @@ returnClause: 'return' expression?;
 
 throwClause: 'throw' expression;
 
-recipient: symbol | subcomponent;
+recipient: symbol | attribute;
 
-subcomponent: variable '[' indices ']';
+attribute: variable '[' indices ']';
 ```
 
 #### Expressions
@@ -206,7 +206,7 @@ expression:                  // Precedence (highest to lowest)
     '(' expression ')'                                             #precedenceExpression    |
     '@' expression                                                 #dereferenceExpression   |
     expression op=('.' | '<-') message '(' arguments ')'           #messageExpression       |
-    expression '[' indices ']'                                     #subcomponentExpression  |
+    expression '[' indices ']'                                     #attributeExpression     |
     expression '&' expression                                      #concatenationExpression |
     expression '!'                                                 #factorialExpression     |
     <assoc=right> expression '^' expression                        #exponentialExpression   |

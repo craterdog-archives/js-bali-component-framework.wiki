@@ -13,15 +13,15 @@ collection: list | catalog;
 parameters: '(' catalog ')';
 
 list:
-    expression (',' expression)* |
-    EOL (expression EOL)* |
-    /* empty list */
+    component (',' component)* |
+    EOL (component EOL)* |
+    /* no items */
 ;
 
 catalog:
     association (',' association)* |
     EOL (association EOL)* |
-    ':' /* empty catalog */
+    ':' /* no associations */
 ;
 
 association: element ':' component;
@@ -33,6 +33,62 @@ statements:
     EOL (statement EOL)* |
     /* no statements */
 ;
+
+element:
+    angle |
+    binary |
+    duration |
+    moment |
+    name |
+    number |
+    pattern |
+    percent |
+    probability |
+    range |
+    reference |
+    symbol |
+    tag |
+    text |
+    version
+;
+
+angle: ANGLE;
+
+binary: BINARY;
+
+duration: DURATION;
+
+moment: MOMENT;
+
+name: NAME;
+
+number:
+    'undefined' |
+    '0' |
+    '∞' |
+    'infinity' |
+    REAL |
+    IMAGINARY |
+    '(' REAL (',' IMAGINARY | 'e^' ANGLE 'i') ')'
+;
+
+pattern: 'none' | REGEX {}| 'any';
+
+percent: PERCENT;
+
+probability: 'false' | FRACTION {}| 'true';
+
+range: ('0' | REAL{})? '..' ('0' | REAL{})?;
+
+reference: RESOURCE;
+
+symbol: SYMBOL;
+
+tag: TAG;
+
+text: TEXT {}| TEXT_BLOCK;
+
+version: VERSION;
 
 statement: mainClause handleClause?;
 
@@ -63,29 +119,38 @@ block: '{' statements '}';
 
 evaluateClause: (recipient ':=')? expression;
 
+// checkout level 2 of $document from /acme/reports/Q3/v1.3.6
 checkoutClause: 'checkout' ('level' expression 'of')? recipient 'from' expression;
 
+// save document as $citation
 saveClause: 'save' expression ('as' recipient)?;
 
+// discard document
 discardClause: 'discard' expression;
 
+// commit document to /acme/reports/Q3/v1.4
 commitClause: 'commit' expression 'to' expression;
 
+// publish event
 publishClause: 'publish' expression;
 
+// post message to /acme/blogs/v3.2
 postClause: 'post' expression 'to' expression;
 
+// retrieve $message from /acme/blogs/v3.2
 retrieveClause: 'retrieve' recipient 'from' expression;
+
+// reject message
+rejectClause: 'reject' expression;
+
+// accept message
+acceptClause: 'accept' expression;
 
 ifClause: 'if' expression 'then' block ('else' 'if' expression 'then' block)* ('else' block)?;
 
 selectClause: 'select' expression 'from' (expression 'do' block)+ ('else' block)?;
 
 withClause: 'with' ('each' symbol 'in')? expression 'do' block;
-
-acceptClause: 'accept' expression;
-
-rejectClause: 'reject' expression;
 
 whileClause: 'while' expression 'do' block;
 
@@ -97,9 +162,9 @@ returnClause: 'return' expression?;
 
 throwClause: 'throw' expression;
 
-recipient: symbol | subcomponent;
+recipient: symbol | attribute;
 
-subcomponent: variable indices;
+attribute: variable '[' indices ']';
 
 expression: component;
 
@@ -109,76 +174,29 @@ function: IDENTIFIER;
 
 message: IDENTIFIER;
 
-arguments: '(' list ')';
-
-indices: '[' keys ']';
-
-keys: range | list;
-
-element:
-    angle |
-    binary |
-    duration |
-    moment |
-    name |
-    number |
-    pattern |
-    percent |
-    probability |
-    range |
-    reference |
-    symbol |
-    tag |
-    text |
-    version
+arguments:
+    expression (',' expression)* |
+    /* no arguments */
 ;
 
-angle: ANGLE;
 
-binary: BINARY;
+indices: expression (',' expression)*;
 
-duration: DURATION;
-
-pattern: 'none' | REGEX {}| 'any';
-
-moment: MOMENT;
-
-name: NAME;
-
-number:
-    'undefined' |
-    '0' |
-    '∞' |
-    'infinity' |
-    REAL |
-    IMAGINARY |
-    '(' REAL (',' IMAGINARY | 'e^' ANGLE 'i') ')'
-;
-
-percent: PERCENT;
-
-probability: 'false' | FRACTION {}| 'true';
-
-range: ('0' | REAL{})? '..' ('0' | REAL{})?;
-
-reference: RESOURCE;
-
-symbol: SYMBOL;
-
-tag: TAG;
-
-text: TEXT {}| TEXT_BLOCK;
-
-version: VERSION;
+/* TOKEN RULES
+ It's important to remember that tokens are recognized by the
+ lexer in the order declared. The longest first matching token
+ is returned regardless of how many others might match. Also,
+ prefix any tokens that are just used as subtokens with the
+ "fragment" keyword.
+*/
 
 ANGLE: '~' ('0' | REAL);
 
-BINARY: '\'' (BASE64 {}| SPACE)* ('=' ('=')?)? (SPACE {})* '\'';
+BINARY: '\'' (BASE64 {}| SPACE)* ('=' ('=')?)? (SPACE{})* '\'';
 
 DURATION: '~' '-'? 'P' (SPAN 'W' | (SPAN 'Y')? (SPAN 'M')? (SPAN 'D')? ('T' (SPAN 'H')? (SPAN 'M')? (SPAN 'S')?)?);
 
 FRACTION: '.' ('0'..'9')+;
-
 
 IMAGINARY: FLOAT 'i' | 'e i' | 'pi i' | 'π i' | 'phi i' | 'φ i' | 'tau i' | 'τ i';
 
@@ -199,21 +217,21 @@ REGEX: TEXT '?';
 
 SYMBOL: '$' IDENTIFIER ('-' NUMBER)?;
 
-TAG: '#' (BASE32 {})*;
+TAG: '#' (BASE32{})*;
 
 // a text block takes precedence over a regular text string
-TEXT_BLOCK: '"' EOL (CHARACTER {})* EOL (SPACE {})* '"';
+TEXT_BLOCK: '"' EOL CHARACTER* EOL (SPACE{})* '"';
 
 TEXT: '"' (ESCAPE | '\\"' | CHARACTER)* '"';
 
 // a version like v123 takes precedence over an identifier
 VERSION: 'v' NUMBER ('.' NUMBER)*;
 
-IDENTIFIER: ('a'..'z'{}|'A'..'Z') ('a'..'z'{}|'A'..'Z'|'0'..'9')*;
+IDENTIFIER: ('a'..'z'|'A'..'Z'{}) ('a'..'z'|'A'..'Z'|'0'..'9'{})*;
 
 EOL: '\r'? '\n';
 
-SPACE: ('\t'..'\r' {}| ' ');
+SPACE: ('\t'..'\r' | ' '{});
 
 COMMENT_BLOCK: '/*' (COMMENT_BLOCK | CHARACTER)* '*/';
 
@@ -235,7 +253,7 @@ fragment
 SPAN: INTEGER FRACTION?;
 
 fragment
-TYPE: ('a'..'z'{}|'A'..'Z'|'0'..'9'|'+'|'-'|'.')+;
+TYPE: ('a'..'z'|'A'..'Z'|'0'..'9'{}|'+'|'-'|'.')+;
 
 fragment
 CONTEXT: ('!'..'=' {}| '?'..'~')*;
@@ -264,10 +282,10 @@ BASE16: '0'..'9' {}| 'A'..'F';
 
 // avoid confusion and offensive strings by eliminating 'E', 'I', 'O', and 'U'
 fragment
-BASE32: '0'..'9' {}| 'A'..'D' | 'F'..'H' | 'J'..'N' | 'P'..'T' | 'V'..'Z';
+BASE32: '0'..'9' | 'A'..'D' {}| 'F'..'H' | 'J'..'N' | 'P'..'T' | 'V'..'Z';
 
 fragment
-BASE64: '0'..'9' {}| 'A'..'Z' | 'a'..'z' | '+' | '/';
+BASE64: '0'..'9' | 'A'..'Z' {}| 'a'..'z' | '+' | '/';
 
 // replaced with actual characters when read
 fragment
