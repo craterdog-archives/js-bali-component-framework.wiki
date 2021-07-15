@@ -1,5 +1,9 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.25.0](https://www.npmjs.com/package/bali-component-framework/v/2.25.0)
+ * Changed the path 'types' to 'abstractions' to be consistent with the bali naming and to avoid
+   confusion with the bali meta types.
+
 ### [Version 2.24.2](https://www.npmjs.com/package/bali-component-framework/v/2.24.2)
  * Another patch to revert the change of `Complex.toNumber()` returning the _magnitude_ back to
    returning the _real_ part.  Otherwise, negative real numbers come back positive.
