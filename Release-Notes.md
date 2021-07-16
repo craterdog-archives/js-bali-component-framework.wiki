@@ -1,5 +1,8 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.26.0](https://www.npmjs.com/package/bali-component-framework/v/2.26.0)
+ * Added a `/bali/interfaces/Discrete` interface to the `Complex` type.  This supports the `toInteger()` method.
+
 ### [Version 2.25.0](https://www.npmjs.com/package/bali-component-framework/v/2.25.0)
  * Changed the path 'types' to 'abstractions' to be consistent with the bali naming and to avoid
    confusion with the bali meta types.
