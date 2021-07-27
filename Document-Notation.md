@@ -22,7 +22,9 @@ This section defines the rules that are used to define _components_. For a graph
 ```
 component: value parameters?;
 
-value: element | sequence | procedure;
+value: element | range | sequence | procedure;
+
+range: element? '..' element?;
 
 sequence: '[' collection ']';
 
@@ -67,7 +69,6 @@ element:
     pattern |
     percent |
     probability |
-    range |
     reference |
     symbol |
     tag |
@@ -100,8 +101,6 @@ pattern: 'none' | REGEX | 'any';
 percent: PERCENT;
 
 probability: 'false' | FRACTION | 'true';
-
-range: ('0' | REAL)? '..' ('0' | REAL)?;
 
 reference: RESOURCE;
 
@@ -141,7 +140,7 @@ mainClause:
     throwClause
 ;
 
-handleClause: 'handle' symbol ('matching' expression 'with' block)+;
+handleClause: 'handle' symbol (('with' block) | ('matching' expression 'with' block)+);
 
 block: '{' statements '}';
 

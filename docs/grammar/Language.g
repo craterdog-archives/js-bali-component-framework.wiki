@@ -4,7 +4,7 @@ document: EOL* component EOL* EOF;
 
 component: value parameters?;
 
-value: element | sequence | procedure;
+value: element | range | sequence | procedure;
 
 sequence: '[' collection ']';
 
@@ -44,7 +44,6 @@ element:
     pattern |
     percent |
     probability |
-    range |
     reference |
     symbol |
     tag |
@@ -78,7 +77,7 @@ percent: PERCENT;
 
 probability: 'false' | FRACTION {}| 'true';
 
-range: ('0' | REAL{})? '..' ('0' | REAL{})?;
+range: element? '..' element?;
 
 reference: RESOURCE;
 
@@ -113,7 +112,10 @@ mainClause:
     throwClause
 ;
 
-handleClause: 'handle' symbol ('matching' expression 'with' block)+;
+handleClause: 'handle' symbol (
+    ('matching' expression 'with' block)+ |
+    ('with' block)
+);
 
 block: '{' statements '}';
 
