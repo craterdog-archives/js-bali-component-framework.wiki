@@ -1,5 +1,9 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.30.0](https://www.npmjs.com/package/bali-component-framework/v/2.30.0)
+ * Changed the `statements` rule in the language grammar to `action` to better reflect the fact that it is
+   a _tree_ structure rather than a _list_ of statements.
+
 ### [Version 2.29.0](https://www.npmjs.com/package/bali-component-framework/v/2.29.0)
  * Changed the `Range` element from a `Sequential` type to `Structure` component.
  * Generalized the first and last values of a `Range` to be any `Element`.
