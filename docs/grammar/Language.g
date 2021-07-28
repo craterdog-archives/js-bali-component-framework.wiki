@@ -26,9 +26,9 @@ catalog:
 
 association: element ':' component;
 
-procedure: '{' statements '}';
+procedure: '{' action '}';
 
-statements:
+action:
     statement (';' statement)* |
     EOL (statement EOL)* |
     /* no statements */
@@ -117,7 +117,7 @@ handleClause: 'handle' symbol (
     ('with' block)
 );
 
-block: '{' statements '}';
+block: '{' action '}';
 
 evaluateClause: (recipient ':=')? expression;
 
@@ -178,7 +178,7 @@ message: IDENTIFIER;
 
 arguments:
     expression (',' expression)* |
-    /* no arguments */
+    /* no expressions */
 ;
 
 
