@@ -18,6 +18,12 @@ Abstract type names are _italicized_ whereas concrete type names are not.
 An association maintains a binding between a key component and a value component. It is used by
 the catalog collection as its item type.
 
+#### Range
+A range `first..last` captures the first and last elements in an implicit or explicit sequence
+of elements.  An implicit range of integers can be iterated over using an iterator. Either the
+first or last element of the range may be omitted in which case either all elements from the
+beginning of the sequence or all elements to the end of the sequence are included respectively.
+
 #### Procedure
 A procedure captures the procedural aspects of the Bali Document Notation™ in a tree structure
 containing a sequence of statements that may be compiled and executed on the Bali Nebula™

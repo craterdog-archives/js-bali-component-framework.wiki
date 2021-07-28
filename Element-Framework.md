@@ -97,18 +97,6 @@ support all logic functions. Some example probabilities:
 
 Notice that probabilities do not include the leading zero in front of the decimal place.
 
-#### Number Range
-A range element represents a range of real numbers with an optional delta value for the distance
-between each number in the range. The specified endpoints are included in the range. Some example
-number ranges:
- * `-1..1` includes -1, 0, and 1
- * `0..τ($delta: 0.7853981633)` angles in π/4 increments where τ = 2π
- * `1..` all positive integers
- * `..-1` all negative integers
- * `..` all integers
-
-Notice that even the endpoints are optional and default to an infinite positive or negative value.
-
 #### URI Reference
 A reference element represents any _universal resource identifier_ including email addresses,
 web addresses, and Bali documents stored in the Bali Nebula™. Some example URI references:
