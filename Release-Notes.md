@@ -1,5 +1,11 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.31.0](https://www.npmjs.com/package/bali-component-framework/v/2.31.0)
+ * Made comments (e.g. `/*`, `*/` blocks) into parse tree components so that they are preserved during
+   parse-format round trips.
+ * Allow notes (e.g. `-- This is a note`) at the end of any component.  The notes too will be preserved
+   during parse-format round trips.
+
 ### [Version 2.30.0](https://www.npmjs.com/package/bali-component-framework/v/2.30.0)
  * Changed the `statements` rule in the language grammar to `action` to better reflect the fact that it is
    a _tree_ structure rather than a _list_ of statements.
