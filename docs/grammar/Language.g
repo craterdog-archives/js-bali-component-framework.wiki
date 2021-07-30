@@ -1,8 +1,8 @@
 grammar Language;
 
-document: EOL* component EOL* EOF;
+document: component EOF;
 
-component: value parameters?;
+component: value parameters? note?;
 
 value: element | range | sequence | procedure;
 
@@ -33,6 +33,8 @@ action:
     EOL (statement EOL)* |
     /* no statements */
 ;
+
+note: NOTE;
 
 element:
     angle |
@@ -85,11 +87,13 @@ symbol: SYMBOL;
 
 tag: TAG;
 
-text: TEXT {}| TEXT_BLOCK;
+text: TEXT {}| NARRATIVE;
 
 version: VERSION;
 
-statement: mainClause handleClause?;
+statement: comment | mainClause handleClause?;
+
+comment: NOTE {}| COMMENT;
 
 mainClause:
     evaluateClause |
@@ -221,8 +225,8 @@ SYMBOL: '$' IDENTIFIER ('-' NUMBER)?;
 
 TAG: '#' (BASE32{})*;
 
-// a text block takes precedence over a regular text string
-TEXT_BLOCK: '"' EOL CHARACTER* EOL (SPACE{})* '"';
+// a narrative takes precedence over a regular text string
+NARRATIVE: '"' EOL CHARACTER* EOL SPACE* '"';
 
 TEXT: '"' (ESCAPE | '\\"' | CHARACTER)* '"';
 
@@ -231,13 +235,13 @@ VERSION: 'v' NUMBER ('.' NUMBER)*;
 
 IDENTIFIER: ('a'..'z'|'A'..'Z'{}) ('a'..'z'|'A'..'Z'|'0'..'9'{})*;
 
+NOTE: '--' CHARACTER* EOL;
+
+COMMENT: '/*' EOL (COMMENT | CHARACTER)* EOL SPACE* '*/';
+
 EOL: '\r'? '\n';
 
 SPACE: ('\t'..'\r' | ' '{});
-
-COMMENT_BLOCK: '/*' (COMMENT_BLOCK | CHARACTER)* '*/';
-
-COMMENT: '--' CHARACTER* '\n';
 
 fragment
 CHARACTER: .;

@@ -12,7 +12,7 @@ printf "\n * [Expressions](#Expressions)" >> Document-Notation.md
 printf "\n * [Tokens](#Tokens)" >> Document-Notation.md
 
 printf "\n\n#### Document" >> Document-Notation.md
-printf "\nThis section defines the rule that is used to define a _document_. For a graphical view of this rule click [here](docs/images/DocumentSyntaxDiagram.jpg)." >> Document-Notation.md
+printf "\nThis section defines the rule that is used to define a _document_." >> Document-Notation.md
 printf '\n\n```' >> Document-Notation.md
 tail -n+3 ../../source/js-bali-component-framework/src/grammar/Document.g4 >> Document-Notation.md
 printf '```' >> Document-Notation.md
