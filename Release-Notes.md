@@ -1,5 +1,8 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.32.0](https://www.npmjs.com/package/bali-component-framework/v/2.32.0)
+ * Renamed the `action` rule to `activity` in the language grammar to make it a bit more clear.
+
 ### [Version 2.31.0](https://www.npmjs.com/package/bali-component-framework/v/2.31.0)
  * Made comments (e.g. `/*`, `*/` blocks) into parse tree components so that they are preserved during
    parse-format round trips.
