@@ -10,7 +10,7 @@ The follow sections define the formal language specification for the _Bali Docum
  * [Tokens](#Tokens)
 
 #### Document
-This section defines the rule that is used to define a _document_.
+This section defines the rule that is used to define a text _document_ containing a component description.
 
 ```
 // The last line of a text document stored in a POSIX file system must be terminated with an EOL.
