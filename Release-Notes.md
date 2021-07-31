@@ -1,5 +1,10 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.33.0](https://www.npmjs.com/package/bali-component-framework/v/2.33.0)
+ * Tightened up the grammar definition for a `document` so that it forces POSIX text file compliance.
+ * The `Component.toHTML()` and `Component.toDocument()` methods now append the required EOL character
+   to the generated text documents.
+
 ### [Version 2.32.0](https://www.npmjs.com/package/bali-component-framework/v/2.32.0)
  * Renamed the `action` rule to `activity` in the language grammar to make it a bit more clear.
 
