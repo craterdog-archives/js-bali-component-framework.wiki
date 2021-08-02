@@ -1,5 +1,9 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.36.0](https://www.npmjs.com/package/bali-component-framework/v/2.36.0)
+ * Changed the `commit` document clause to a `sign` contract clause to be consistent with the document
+   repository API.
+
 ### [Version 2.35.0](https://www.npmjs.com/package/bali-component-framework/v/2.35.0)
  * Added a `source` top level rule to the grammar to allow proper parsing of a Bali Document Notation™
    string rather than a `document`. This fixes a bug where the string being parsed is only partially read
