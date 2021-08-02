@@ -2,25 +2,11 @@
 
 ### Bali Document Notation™
 The follow sections define the formal language specification for the _Bali Document Notation™_.
- * [Document](#Document)
  * [Components](#Components)
  * [Elements](#Elements)
  * [Statements](#Statements)
  * [Expressions](#Expressions)
  * [Tokens](#Tokens)
-
-#### Document
-This section defines the rule that is used to define a _document_.
-
-```
-// A Bali Document Notation™ (BDN) source string must contain only a single component.
-source: component EOF;
-
-// The last line of a Bali Document Notation™ text document must be terminated with an EOL to be
-// stored in a POSIX file system.
-document: component EOL EOF;
-
-```
 
 #### Components
 This section defines the rules that are used to define _components_. For a graphical view of these rules click [here](docs/images/ComponentSyntaxDiagrams.jpg).
