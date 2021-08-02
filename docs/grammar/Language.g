@@ -1,6 +1,8 @@
 grammar Language;
 
-document: component EOF;
+source: component EOF;
+
+document: component EOL EOF;
 
 component: value parameters? note?;
 
