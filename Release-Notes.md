@@ -1,5 +1,10 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.35.0](https://www.npmjs.com/package/bali-component-framework/v/2.35.0)
+ * Added a `source` top level rule to the grammar to allow proper parsing of a Bali Document Notation™
+   string rather than a `document`. This fixes a bug where the string being parsed is only partially read
+   before a matching component is found.
+
 ### [Version 2.34.0](https://www.npmjs.com/package/bali-component-framework/v/2.34.0)
  * Changed the `activity` rule in the language grammar to `code` since it is a much better term.  Code
    anthropologists are going to have fun with this one!
