@@ -10,7 +10,7 @@ The follow sections define the formal language specification for the _Bali Docum
  * [Tokens](#Tokens)
 
 #### Document
-This section defines the rule that is used to define a text _document_ containing a component description.
+This section defines the rule that is used to define a _document_.
 
 ```
 // The last line of a text document stored in a POSIX file system must be terminated with an EOL.
@@ -47,9 +47,9 @@ catalog:
 
 association: element ':' component;
 
-procedure: '{' activity '}';
+procedure: '{' code '}';
 
-activity:
+code:
     statement (';' statement)* |
     EOL (statement EOL)* |
     /* no statements */
@@ -148,7 +148,7 @@ mainClause:
 
 handleClause: 'handle' symbol (('with' block) | ('matching' expression 'with' block)+);
 
-block: '{' activity '}';
+block: '{' code '}';
 
 evaluateClause: (recipient ':=')? expression;
 

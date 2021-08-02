@@ -45,6 +45,6 @@ printf "\n\n#### Tokens" >> Document-Notation.md
 printf "\nThis section defines the rules that are used to define _tokens_. For a graphical view of these rules click [here](docs/images/TokenSyntaxDiagrams.jpg)." >> Document-Notation.md
 printf '\n\n```' >> Document-Notation.md
 tail -n+2 ../../source/js-bali-component-framework/src/grammar/Tokens.g4 >> Document-Notation.md
-printf '```' >> Document-Notation.md
+printf '```\n' >> Document-Notation.md
 
 sed -i '' 's/funcxion/function/g' Document-Notation.md
