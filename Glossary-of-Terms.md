@@ -1,9 +1,9 @@
 ### Contents
- * [A-C](Abstraction)
- * [D-H](Decoder)
- * [I-N](If-Clause)
- * [O-R](Operand)
- * [S-Z](Save-Clause)
+ * [A-C](#Abstraction)
+ * [D-H](#Decoder)
+ * [I-N](#If-Clause)
+ * [O-R](#Operand)
+ * [S-Z](#Save-Clause)
 
 #### Abstraction
 
