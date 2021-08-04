@@ -30,6 +30,7 @@ EOF
 # add the digital notary concepts
 cat << EOF >> ${words}
 account
+token
 protocol
 notary
 signature
@@ -80,8 +81,9 @@ CALL instruction
 SEND instruction
 EOF
 
-# add the implicit language concepts
+# add the implicit language concepts and values
 cat << EOF >> ${words}
+boolean
 narrative
 note
 condition

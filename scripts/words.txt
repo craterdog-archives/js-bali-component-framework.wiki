@@ -11,6 +11,7 @@ attribute
 bag
 binary
 block
+boolean
 break clause
 bytecode
 calculator
@@ -137,6 +138,7 @@ task
 template
 text
 throw clause
+token
 tree
 type
 validator
