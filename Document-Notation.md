@@ -3,9 +3,9 @@
 ### Bali Document Notation™
 The follow sections define the formal language specification for the _Bali Document Notation™_.
  * [Components](#Components)
- * [Elements](#Elements)
  * [Statements](#Statements)
  * [Expressions](#Expressions)
+ * [Elements](#Elements)
  * [Tokens](#Tokens)
 
 #### Components
@@ -48,64 +48,6 @@ code:
 
 note: NOTE;
 
-```
-
-#### Elements
-This section defines the rules that are used to define _elements_. For a graphical view of these rules click [here](docs/images/ElementSyntaxDiagrams.jpg).
-
-```
-element:
-    angle |
-    binary |
-    duration |
-    moment |
-    name |
-    number |
-    pattern |
-    percent |
-    probability |
-    reference |
-    symbol |
-    tag |
-    text |
-    version
-;
-
-angle: ANGLE;
-
-binary: BINARY;
-
-duration: DURATION;
-
-moment: MOMENT;
-
-name: NAME;
-
-number:
-    'undefined' |
-    '0' |
-    '∞' |
-    'infinity' |
-    REAL |
-    IMAGINARY |
-    '(' REAL (',' IMAGINARY | 'e^' ANGLE 'i') ')'
-;
-
-pattern: 'none' | REGEX | 'any';
-
-percent: PERCENT;
-
-probability: 'false' | FRACTION | 'true';
-
-reference: RESOURCE;
-
-symbol: SYMBOL;
-
-tag: TAG;
-
-text: TEXT | NARRATIVE;
-
-version: VERSION;
 ```
 
 #### Statements
@@ -228,6 +170,64 @@ arguments:
 
 
 indices: expression (',' expression)*;
+```
+
+#### Elements
+This section defines the rules that are used to define _elements_. For a graphical view of these rules click [here](docs/images/ElementSyntaxDiagrams.jpg).
+
+```
+element:
+    angle |
+    binary |
+    duration |
+    moment |
+    name |
+    number |
+    pattern |
+    percent |
+    probability |
+    reference |
+    symbol |
+    tag |
+    text |
+    version
+;
+
+angle: ANGLE;
+
+binary: BINARY;
+
+duration: DURATION;
+
+moment: MOMENT;
+
+name: NAME;
+
+number:
+    'undefined' |
+    '0' |
+    '∞' |
+    'infinity' |
+    REAL |
+    IMAGINARY |
+    '(' REAL (',' IMAGINARY | 'e^' ANGLE 'i') ')'
+;
+
+pattern: 'none' | REGEX | 'any';
+
+percent: PERCENT;
+
+probability: 'false' | FRACTION | 'true';
+
+reference: RESOURCE;
+
+symbol: SYMBOL;
+
+tag: TAG;
+
+text: TEXT | NARRATIVE;
+
+version: VERSION;
 ```
 
 #### Tokens

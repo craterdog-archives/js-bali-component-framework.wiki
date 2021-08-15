@@ -5,21 +5,15 @@ printf "<img src=\"https://craterdog.com/images/CraterDogLogo.png\" width=\"50%%
 printf "\n\n### Bali Document Notation™" >> Document-Notation.md
 printf "\nThe follow sections define the formal language specification for the _Bali Document Notation™_." >> Document-Notation.md
 printf "\n * [Components](#Components)" >> Document-Notation.md
-printf "\n * [Elements](#Elements)" >> Document-Notation.md
 printf "\n * [Statements](#Statements)" >> Document-Notation.md
 printf "\n * [Expressions](#Expressions)" >> Document-Notation.md
+printf "\n * [Elements](#Elements)" >> Document-Notation.md
 printf "\n * [Tokens](#Tokens)" >> Document-Notation.md
 
 printf "\n\n#### Components" >> Document-Notation.md
 printf "\nThis section defines the rules that are used to define _components_. For a graphical view of these rules click [here](docs/images/ComponentSyntaxDiagrams.jpg)." >> Document-Notation.md
 printf '\n\n```' >> Document-Notation.md
 tail -n+3 ../../source/js-bali-component-framework/src/grammar/Components.g4 >> Document-Notation.md
-printf '```' >> Document-Notation.md
-
-printf "\n\n#### Elements" >> Document-Notation.md
-printf "\nThis section defines the rules that are used to define _elements_. For a graphical view of these rules click [here](docs/images/ElementSyntaxDiagrams.jpg)." >> Document-Notation.md
-printf '\n\n```' >> Document-Notation.md
-tail -n+3 ../../source/js-bali-component-framework/src/grammar/Elements.g4 >> Document-Notation.md
 printf '```' >> Document-Notation.md
 
 printf "\n\n#### Statements" >> Document-Notation.md
@@ -32,6 +26,12 @@ printf "\n\n#### Expressions" >> Document-Notation.md
 printf "\nThis section defines the rules that are used to define _expressions_. For a graphical view of these rules click [here](docs/images/ExpressionSyntaxDiagrams.jpg)." >> Document-Notation.md
 printf '\n\n```' >> Document-Notation.md
 tail -n+3 ../../source/js-bali-component-framework/src/grammar/Expressions.g4 >> Document-Notation.md
+printf '```' >> Document-Notation.md
+
+printf "\n\n#### Elements" >> Document-Notation.md
+printf "\nThis section defines the rules that are used to define _elements_. For a graphical view of these rules click [here](docs/images/ElementSyntaxDiagrams.jpg)." >> Document-Notation.md
+printf '\n\n```' >> Document-Notation.md
+tail -n+3 ../../source/js-bali-component-framework/src/grammar/Elements.g4 >> Document-Notation.md
 printf '```' >> Document-Notation.md
 
 printf "\n\n#### Tokens" >> Document-Notation.md
