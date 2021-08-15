@@ -80,8 +80,8 @@ Some example patterns:
  * `"foo[bB]ar"?` matches `"foobar"` and `"fooBar"`
 
 #### Percent
-A percent element represents a percentage of something. Percent elements support scaling operations.
-Some example percents:
+A percentage element represents a percentage of something. Percentage elements support scaling operations.
+Some example percentages:
  * `0%`
  * `-25%`
  * `152.7%`
