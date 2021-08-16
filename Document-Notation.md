@@ -308,7 +308,7 @@ fragment
 TYPE: ('a'..'z'|'A'..'Z'|'0'..'9'|'+'|'-'|'.')+;
 
 fragment
-CONTEXT: ('!'..'=' | '?'..'~')*;
+CONTEXT: ('!'..'=' | '?'..'~')*;  // skip the space and '>' characters
 
 fragment
 YEARS: INTEGER;
