@@ -97,7 +97,7 @@ support all logic functions. Some example probabilities:
 
 Notice that probabilities do not include the leading zero in front of the decimal place.
 
-#### RESOURCE
+#### Resource
 A resource element represents any _universal resource identifier_ including email addresses,
 web addresses, and Bali documents stored in the Bali Nebula™. Some example resources:
  * `<https://google.com/>`
