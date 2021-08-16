@@ -5,7 +5,7 @@ Elements are primitive components that cannot be broken down into subcomponents.
 an immutable value. And although the value of an element cannot be changed, many elements provide
 functions that operate on one or more elements to produce a new element.
 
-The following UML class diagram shows a high-level view of the elemental component types (red).
+The following UML class diagram shows a high-level view of the elemental component types (gray).
 ![Element Framework](docs/images/ElementFramework.jpg)
 
 Abstract type names are _italicized_ whereas concrete type names are not.
@@ -79,7 +79,7 @@ Some example patterns:
  * `any` matches anything
  * `"foo[bB]ar"?` matches `"foobar"` and `"fooBar"`
 
-#### Percent
+#### Percentage
 A percentage element represents a percentage of something. Percentage elements support scaling operations.
 Some example percentages:
  * `0%`

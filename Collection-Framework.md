@@ -7,7 +7,7 @@ collections at the same time. The lifetime of an item is not necessarily tied to
 a collection that contains it.
 
 The following UML class diagram shows a high-level view of the collection component types (gray)
-and the utility classes (green), and structure classes (blue) with which they interact.
+and the utility classes (green) with which they interact.
 ![Collection Framework](docs/images/CollectionFramework.jpg)
 
 Abstract type names are _italicized_ whereas concrete type names are not.
