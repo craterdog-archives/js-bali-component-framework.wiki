@@ -19,7 +19,7 @@ const catalog = bali.catalog({
     transaction: bali.tag(),  // generate a new unique tag
     timestamp: bali.moment(),  // now
     consumer: bali.text('Derk Norton'),
-    merchant: bali.reference('https://www.starbucks.com/'),
+    merchant: bali.resource('https://www.starbucks.com/'),
     amount: bali.component('4.95($currency: $USD)')
 });
 console.log('catalog: ' + catalog);

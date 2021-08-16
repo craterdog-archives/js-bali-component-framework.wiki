@@ -48,7 +48,7 @@ element:
     pattern |
     percentage |
     probability |
-    reference |
+    resource |
     symbol |
     tag |
     text |
@@ -83,7 +83,7 @@ probability: 'false' | FRACTION {}| 'true';
 
 range: element? '..' element?;
 
-reference: RESOURCE;
+resource: RESOURCE;
 
 symbol: SYMBOL;
 
