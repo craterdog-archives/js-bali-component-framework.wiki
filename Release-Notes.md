@@ -1,5 +1,24 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.37.0](https://www.npmjs.com/package/bali-component-framework/v/2.37.0)
+ * Fixed an erroneous type name in the `Validator` class.
+ * Added support for the `/bali/interfaces/Discrete` interface to the `Probability` class. The `toInteger()`
+   method now returns a zero or one.
+ * Added the missing `duplicate()` method to the `Exception` class.
+ * Split out the methods in `Component` and `Exception` by interface.
+ * Changed the `/bali/interfaces/Numerical` interface to `/bali/interfaces/Continuous`, and the `toNumber()`
+   method to `toReal()` since a Bali Number is a complex number.
+ * Fixed bug in the formatting of complex numbers in polar form.
+ * Renamed the element `Percent` to `Percentage` which is a noun instead of an adverb.
+ * Removed the unused `/bali/interfaces/Procedural` interface from the `Tree` class.
+ * Renamed the element `Reference` to `Resource` and the token `TYPE` to `LABEL` in the language grammar.
+ * Added a unit test for variable length tags.
+ * Added a concrete implementation of the `getSize()` method to the `Collection` abstract class.
+ * Moved the `Tree` class from `src/collections` to `src/structures` since it is not a collection.
+ * Removed the `interfaces` parameter from the `Iterator` constructor signature.
+ * Added a `StringIterator` to the `Sequence` class that works for all subclasses.
+ * Exported the `Collection.Iterator` class and now the `Range.getIterator()` method returns it.
+
 ### [Version 2.36.0](https://www.npmjs.com/package/bali-component-framework/v/2.36.0)
  * Changed the `commit` document clause to a `sign` contract clause to be consistent with the document
    repository API.
