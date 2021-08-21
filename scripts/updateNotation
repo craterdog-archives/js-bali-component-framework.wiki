@@ -40,4 +40,7 @@ printf '\n\n```' >> Document-Notation.md
 tail -n+2 ../../source/js-bali-component-framework/src/grammar/Tokens.g4 >> Document-Notation.md
 printf '```\n' >> Document-Notation.md
 
+sed -i '' 's/bulean/boolean/g' Document-Notation.md
 sed -i '' 's/funcxion/function/g' Document-Notation.md
+sed -i '' "s/REAL '.'/'1.'/g" Document-Notation.md
+sed -i '' '/Hack:/d' Document-Notation.md

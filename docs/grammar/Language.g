@@ -41,6 +41,7 @@ note: NOTE;
 element:
     angle |
     binary |
+    boolean |
     duration |
     moment |
     name |
@@ -58,6 +59,8 @@ element:
 angle: ANGLE;
 
 binary: BINARY;
+
+boolean: 'false' {}| 'true';
 
 duration: DURATION;
 
@@ -79,7 +82,7 @@ pattern: 'none' | REGEX {}| 'any';
 
 percentage: PERCENTAGE;
 
-probability: 'false' | FRACTION {}| 'true';
+probability: FRACTION {}| '1.';
 
 range: element? '..' element?;
 
@@ -89,7 +92,7 @@ symbol: SYMBOL;
 
 tag: TAG;
 
-text: TEXT {}| NARRATIVE;
+text: QUOTE {}| NARRATIVE;
 
 version: VERSION;
 
@@ -221,16 +224,16 @@ RESOURCE: '<' LABEL ':' CONTEXT '>';
 //       two tokens '-' and 'exponent'.
 REAL: FLOAT | 'e' | 'pi' | 'π' | 'phi' | 'φ' | 'tau' | 'τ';
 
-REGEX: TEXT '?';
+REGEX: '"' TEXT '"?';
 
 SYMBOL: '$' IDENTIFIER ('-' NUMBER)?;
 
 TAG: '#' (BASE32{})*;
 
-// a narrative takes precedence over a regular text string
+// a narrative takes precedence over a quote
 NARRATIVE: '"' EOL CHARACTER* EOL SPACE* '"';
 
-TEXT: '"' (ESCAPE | '\\"' | CHARACTER)* '"';
+QUOTE: '"' TEXT '"';
 
 // a version like v123 takes precedence over an identifier
 VERSION: 'v' NUMBER ('.' NUMBER)*;
@@ -247,6 +250,9 @@ SPACE: ('\t'..'\r' | ' '{});
 
 fragment
 CHARACTER: .;
+
+fragment
+TEXT: (ESCAPE | '\\"' | CHARACTER)*;
 
 fragment
 NUMBER: '1'..'9' ('0'..'9')*;

@@ -1,5 +1,13 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.39.0](https://www.npmjs.com/package/bali-component-framework/v/2.39.0)
+ * Renamed the `src/elements/Complex` class to `src/elements/Number`.
+ * Split out a new `src/elements/Boolean` class from `src/elements/Probability`.
+
+### [Version 2.38.0](https://www.npmjs.com/package/bali-component-framework/v/2.38.0)
+ * Removed `getParent()` method from the `Tree` class since a child node can be shared by multiple parents.
+ * Renamed the `Tree` class to `Node` since that is what they are.
+
 ### [Version 2.37.0](https://www.npmjs.com/package/bali-component-framework/v/2.37.0)
  * Fixed an erroneous type name in the `Validator` class.
  * Added support for the `/bali/interfaces/Discrete` interface to the `Probability` class. The `toInteger()`

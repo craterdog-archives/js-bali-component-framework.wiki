@@ -29,6 +29,10 @@ bit-wise logic operations and chaining. Some example binary strings:
  * `'2STVS5X9AB5P136G10MSFX2AHBV4JC0DLJD66'`
  * `'gV2qMVdiG7XYRSqV6jg='($encoding: $base64)`
 
+#### Boolean
+A boolean element supports the values of `false` and `true`. Boolean elements also support all
+of the logic functions (i.e. `NOT`, `AND`, `SANS`, `OR` and `XOR`).
+
 #### Time Duration
 A duration element represents a "duration of time" represented in
 [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) format. A time duration may be the difference
@@ -87,15 +91,15 @@ Some example percentages:
  * `152.7%`
 
 #### Probability
-A probability element supports both the traditional boolean values of `false` and `true`, as well
-as all fractions in the range `(0..1)`. This allows the Bali Document Notation™ to support
-[fuzzy logic](https://en.wikipedia.org/wiki/Fuzzy_logic) operations. Probability elements also
-support all logic functions. Some example probabilities:
- * `false` same as zero
- * `.5` even odds
- * `true` same as one
-
-Notice that probabilities do not include the leading zero in front of the decimal place.
+A probability element supports all fractions in the range `.0..1.`. Fractional values have digits on only one
+side of the decimal to avoid confusion with real numbers. The value `.0` represents the probability of an
+impossible event. The value `1.` represents the probability of a certain event. Probabilities also support
+all of the standard logic functions (i.e. `NOT`, `AND`, `SANS`, `OR` and `XOR`) which allows the
+Bali Virtual Machine™ to implement
+[fuzzy logic](https://en.wikipedia.org/wiki/Fuzzy_logic).  Some example probabilities:
+ * `.0`  -- an impossible event
+ * `.5`  -- even odds
+ * `1.`  -- a certain event
 
 #### Resource
 A resource element represents any _universal resource identifier_ including email addresses,
