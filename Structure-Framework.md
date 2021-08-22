@@ -7,6 +7,7 @@ that is part of a structure component belongs to that component exclusively. Whe
 is destroyed, all of its attributes are destroyed as well.
 
 The following UML class diagram shows a high-level view of the structure component types (gray).
+
 ![Structure Framework](docs/images/StructureFramework.jpg)
 
 Abstract type names are _italicized_ whereas concrete type names are not.

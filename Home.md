@@ -9,6 +9,7 @@ operating system. Version 2 is the first stable version of the framework and is 
 use. There are likely some bugs remaining in the framework so watch for _minor releases_ which fix
 bugs and add functionality, and for _emergency bug patches_. Minor releases (e.g. v2.x) and
 emergency bug patches (e.g. v2.x.y) should **never break** the public interface for the framework.
+
 ![Pyramid](docs/images/BaliPyramid.png)
 
 The framework provides a rich set of JavaScript based _components_ and _utilities_
