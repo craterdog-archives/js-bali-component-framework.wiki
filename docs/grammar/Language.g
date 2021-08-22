@@ -128,7 +128,8 @@ handleClause: 'handle' symbol (
 
 block: '{' code '}';
 
-evaluateClause: (recipient ':=')? expression;
+// answer := 42
+evaluateClause: (recipient op=(':=' {}| '+=' | '-=' | '*='))? expression;
 
 // save document as $citation
 saveClause: 'save' expression ('as' recipient)?;

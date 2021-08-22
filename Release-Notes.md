@@ -1,5 +1,9 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.40.0](https://www.npmjs.com/package/bali-component-framework/v/2.40.0)
+ * Renamed the `src/abstractions/Sequence` class to `src/abstractions/String`.
+ * Added a `/bali/libraries/Radial` function library to the `src/elements/Angle` class.
+
 ### [Version 2.39.0](https://www.npmjs.com/package/bali-component-framework/v/2.39.0)
  * Renamed the `src/elements/Complex` class to `src/elements/Number`.
  * Split out a new `src/elements/Boolean` class from `src/elements/Probability`.
