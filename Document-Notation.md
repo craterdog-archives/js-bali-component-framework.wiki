@@ -1,7 +1,7 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
 ### Bali Document Notation™
-The follow sections define the formal language specification for the _Bali Document Notation™_.
+The follow sections define the formal language specification (using the ANTLR 4 language syntax) for the _Bali Document Notation™_.
  * [Components](#Components)
  * [Statements](#Statements)
  * [Expressions](#Expressions)

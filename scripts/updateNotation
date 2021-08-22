@@ -3,7 +3,7 @@
 printf "<img src=\"https://craterdog.com/images/CraterDogLogo.png\" width=\"50%%\">" > Document-Notation.md
 
 printf "\n\n### Bali Document Notation™" >> Document-Notation.md
-printf "\nThe follow sections define the formal language specification for the _Bali Document Notation™_." >> Document-Notation.md
+printf "\nThe follow sections define the formal language specification (using the ANTLR 4 language syntax) for the _Bali Document Notation™_." >> Document-Notation.md
 printf "\n * [Components](#Components)" >> Document-Notation.md
 printf "\n * [Statements](#Statements)" >> Document-Notation.md
 printf "\n * [Expressions](#Expressions)" >> Document-Notation.md
