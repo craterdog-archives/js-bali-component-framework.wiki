@@ -1,5 +1,9 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.41.0](https://www.npmjs.com/package/bali-component-framework/v/2.41.0)
+ * Renamed the `/bali/interfaces/Composite` interface to `/bali/interfaces/Structural`.
+ * Renamed the `src/abstractions/Structure` class to `src/abstractions/Composite`.
+
 ### [Version 2.40.0](https://www.npmjs.com/package/bali-component-framework/v/2.40.0)
  * Renamed the `src/abstractions/Sequence` class to `src/abstractions/String`.
  * Added a `/bali/libraries/Radial` function library to the `src/elements/Angle` class.
