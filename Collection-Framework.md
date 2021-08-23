@@ -42,7 +42,7 @@ first out" (aka [LIFO](https://en.wikipedia.org/wiki/Stack_(abstract_data_type))
 behaves like a dish stack in a cafeteria where all dishes are added and removed from the top of
 the stack.
 
-### Structure Classes
+### Composite Classes
 
 #### Association
 An association maintains a binding between a key component and a value component. It is used by

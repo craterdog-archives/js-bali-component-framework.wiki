@@ -25,10 +25,10 @@ Elements are primitive components that cannot be broken down into subcomponents.
 an immutable value. And although the value of an element cannot be changed, many elements provide
 functions that operate on one or more elements to produce a new element.
 
-#### Structure
-Structure components consist of one or more subcomponents that define attributes of its state.
-Unlike elements, the state of a structure component may be modified. In general, an attribute
-that is part of a structure component belongs to that component exclusively. When the component
+#### Composite
+Composite components consist of one or more subcomponents that define attributes of its state.
+Unlike elements, the state of a composite component may be modified. In general, an attribute
+that is part of a composite component belongs to that component exclusively. When the component
 is destroyed, all of its attributes are destroyed as well.
 
 #### Sequence
