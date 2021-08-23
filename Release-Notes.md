@@ -1,5 +1,9 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.42.0](https://www.npmjs.com/package/bali-component-framework/v/2.42.0)
+ * Added functionality to the `Visitor.visitEvaluationClause()` methods that handles the
+   `+=`, `-=`, and `*=` operators.
+
 ### [Version 2.41.0](https://www.npmjs.com/package/bali-component-framework/v/2.41.0)
  * Renamed the `/bali/interfaces/Composite` interface to `/bali/interfaces/Structural`.
  * Renamed the `src/abstractions/Structure` class to `src/abstractions/Composite`.
