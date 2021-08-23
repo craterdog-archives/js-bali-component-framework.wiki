@@ -69,6 +69,10 @@ When the first component is determined to be less than the second component, a v
 returned. When the first component is greater than the second component, a value of `1` is
 returned. And when the two components are the same a value of `0` is returned.
 
+#### Duplicator
+A duplicator is used to recursively copy a component. Since elements are immutable they are not
+copied during the duplication process.
+
 #### Iterator
 An iterator, not surprisingly, is used to iterate over the items in a collection. It can move
 forward or backwards through the items. The iterator is positioned in the _slots_ between items
