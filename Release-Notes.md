@@ -1,5 +1,9 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.43.0](https://www.npmjs.com/package/bali-component-framework/v/2.43.0)
+ * Fixed a bug in the `src/utilities/Comparator` class which cast various component types into numbers
+   rather than comparing the _types_ of components with different types.
+
 ### [Version 2.42.0](https://www.npmjs.com/package/bali-component-framework/v/2.42.0)
  * Added functionality to the `Visitor.visitEvaluationClause()` methods that handles the
    `+=`, `-=`, and `*=` operators.
