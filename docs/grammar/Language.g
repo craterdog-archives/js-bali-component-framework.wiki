@@ -64,6 +64,8 @@ boolean: 'false' {}| 'true';
 
 duration: DURATION;
 
+imaginary: '-'? IMAGINARY;
+
 moment: MOMENT;
 
 name: NAME;
@@ -73,9 +75,9 @@ number:
     '0' |
     '∞' |
     'infinity' |
-    REAL |
-    IMAGINARY |
-    '(' REAL (',' IMAGINARY | 'e^' ANGLE 'i') ')'
+    real |
+    imaginary |
+    '(' real (',' imaginary | 'e^' angle 'i') ')'
 ;
 
 pattern: 'none' | REGEX {}| 'any';
@@ -84,7 +86,9 @@ percentage: PERCENTAGE;
 
 probability: FRACTION {}| '1.';
 
-range: element? '..' element?;
+range: element? ('<..<' {}| '<..' | '..<' | '..') element?;
+
+real: '-'? REAL;
 
 resource: RESOURCE;
 
@@ -202,7 +206,7 @@ indices: expression (',' expression)*;
  "fragment" keyword.
 */
 
-ANGLE: '~' ('0' | REAL);
+ANGLE: '~' ('0' | '-'? REAL);
 
 BINARY: '\'' (BASE64 {}| SPACE)* ('=' ('=')?)? (SPACE{})* '\'';
 
@@ -210,20 +214,18 @@ DURATION: '~' '-'? 'P' (SPAN 'W' | (SPAN 'Y')? (SPAN 'M')? (SPAN 'D')? ('T' (SPA
 
 FRACTION: '.' ('0'..'9')+;
 
+PERCENTAGE: ('0' | '-'? REAL) '%';
+
+// Note: An imaginary number must be higher precedence than a real number.
 IMAGINARY: FLOAT 'i' | 'e i' | 'pi i' | 'π i' | 'phi i' | 'φ i' | 'tau i' | 'τ i';
+
+REAL: FLOAT | 'e' | 'pi' | 'π' | 'phi' | 'φ' | 'tau' | 'τ';
 
 MOMENT: '<' YEARS ('-' MONTHS ('-' DAYS ('T' HOURS (':' MINUTES (':' SECONDS FRACTION?)?)?)?)?)? '>';
 
 NAME: ('/' LABEL)+;
 
-PERCENTAGE: ('0' | REAL) '%';
-
 RESOURCE: '<' LABEL ':' CONTEXT '>';
-
-// NOTE: We cannot define negative constants here because the scanner would scan
-//       a negative variable like '-exponent' as a single '-e' token rather than
-//       two tokens '-' and 'exponent'.
-REAL: FLOAT | 'e' | 'pi' | 'π' | 'phi' | 'φ' | 'tau' | 'τ';
 
 REGEX: '"' TEXT '"?';
 
@@ -259,7 +261,7 @@ fragment
 NUMBER: '1'..'9' ('0'..'9')*;
 
 fragment
-FLOAT: '-'? (NUMBER FRACTION? | '0' FRACTION) ('E' '-'? NUMBER)?;
+FLOAT: (NUMBER FRACTION? | '0' FRACTION) ('E' '-'? NUMBER)?;
 
 fragment
 INTEGER: '0' | '-'? NUMBER;
