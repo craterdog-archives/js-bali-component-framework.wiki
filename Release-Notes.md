@@ -1,5 +1,11 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.44.0](https://www.npmjs.com/package/bali-component-framework/v/2.44.0)
+ * Cleaned up the _natural_ algorithm in the `src/utilities/Comparator` class.
+ * Added `<..<`, `<..` and `..<` connectors to the existing `..` range connector to implement _exclusive_
+   bounds at either end.
+ * Refactored the language grammar to allow _negative_ constant floating point numbers like `-π` and `-e`.
+
 ### [Version 2.43.0](https://www.npmjs.com/package/bali-component-framework/v/2.43.0)
  * Fixed a bug in the `src/utilities/Comparator` class which cast various component types into numbers
    rather than comparing the _types_ of components with different types.
