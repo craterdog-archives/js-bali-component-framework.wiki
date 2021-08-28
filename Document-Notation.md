@@ -16,7 +16,7 @@ component: value parameters? note?;
 
 value: element | range | sequence | procedure;
 
-range: element? op=('<..<' | '<..' | '..<' | '..') element?;
+range: element? connector=('<..<' | '<..' | '..<' | '..') element?;
 
 sequence: '[' collection ']';
 
@@ -83,7 +83,7 @@ handleClause: 'handle' symbol (('with' block) | ('matching' expression 'with' bl
 
 block: '{' code '}';
 
-evaluateClause: (recipient op=(':=' | '+=' | '-=' | '*='))? expression;
+evaluateClause: (recipient operator=(':=' | '+=' | '-=' | '*='))? expression;
 
 // save document as $citation
 saveClause: 'save' expression ('as' recipient)?;
@@ -138,23 +138,23 @@ This section defines the rules that are used to define _expressions_. For a grap
 
 ```
 expression:                  // Precedence (highest to lowest)
-    component                                                      #componentExpression     |
-    variable                                                       #variableExpression      |
-    function '(' arguments ')'                                     #functionExpression      |
-    '(' expression ')'                                             #precedenceExpression    |
-    '@' expression                                                 #dereferenceExpression   |
-    expression op=('.' | '<-') message '(' arguments ')'           #messageExpression       |
-    expression '[' indices ']'                                     #attributeExpression     |
-    expression '&' expression                                      #concatenationExpression |
-    expression '!'                                                 #factorialExpression     |
-    <assoc=right> expression '^' expression                        #exponentialExpression   |
-    op=('-' | '/' | '*') expression                                #inversionExpression     |
-    expression op=('*' | '/' | '//' | '+' | '-') expression        #arithmeticExpression    |
-    '|' expression '|'                                             #magnitudeExpression     |
-    expression op=('<' | '=' | '>' | 'IS' | 'MATCHES') expression  #comparisonExpression    |
-    'NOT' expression                                               #complementExpression    |
-    expression op=('AND' | 'SANS' | 'XOR' | 'OR') expression       #logicalExpression       |
-    expression '?' expression                                      #defaultExpression
+    component                                                            #componentExpression     |
+    variable                                                             #variableExpression      |
+    function '(' arguments ')'                                           #functionExpression      |
+    '(' expression ')'                                                   #precedenceExpression    |
+    '@' expression                                                       #dereferenceExpression   |
+    expression operator=('.' | '<-') message '(' arguments ')'           #messageExpression       |
+    expression '[' indices ']'                                           #attributeExpression     |
+    expression '&' expression                                            #concatenationExpression |
+    expression '!'                                                       #factorialExpression     |
+    <assoc=right> expression '^' expression                              #exponentialExpression   |
+    operator=('-' | '/' | '*') expression                                #inversionExpression     |
+    expression operator=('*' | '/' | '//' | '+' | '-') expression        #arithmeticExpression    |
+    '|' expression '|'                                                   #magnitudeExpression     |
+    expression operator=('<' | '=' | '>' | 'IS' | 'MATCHES') expression  #comparisonExpression    |
+    'NOT' expression                                                     #complementExpression    |
+    expression operator=('AND' | 'SANS' | 'XOR' | 'OR') expression       #logicalExpression       |
+    expression '?' expression                                            #defaultExpression
 ;
 
 variable: IDENTIFIER;
