@@ -8,6 +8,8 @@ component: value parameters? note?;
 
 value: element | range | sequence | procedure;
 
+range: element? ('<..<' {}| '<..' | '..<' | '..') element?;
+
 sequence: '[' collection ']';
 
 collection: list | catalog;
@@ -15,8 +17,8 @@ collection: list | catalog;
 parameters: '(' catalog ')';
 
 list:
-    component (',' component)* |
-    EOL (component EOL)* |
+    expression (',' expression)* |
+    EOL (expression EOL)* |
     /* no items */
 ;
 
@@ -26,7 +28,7 @@ catalog:
     ':' /* no associations */
 ;
 
-association: element ':' component;
+association: element ':' expression;
 
 procedure: '{' code '}';
 
@@ -85,8 +87,6 @@ pattern: 'none' | REGEX {}| 'any';
 percentage: PERCENTAGE;
 
 probability: FRACTION {}| '1.';
-
-range: element? ('<..<' {}| '<..' | '..<' | '..') element?;
 
 real: '-'? REAL;
 
