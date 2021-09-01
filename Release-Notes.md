@@ -1,6 +1,6 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
-### [Version 2.45.0](https://www.npmjs.com/package/bali-component-framework/v/2.45.0)
+### [Version 2.46.0](https://www.npmjs.com/package/bali-component-framework/v/2.46.0)
  * Generalized the language grammar for lists and catalogs to allow expressions for their values.
  * Renamed the `src/utilities/` directory to `src/agents/` to match the Bali Nebula™ naming conventions.
 
