@@ -1,5 +1,10 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.48.0](https://www.npmjs.com/package/bali-component-framework/v/2.48.0)
+ * Refactored the `src/composites/Range` class to be a collection `src/collections/Range` that accepts
+   expressions for its first and last items.
+ * Reversed the second and third parameters in the new `src/collections/Range` constructor.
+
 ### [Version 2.46.0](https://www.npmjs.com/package/bali-component-framework/v/2.46.0)
  * Generalized the language grammar for lists and catalogs to allow expressions for their values.
  * Renamed the `src/utilities/` directory to `src/agents/` to match the Bali Nebula™ naming conventions.
