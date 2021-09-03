@@ -14,19 +14,21 @@ This section defines the rules that are used to define _components_. For a graph
 ```
 component: value parameters? note?;
 
-value: element | range | sequence | procedure;
-
-range: element? connector=('<..<' | '<..' | '..<' | '..') element?;
-
-sequence: '[' collection ']';
-
-collection: list | catalog;
+value: element | sequence | procedure;
 
 parameters: '(' catalog ')';
 
+note: NOTE;
+
+sequence: '[' collection ']';
+
+collection: range | list | catalog;
+
+range: expression? connector=('<..<' | '<..' | '..<' | '..') expression?;
+
 list:
-    component (',' component)* |
-    EOL (component EOL)* |
+    expression (',' expression)* |
+    EOL (expression EOL)* |
     /* no items */
 ;
 
@@ -36,7 +38,7 @@ catalog:
     ':' /* no associations */
 ;
 
-association: element ':' component;
+association: element ':' expression;
 
 procedure: '{' code '}';
 
@@ -45,8 +47,6 @@ code:
     EOL (statement EOL)* |
     /* no statements */
 ;
-
-note: NOTE;
 
 ```
 
