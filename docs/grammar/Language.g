@@ -6,15 +6,17 @@ document: component EOL EOF;
 
 component: value parameters? note?;
 
-value: element | range | sequence | procedure;
+value: element | sequence | procedure;
 
-range: element? ('<..<' {}| '<..' | '..<' | '..') element?;
+parameters: '(' catalog ')';
+
+note: NOTE;
 
 sequence: '[' collection ']';
 
-collection: list | catalog;
+collection: range | list | catalog;
 
-parameters: '(' catalog ')';
+range: expression? ('<..<' {}| '<..' | '..<' | '..') expression?;
 
 list:
     expression (',' expression)* |
@@ -37,8 +39,6 @@ code:
     EOL (statement EOL)* |
     /* no statements */
 ;
-
-note: NOTE;
 
 element:
     angle |
