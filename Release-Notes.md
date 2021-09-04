@@ -1,6 +1,6 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
-### [Version 2.49.0](https://www.npmjs.com/package/bali-component-framework/v/2.49.0)
+### [Version 2.50.0](https://www.npmjs.com/package/bali-component-framework/v/2.50.0)
  * Refactored the `src/composites/Range` class to be a collection `src/collections/Range` that accepts
    expressions for its first and last items.
  * Reversed the second and third parameters in the new `src/collections/Range` constructor.
