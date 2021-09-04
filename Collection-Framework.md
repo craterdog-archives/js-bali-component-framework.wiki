@@ -31,6 +31,12 @@ A queue maintains a sequence of items that are added to and removed from the que
 first out" (aka [FIFO](https://en.wikipedia.org/wiki/Queue_(abstract_data_type))) semantics. It
 behaves like a line of people waiting to be served.  The first person in line is served first.
 
+#### Range
+A range `[first..last]` captures the first and last elements in an implicit or explicit sequence
+of elements.  An implicit range of integers can be iterated over using an iterator. Either the
+first or last element of the range may be omitted in which case either all elements from the
+beginning of the sequence or all elements to the end of the sequence are included respectively.
+
 #### Set
 A set maintains an ordered sequence of items that are automatically placed in their
 [natural order](https://en.wikipedia.org/wiki/Natural_sort_order) by the set. A set does not allow
