@@ -1,6 +1,6 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
-### [Version 2.51.0](https://www.npmjs.com/package/bali-component-framework/v/2.50.0)
+### [Version 2.51.0](https://www.npmjs.com/package/bali-component-framework/v/2.51.0)
  * Removed the `toLiteral()` method from `src/collections/Range` class since it can now contain
    expressions as endpoints.
  * Renamed the `concatenation()` function to `chain()`.
