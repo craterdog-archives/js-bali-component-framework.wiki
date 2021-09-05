@@ -1,5 +1,8 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.53.0](https://www.npmjs.com/package/bali-component-framework/v/2.53.0)
+ * Moved the `src/trees/Exception` class to `src/agents/Exception`.
+
 ### [Version 2.52.0](https://www.npmjs.com/package/bali-component-framework/v/2.52.0)
  * Removed the `src/abstractions/Composite` class since it added not concrete methods.
  * Moved the `src/composites/Node` and `src/composites/Procedure` to a new `src/trees/` directory.
