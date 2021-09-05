@@ -1,5 +1,11 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.52.0](https://www.npmjs.com/package/bali-component-framework/v/2.52.0)
+ * Removed the `src/abstractions/Composite` class since it added not concrete methods.
+ * Moved the `src/composites/Node` and `src/composites/Procedure` to a new `src/trees/` directory.
+ * Moved the `src/compositesAssociation` to the `src/collections/` directory.
+ * Renamed the `/bali/interfaces/Structural` interface to `/bali/interfaces/Composite`.
+
 ### [Version 2.51.0](https://www.npmjs.com/package/bali-component-framework/v/2.51.0)
  * Removed the `toLiteral()` method from `src/collections/Range` class since it can now contain
    expressions as endpoints.
