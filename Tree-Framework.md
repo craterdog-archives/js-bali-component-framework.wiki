@@ -1,22 +1,18 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
-### Composite Framework
-Composite components consist of one or more subcomponents that define attributes of its state.
-Unlike elements, the state of a composite component may be modified. In general, an attribute
-that is part of a composite component belongs to that component exclusively. When the component
-is destroyed, all of its attributes are destroyed as well.
+### Tree Framework
+Tree components consist of one or more hierarchical nodes that define a parse tree for some
+Bali Document Notation™.  Unlike elements, the state of a tree may be modified. In general,
+a node that is part of a tree component belongs to that tree exclusively.  When the tree is
+destroyed, all of its nodes are destroyed as well.
 
-The following UML class diagram shows a high-level view of the composite component types (gray).
+The following UML class diagram shows a high-level view of the tree component types (gray).
 
-![Composite Framework](docs/images/CompositeFramework.jpg)
+![Tree Framework](docs/images/TreeFramework.jpg)
 
 Abstract type names are _italicized_ whereas concrete type names are not.
 
-### Composite Classes
-
-#### Association
-An association maintains a binding between a key component and a value component. It is used by
-the catalog collection as its item type.
+### Tree Classes
 
 #### Exception
 An exception captures the attributes associated with a run-time exception in a way that it may

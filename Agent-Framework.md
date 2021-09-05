@@ -1,22 +1,22 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
-### Component Framework
+### Agent Framework
 The following UML class diagram shows a high-level view of the abstract component types (yellow)
-and the utility classes (green) with which they interact.
+and the agent classes (green) with which they interact.
 
-![Bali Component Framework](docs/images/ComponentFramework.jpg)
+![Bali Agent Framework](docs/images/AgentFramework.jpg)
 
 Abstract type names are _italicized_ whereas concrete type names are not. This project uses
 several common [Gang of Four Design Patterns](https://en.wikipedia.org/wiki/Design_Patterns)
 including the [Composite](https://en.wikipedia.org/wiki/Composite_pattern),
 [Iterator](https://en.wikipedia.org/wiki/Iterator_pattern) and
 [Visitor](https://en.wikipedia.org/wiki/Visitor_pattern) patterns as the foundation for the
-component framework.
+agent framework.
 
 ### Abstract Classes
 
 #### Component
-It should come as no surprise that most of the classes that makeup the Bali Component Framework™
+It should come as no surprise that most of the classes that makeup the Bali Agent Framework™
 are a type of component. Components are used to capture structured information as well as define
 procedures for doing things. There are three important abstract types of components.
 
@@ -25,16 +25,10 @@ Elements are primitive components that cannot be broken down into subcomponents.
 an immutable value. And although the value of an element cannot be changed, many elements provide
 functions that operate on one or more elements to produce a new element.
 
-#### Composite
-Composite components consist of one or more subcomponents that define attributes of its state.
-Unlike elements, the state of a composite component may be modified. In general, an attribute
-that is part of a composite component belongs to that component exclusively. When the component
-is destroyed, all of its attributes are destroyed as well.
-
-#### Sequence
+#### String
 Some elements, even though they behave as primitive components, are sequential in nature. They
-consist of subparts that may be iterated over. A sequence element is still immutable though,
-unlike collection components whose subcomponents may be added, modified and removed.
+consist of strings of characters or numbers that may be iterated over. A string element is still
+immutable though, unlike collections whose items may be added, modified and removed.
 
 #### Collection
 And finally, collection components contain zero or more items, each of which is also a component.
@@ -45,7 +39,7 @@ following flow chart shows some of the more common collection types.
 
 ![Collection Flow Chart](docs/images/CollectionFlowChart.jpg)
 
-### Utility Classes
+### Agent Classes
 
 #### Formatter
 A formatter uses the visitor pattern to "walk" a component's structure generating an equivalent

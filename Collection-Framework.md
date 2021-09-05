@@ -15,6 +15,10 @@ Abstract type names are _italicized_ whereas concrete type names are not.
 
 ### Collection Classes
 
+#### Association
+An association maintains a binding between a key component and a value component. It is used by
+the catalog collection as its item type.
+
 #### Catalog
 A catalog maintains a sequence of associations between _key_ components and _value_ components. The
 order of the associations within the catalog will be the same order in which they were added to
