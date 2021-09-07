@@ -1,5 +1,8 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.54.0](https://www.npmjs.com/package/bali-component-framework/v/2.54.0)
+ * Removed the `getIndex(item)` method from the `/bali/interfaces/Sequential` interface.
+
 ### [Version 2.53.0](https://www.npmjs.com/package/bali-component-framework/v/2.53.0)
  * Moved the `src/trees/Exception` class to `src/agents/Exception`.
 
