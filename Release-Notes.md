@@ -1,5 +1,8 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.56.0](https://www.npmjs.com/package/bali-component-framework/v/2.56.0)
+ * Changed `sortItems(comparator)` to `sortItems(sorter)`.
+
 ### [Version 2.55.0](https://www.npmjs.com/package/bali-component-framework/v/2.55.0)
  * Changed the `algorithm` parameter to `comparator` in all sorting.
 
