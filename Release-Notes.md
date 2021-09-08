@@ -1,5 +1,8 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.55.0](https://www.npmjs.com/package/bali-component-framework/v/2.55.0)
+ * Changed the `algorithm` parameter to `comparator` in all sorting.
+
 ### [Version 2.54.0](https://www.npmjs.com/package/bali-component-framework/v/2.54.0)
  * Removed the `getIndex(item)` method from the `/bali/interfaces/Sequential` interface.
 
