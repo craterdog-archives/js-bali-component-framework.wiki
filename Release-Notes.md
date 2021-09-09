@@ -1,5 +1,11 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.57.0](https://www.npmjs.com/package/bali-component-framework/v/2.57.0)
+ * Moved the `src/abstractions/Iterator` and `src/abstractions/Visitor` classes to the
+   `src/agents/` directory.
+ * The `src/agents/Iterator` class is no longer a subclass of `src/abstractions/Component`.
+ * Refactored the visitor pattern implementation to be simpler by using reflection.
+
 ### [Version 2.56.0](https://www.npmjs.com/package/bali-component-framework/v/2.56.0)
  * Changed `sortItems(comparator)` to `sortItems(sorter)`.
 
