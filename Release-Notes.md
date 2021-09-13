@@ -1,5 +1,15 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.58.0](https://www.npmjs.com/package/bali-component-framework/v/2.58.0)
+ * Refactored the agent framework to have the abstract pattern classes in the `src/abstractions/`
+   directory and the concrete agent implementations in the `src/agents/` directory.
+ * Changed `Comparator.compareComponents()` to `Comparator.ranking()`.
+ * Removed the `bali.type(object)` function from the API in the index.js file since it gets
+   confused with the `Component.getType()` method.
+ * Cleaned up the dependencies between types of classes and made sure that the only two
+   circular dependencies (in the `Component.toString()` and `Component.componentize(object)`
+   methods) are bound to the class at the end in the top level index.js file.
+
 ### [Version 2.57.0](https://www.npmjs.com/package/bali-component-framework/v/2.57.0)
  * Moved the `src/abstractions/Iterator` and `src/abstractions/Visitor` classes to the
    `src/agents/` directory.
