@@ -1,5 +1,10 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.60.0](https://www.npmjs.com/package/bali-component-framework/v/2.60.0)
+ * Removed the `bali.bdn()`, `bali.duplicator()`, and `bali.parser()` functions from the Bali API.
+ * Moved the `Iterator` implementation back into the `Collection` class and generalized it for all
+   collections except the `Range` class which has its own iterator.
+
 ### [Version 2.59.0](https://www.npmjs.com/package/bali-component-framework/v/2.59.0)
  * Added convenience functions to the Bali API for each agent method.
 
