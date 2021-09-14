@@ -4,7 +4,10 @@
 Collection components contain zero or more items, each of which is also a component.
 Items can be added and removed from a collection. In fact, an item may be contained in multiple
 collections at the same time. The lifetime of an item is not necessarily tied to the lifetime of
-a collection that contains it.
+a collection that contains it.  Different types of collections serve different purposes, the
+following flow chart shows how to choose the right collection type for your needs.
+
+![Collection Flow Chart](docs/images/CollectionFlowChart.jpg)
 
 The following UML class diagram shows a high-level view of the collection component types (gray)
 and the utility classes (green) with which they interact.
