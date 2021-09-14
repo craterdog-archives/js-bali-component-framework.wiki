@@ -34,10 +34,10 @@ consist of strings of characters or numbers that may be iterated over. A string 
 immutable however, unlike collections whose items may be added, modified or removed.
 
 #### Collection
-And finally, collection components contain zero or more items, each of which is also a component.
-Items can be added and removed from a collection. In fact, an item may be contained in multiple
-collections at the same time. The lifetime of an item is not necessarily tied to the lifetime of
-a collection that contains it.
+And finally, collection components contain zero or more items in a sequence, each of which is also
+a component.  Items can be added and removed from a collection. In fact, an item may be contained
+in multiple collections at the same time. The lifetime of an item is not necessarily tied to the
+lifetime of a collection that contains it.
 
 ### Agent Classes
 The rest of the abstract classes shown in the UML diagram above act as agents that do things to
@@ -76,7 +76,7 @@ A sorter is used to sort a collection of items into a specific order using a com
 each pair of items. The collection must be sortable and not enforce a preexisting order of its items.
 
 #### Iterator
-An iterator, not surprisingly, is used to iterate over the items in a collection. It can move
+An iterator, not surprisingly, is used to iterate over the items in a sequence. It can move
 forward or backwards through the items. The iterator is positioned in the _slots_ between items
 starting with the slot before the first item and ending in the slot after the last item. From a
 specific slot it can either retrieve the next item or the previous item. After retrieving the item
