@@ -1,7 +1,7 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
 ### Collection Framework
-Collection components contain zero or more items, each of which is also a component.
+Collection components contain zero or more items in a sequence, each of which is also a component.
 Items can be added and removed from a collection. In fact, an item may be contained in multiple
 collections at the same time. The lifetime of an item is not necessarily tied to the lifetime of
 a collection that contains it.  Different types of collections serve different purposes, the
@@ -10,27 +10,28 @@ following flow chart shows how to choose the right collection type for your need
 ![Collection Flow Chart](docs/images/CollectionFlowChart.jpg)
 
 The following UML class diagram shows a high-level view of the collection component types (gray)
-and the utility classes (green) with which they interact.
+and the agent classes (green) with which they interact.
 
 ![Collection Framework](docs/images/CollectionFramework.jpg)
 
 Abstract type names are _italicized_ whereas concrete type names are not.
 
 ### Collection Classes
+The following concrete classes implement the collection classes in this framework.
 
 #### Association
-An association maintains a binding between a key component and a value component. It is used by
+An association maintains a binding between a key element and a value component. It is used by
 the catalog collection as its item type.
 
 #### Catalog
-A catalog maintains a sequence of associations between _key_ components and _value_ components. The
+A catalog maintains a sequence of associations between _key_ elements and _value_ components. The
 order of the associations within the catalog will be the same order in which they were added to
 the catalog, but the associations can be sorted into their
 [natural order](https://en.wikipedia.org/wiki/Natural_sort_order) if desired.
 
 #### List
 A list maintains a sequence of component items. The order of the items within the list will be
-the same order in which they were added to the list, but the items can be sorted into their
+the same order in which they were added to the list, but again the items can be sorted into their
 [natural order](https://en.wikipedia.org/wiki/Natural_sort_order) if desired.
 
 #### Queue
@@ -55,13 +56,7 @@ first out" (aka [LIFO](https://en.wikipedia.org/wiki/Stack_(abstract_data_type))
 behaves like a dish stack in a cafeteria where all dishes are added and removed from the top of
 the stack.
 
-### Composite Classes
-
-#### Association
-An association maintains a binding between a key component and a value component. It is used by
-the catalog collection as its item type.
-
-### Utility Classes
+### Agent Classes
 
 #### Iterator
 An iterator, not surprisingly, is used to iterate over the items in a collection. It can move

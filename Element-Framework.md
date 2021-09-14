@@ -14,7 +14,7 @@ Abstract type names are _italicized_ whereas concrete type names are not.
 ### Element Classes
 
 #### Angle
-An angle element represents an angular measurement in the range `(-π..π]` and supports the
+An angle element represents an angular measurement in the range `[<-π..π]` and supports the
 trigonometric operations associated with geometry and complex analysis. Some example angles:
  * `~π`
  * `~-1.601`
@@ -92,7 +92,7 @@ Some example percentages:
  * `152.7%`
 
 #### Probability
-A probability element supports all fractions in the range `.0..1.`. Fractional values have digits on only one
+A probability element supports all fractions in the range `[.0..1.]`. Fractional values have digits on only one
 side of the decimal to avoid confusion with real numbers. The value `.0` represents the probability of an
 impossible event. The value `1.` represents the probability of a certain event. Probabilities also support
 all of the standard logic functions (i.e. `NOT`, `AND`, `SANS`, `OR` and `XOR`) which allows the
