@@ -1,5 +1,19 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.61.0](https://www.npmjs.com/package/bali-component-framework/v/2.61.0)
+ * Added support for the `Exception` class, `CanonicalComparator` and `MergeSorter` agents as components to
+   all visitors.
+ * Updated the `cause` processing within the `Exception` class.
+ * Moved the `Exception` class to be collocated with the `Component` class.  Moved the `Validator` methods
+   to the `Component` class as methods and functions.
+ * Moved the decision on whether or not to log an exception into the `Exception` constructor function.
+ * Added missing validation calls to the methods and functions that take parameters.
+ * Refactored the abstract methods a bit to be more maintainable.
+ * Added some missing exception cases for some abstract and collection classes.
+ * Removed the `debug` argument from `Component.componentize(value)` method since it is already available
+   from the this pointer for the component.
+ * Added comparison tests for internal vs external sorting to make sure the results were the same.
+
 ### [Version 2.60.0](https://www.npmjs.com/package/bali-component-framework/v/2.60.0)
  * Removed the `bali.bdn()`, `bali.duplicator()`, and `bali.parser()` functions from the Bali API.
  * Moved the `Iterator` implementation back into the `Collection` class and generalized it for all
