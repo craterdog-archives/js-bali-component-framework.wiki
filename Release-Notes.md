@@ -1,5 +1,8 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.62.0](https://www.npmjs.com/package/bali-component-framework/v/2.62.0)
+ * Fixed a bug in the `Exception` constructor that made it impossible to print itself out correctly.
+
 ### [Version 2.61.0](https://www.npmjs.com/package/bali-component-framework/v/2.61.0)
  * Added support for the `Exception` class, `CanonicalComparator` and `MergeSorter` agents as components to
    all visitors.
