@@ -1,5 +1,9 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.64.0](https://www.npmjs.com/package/bali-component-framework/v/2.64.0)
+ * Fixed incorrect type names for all strings.
+ * Renamed the `Decoder` "base2" references to "base02" so that the bases sort correctly.
+
 ### [Version 2.63.0](https://www.npmjs.com/package/bali-component-framework/v/2.63.0)
  * Attempted to make Exception inherit from both Component and Error. This works fairly well.
 
