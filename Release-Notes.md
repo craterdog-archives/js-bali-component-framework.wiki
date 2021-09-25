@@ -1,5 +1,12 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.65.0](https://www.npmjs.com/package/bali-component-framework/v/2.65.0)
+ * Fixed a bug in how the `src/collections/Catalog` constructor sets the type. It was using any type specified
+   in the parameters as the type, but should always be `/bali/collections/Catalog` so that the visitors work
+   correctly.
+ * Now exporting the `bali.component.validateArgument()` and `bali.component.normalizedIndex()` functions
+   in the main `index.js` file.
+
 ### [Version 2.64.0](https://www.npmjs.com/package/bali-component-framework/v/2.64.0)
  * Fixed incorrect type names for all strings.
  * Renamed the `Decoder` "base2" references to "base02" so that the bases sort correctly.
