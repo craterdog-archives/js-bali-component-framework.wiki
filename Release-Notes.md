@@ -1,5 +1,11 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.66.0](https://www.npmjs.com/package/bali-component-framework/v/2.66.0)
+ * Cleaned up confusing code in parsing exceptions.
+ * Added unit tests for formatting and parsing iterators.  The node iterator cannot be formatted into
+   a legal grammatical construct so it does not support formatting.
+ * Fixed problems with how iterators handle negative slots.
+
 ### [Version 2.65.0](https://www.npmjs.com/package/bali-component-framework/v/2.65.0)
  * Fixed a bug in how the `src/collections/Catalog` constructor sets the type. It was using any type specified
    in the parameters as the type, but should always be `/bali/collections/Catalog` so that the visitors work
