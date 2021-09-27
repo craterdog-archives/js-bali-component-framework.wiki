@@ -1,5 +1,9 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.67.0](https://www.npmjs.com/package/bali-component-framework/v/2.67.0)
+ * Fixed a bug in the `Component.validateArgument()` function where the function was returning a `false`
+   boolean rather than throwing an exception.
+
 ### [Version 2.66.0](https://www.npmjs.com/package/bali-component-framework/v/2.66.0)
  * Cleaned up confusing code in parsing exceptions.
  * Added unit tests for formatting and parsing iterators.  The node iterator cannot be formatted into
