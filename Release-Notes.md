@@ -1,5 +1,10 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.68.0](https://www.npmjs.com/package/bali-component-framework/v/2.68.0)
+ * Disallowed an `undefined` argument to the `Collection.addItems(items)` method.
+ * Refactored the `Exception` attribute structure.
+ * Added double quotes around all `$text` attributes in exceptions to avoid an unneeded parsing attempt.
+
 ### [Version 2.67.0](https://www.npmjs.com/package/bali-component-framework/v/2.67.0)
  * Fixed a bug in the `Component.validateArgument()` function where the function was returning a `false`
    boolean rather than throwing an exception.
