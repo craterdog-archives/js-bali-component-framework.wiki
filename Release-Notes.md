@@ -1,5 +1,8 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.69.0](https://www.npmjs.com/package/bali-component-framework/v/2.69.0)
+ * Fixed a bug in the `Visitor.visitComponent()`  method where name collisions could occur with type names.
+
 ### [Version 2.68.0](https://www.npmjs.com/package/bali-component-framework/v/2.68.0)
  * Disallowed an `undefined` argument to the `Collection.addItems(items)` method.
  * Refactored the `Exception` attribute structure.
