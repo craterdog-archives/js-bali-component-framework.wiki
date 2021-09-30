@@ -1,5 +1,11 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.71.0](https://www.npmjs.com/package/bali-component-framework/v/2.71.0)
+ * Fixed a bug in the `BDNParser.visitCatalog()` and `BDNParser.visitList()` visitor methods where any
+   additional type parameterization was being used in the type comparisons.
+ * Fixed a bug in the `Queue`, `Set` and `Stack` constructors where any additional parameterizations was being
+   stripped off.
+
 ### [Version 2.70.0](https://www.npmjs.com/package/bali-component-framework/v/2.70.0)
  * Fixed various problems with the `HTMLFormatter` agent.
 
