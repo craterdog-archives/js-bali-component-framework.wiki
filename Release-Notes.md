@@ -1,5 +1,8 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.72.0](https://www.npmjs.com/package/bali-component-framework/v/2.72.0)
+ * Changed the HTML footer to be the full transparent craterdog logo.
+
 ### [Version 2.71.0](https://www.npmjs.com/package/bali-component-framework/v/2.71.0)
  * Fixed a bug in the `BDNParser.visitCatalog()` and `BDNParser.visitList()` visitor methods where any
    additional type parameterization was being used in the type comparisons.
