@@ -1,5 +1,10 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.73.0](https://www.npmjs.com/package/bali-component-framework/v/2.73.0)
+ * Added a `title` parameter to the `src/agents/HTMLFormatter()` constructor.
+ * Adjusted the HTML formatting for binary strings.
+ * Made the return values for all collection `remove...()` methods consistent.
+
 ### [Version 2.72.0](https://www.npmjs.com/package/bali-component-framework/v/2.72.0)
  * Changed the HTML footer to be the full transparent craterdog logo.
 
