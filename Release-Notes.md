@@ -1,5 +1,9 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.75.0](https://www.npmjs.com/package/bali-component-framework/v/2.75.0)
+ * Generalized the `containsX()`, `getXs()` and `removeXs()` methods to take sequences of indices instead
+   of ranges.
+
 ### [Version 2.74.0](https://www.npmjs.com/package/bali-component-framework/v/2.74.0)
  * Renamed the `Collection.removeAll()` method to `Collection.emptyCollection()` since it doesn't return
    the removed items like other remove methods.
