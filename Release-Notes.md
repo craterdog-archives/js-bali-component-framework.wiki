@@ -1,5 +1,8 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.76.0](https://www.npmjs.com/package/bali-component-framework/v/2.76.0)
+ * Changed the return type of the `Catalog.removeAttributes()` method back to `List`.
+
 ### [Version 2.75.0](https://www.npmjs.com/package/bali-component-framework/v/2.75.0)
  * Generalized the `containsX()`, `getXs()` and `removeXs()` methods to take sequences of indices instead
    of ranges.
