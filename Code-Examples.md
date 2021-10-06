@@ -16,11 +16,11 @@ The `debug` level can be set to one of the following values:
 This code creates a _catalog_ component from a JavaScript object.
 ```
 const catalog = bali.catalog({
-    transaction: bali.tag(),  // generate a new unique tag
-    timestamp: bali.moment(),  // now
-    consumer: bali.text('"Derk Norton"'),
-    merchant: bali.resource('https://www.starbucks.com/'),
-    amount: bali.component('4.95($currency: $USD)')
+    $transaction: bali.tag(),  // generate a new unique tag
+    $timestamp: bali.moment(),  // now
+    $consumer: '"Derk Norton"',
+    $merchant: '<https://www.starbucks.com/>',
+    $amount: '4.95($currency: $USD)'
 });
 console.log('catalog: ' + catalog);
 ```
@@ -75,12 +75,12 @@ set: [
     $merchant
     $timestamp
     $transaction
-]($type: /bali/collections/Set/v1)
+]($type: /nebula/collections/Set/v1)
 ```
 Notice that the items in the set are **automatically** ordered in their _natural_ order. A set also does not allow
 any duplicate values. Since the BDN for a set looks the same as that for the list it is parameterized with the
 collection type in the parenthesis following the set itself. The value of the `$type` attribute in the parameterization
-`/bali/collections/Set/v1` is a _name_ element. Each name references a component stored in the Bali Nebula™.
+`/nebula/collections/Set/v1` is a _name_ element. Each name references a component stored in the Bali Nebula™.
 In this case the referenced component defines the first version of the collection type `Set`.
 
 ### Sorting Items in a List
