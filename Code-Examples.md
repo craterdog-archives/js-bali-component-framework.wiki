@@ -18,7 +18,7 @@ This code creates a _catalog_ component from a JavaScript object.
 const catalog = bali.catalog({
     transaction: bali.tag(),  // generate a new unique tag
     timestamp: bali.moment(),  // now
-    consumer: bali.text('Derk Norton'),
+    consumer: bali.text('"Derk Norton"'),
     merchant: bali.resource('https://www.starbucks.com/'),
     amount: bali.component('4.95($currency: $USD)')
 });
@@ -125,7 +125,7 @@ representations are identical. For example, we can compare the list of keys from
 list of keys that we created earlier.
 ```
 const keys = catalog.getKeys();
-const areEqual = keys.isEqualTo(list);
+const areEqual = bali.areEqual(keys, list);
 console.log('are equal: ' + areEqual);
 ```
 
