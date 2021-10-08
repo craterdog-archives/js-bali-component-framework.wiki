@@ -1,5 +1,9 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.77.0](https://www.npmjs.com/package/bali-component-framework/v/2.77.0)
+ * Moved the `comparator` parameter out of the `Sorter` agent constructors and into the `sortCollection()` method.
+ * Moved the parameters out of the `Formatter` agent constructors and into the methods.
+
 ### [Version 2.76.0](https://www.npmjs.com/package/bali-component-framework/v/2.76.0)
  * Changed the return type of the `Catalog.removeAttributes()` method back to `List`.
 
