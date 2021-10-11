@@ -1,5 +1,11 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.78.0](https://www.npmjs.com/package/bali-component-framework/v/2.78.0)
+ * Removed the `src/interfaces/Reflective` interface since only the `src/abstractions/Component` class
+   supported it.
+ * Changed the `index` parameter in the `List.insertItem(index, item)` and `List.insertItems(index, items)`
+   methods to be the `slot` number before the item in the list.
+
 ### [Version 2.77.0](https://www.npmjs.com/package/bali-component-framework/v/2.77.0)
  * Moved the `comparator` parameter out of the `Sorter` agent constructors and into the `sortCollection()` method.
  * Moved the parameters out of the `Formatter` agent constructors and into the methods.
