@@ -231,7 +231,7 @@ REGEX: '"' TEXT '"?';
 
 SYMBOL: '$' IDENTIFIER ('-' NUMBER)?;
 
-TAG: '#' (BASE32{})*;
+TAG: '#' (BASE32{})+;
 
 // a narrative takes precedence over a quote
 NARRATIVE: '"' EOL CHARACTER* EOL SPACE* '"';
