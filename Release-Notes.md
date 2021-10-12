@@ -1,5 +1,13 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.79.0](https://www.npmjs.com/package/bali-component-framework/v/2.79.0)
+ * Changed the `src/abstractions/Component.toBoolean()` method to `src/abstractions/Component.isSignificant()`
+   since it is making that determination rather than converting the value to a boolean.
+ * Added a `/bali/interfaces/Polarized` interface with an `isNegative()` method.
+ * Added support for the new `/bali/interfaces/Polarized` interface to the `Angle`, `Duration`, `Number`,
+   and `Percentage` element classes.
+ * Removed the `toReal()` method from the `src/elements/Boolean` class.
+
 ### [Version 2.78.0](https://www.npmjs.com/package/bali-component-framework/v/2.78.0)
  * Removed the `src/interfaces/Reflective` interface since only the `src/abstractions/Component` class
    supported it.
