@@ -1,5 +1,11 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.80.0](https://www.npmjs.com/package/bali-component-framework/v/2.80.0)
+ * Cleaned up the `Pattern.matchesString()` method and the `Comparator.doesMatch()` methods so that they
+   are not confused with each other.
+ * Restricted the language grammar rule for a `LABEL` token to only start with a letter or digit.
+ * Changed language grammar to require at least one base 32 digit in a `TAG` token.
+
 ### [Version 2.79.0](https://www.npmjs.com/package/bali-component-framework/v/2.79.0)
  * Changed the `src/abstractions/Component.toBoolean()` method to `src/abstractions/Component.isSignificant()`
    since it is making that determination rather than converting the value to a boolean.
