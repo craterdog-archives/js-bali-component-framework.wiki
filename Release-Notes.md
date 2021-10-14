@@ -1,5 +1,9 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.82.0](https://www.npmjs.com/package/bali-component-framework/v/2.82.0)
+ * Changed the language grammar for the `checkoutClause` rule to have the key word "at level" instead of "at".
+   This resolves the previous keyword conflict but makes the clause more readable.
+
 ### [Version 2.81.0](https://www.npmjs.com/package/bali-component-framework/v/2.81.0)
  * Renamed the `Version.validNextVersion()` method to `Version.validNext()`.
  * Changed the language grammar for the `signClause` and `checkoutClause` rules to free up the 'sign'
