@@ -1,5 +1,10 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.81.0](https://www.npmjs.com/package/bali-component-framework/v/2.81.0)
+ * Renamed the `Version.validNextVersion()` method to `Version.validNext()`.
+ * Changed the language grammar for the `signClause` and `checkoutClause` rules to free up the 'sign'
+   and 'level' keywords since both are likely to be used as argument and variable names.
+
 ### [Version 2.80.0](https://www.npmjs.com/package/bali-component-framework/v/2.80.0)
  * Cleaned up the `Pattern.matchesString()` method and the `Comparator.doesMatch()` methods so that they
    are not confused with each other.
