@@ -1,5 +1,11 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.83.0](https://www.npmjs.com/package/bali-component-framework/v/2.83.0)
+ * Replaced the `moment.js` package dependency with native date, time and duration implementations.
+ * Added more unit tests for all possible months, days, hours, minutes and seconds to the `Moment` class tests.
+ * Added support for the extended year ISO 8601 timestamp format with positive and negative year values up to
+   6 digits in length.
+
 ### [Version 2.82.0](https://www.npmjs.com/package/bali-component-framework/v/2.82.0)
  * Changed the language grammar for the `checkoutClause` rule to have the key word "at level" instead of "at".
    This resolves the previous keyword conflict but makes the clause more readable.
