@@ -267,7 +267,7 @@ fragment
 INTEGER: '0' | '-'? NUMBER;
 
 fragment
-SPAN: INTEGER FRACTION?;
+SPAN: '0' | NUMBER FRACTION?;
 
 fragment
 LABEL: ('a'..'z'|'A'..'Z'|'0'..'9'{})('a'..'z'|'A'..'Z'|'0'..'9'{}|'+'|'-'|'.')*;
