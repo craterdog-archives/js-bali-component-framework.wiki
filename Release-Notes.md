@@ -1,5 +1,10 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.85.0](https://www.npmjs.com/package/bali-component-framework/v/2.85.0)
+ * Fixed a problem with the parsing of narratives.
+ * Fixed some HTML formatting problems.
+ * Optimized the processing of narratives with a `isNarrative` flag in the `Text` class.
+
 ### [Version 2.84.0](https://www.npmjs.com/package/bali-component-framework/v/2.84.0)
  * Generalized the language grammar `NARRATIVE` token rule to allow nested narratives.
 
