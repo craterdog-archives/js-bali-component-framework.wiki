@@ -125,17 +125,20 @@ characters. Some example tags:
  * `#WAL39W7LH3YMVQDSVB77WSWKK5VTY6TFC7T83Q44` is 25 bytes long
 
 #### Text String
-A text element supports both inline text strings and format preserving blocks of text
-each embedded in **double** quotes. A block of text begins with a double quote followed by an
+A text element supports both inline quoted strings and format preserving narrative strings
+each embedded in **double** quotes. A narrative string begins with a double quote followed by an
 EOL character and is terminated by an EOL character followed by a double quote. Any character
-including double quotes may be part of a text block. Text elements can be iterated over and support
-chaining. Some example text strings:
- * `"This is a text string."`
+including double quotes may be part of a text block as long as the double quote is not the first
+non-white space character on a line (or this would terminate the narrative prematurely. Text
+elements can be iterated over and support chaining. Some example text strings:
+ * `"This is a quoted text string."`
  *
     ```
     "
-        This is a multiline text block containing
-        both "double" and 'single' quotes.
+        This is a multiline narrative containing
+        both "double" and 'single' quotes and an
+        expression {list.size()} that will be
+        evaluated each time the text block is used.
     "
     ```
 
