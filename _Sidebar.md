@@ -5,3 +5,4 @@
  * [Tree Framework](Tree-Framework)
  * [Document Notation](Document-Notation)
  * [Code Examples](Code-Examples)
+ * [Release Notes](Release-Notes)
