@@ -1,5 +1,8 @@
 <img src="https://craterdog.com/images/CraterDogLogo.png" width="50%">
 
+### [Version 2.86.0](https://www.npmjs.com/package/bali-component-framework/v/2.86.0)
+ * Updated the package dependencies to the latest versions.
+
 ### [Version 2.85.0](https://www.npmjs.com/package/bali-component-framework/v/2.85.0)
  * Fixed a problem with the parsing of narratives.
  * Fixed some HTML formatting problems.
